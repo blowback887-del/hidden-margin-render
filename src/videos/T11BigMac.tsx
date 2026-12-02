@@ -163,7 +163,6 @@ const BEATS: Beat[] = [
 <Source6 at={0.3}>Photo: Andre Carrotflower · CC BY-SA 4.0</Source6>
 </>) },
   { from: 247.76, to: 258.32, tag: [3, "The Machine", true], hard: true, cut: true, back: (<><Stock6 cut n={57} dur={10.56} dim={0} graphics={true} sepia />
-<Stock6 cut n={80} from={4.78} dur={10.56} dim={0} graphics={true} sepia />
 <ArchiveFx /></>), el: (<>
 <Center x={960} y={880}><In at={0.2} out={4.78-0.3} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.ink}>SAN BERNARDINO, CALIFORNIA · 1948</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.78} from="fade"><Plate6 at={4.78}><Label6 at={4.78} size={38} color={C6.ink}>DICK & MAC McDONALD · A DRIVE-IN THAT'S DOING WELL</Label6></Plate6></In></Center><Source6 at={0.3}>Archive footage (illustrative)</Source6><ChapterFlash n={3} title="The Machine" out={1.45} />
 </>) },
@@ -171,8 +170,9 @@ const BEATS: Beat[] = [
 <ArchiveFx /></>), el: (<>
 <Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={38} color={C6.ink}>CARHOPS · A LONG MENU · BARBECUE</Label6></Plate6></In></Center><Source6 at={0.3}>Archive photo, Minneapolis, 1937 · public domain (illustrative)</Source6>
 </>) },
-  { from: 263.94, to: 271.1, tag: [3, "The Machine", false], cut: true, back: (<><Stock6 cut n={161} dur={7.16} dim={0.55} graphics={true} /></>), el: (<>
-<Center x={960} y={430}><In at={0.05} out={3.74-0.3} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={42} color={C6.ink}>SOMETHING THAT LOOKED INSANE</Label6></Plate6></In></Center><Center y={430}><Stamp at={3.74} text="CLOSED" size={130} /></Center><Center x={960} y={760}><In at={5.4} from="fade"><Plate6 at={5.4}><Label6 at={5.4} size={44} color={C6.accent}>FOR THREE MONTHS</Label6></Plate6></In></Center>
+  { from: 263.94, to: 271.1, tag: [3, "The Machine", false], cut: true, back: (<><Stock6 cut n={80} dur={7.16} dim={0.5} graphics={true} sepia />
+<ArchiveFx /></>), el: (<>
+<Center x={960} y={430}><In at={0.05} out={3.74-0.3} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={42} color={C6.ink}>SOMETHING THAT LOOKED INSANE</Label6></Plate6></In></Center><Center y={430}><Stamp at={3.74} text="CLOSED" size={130} /></Center><Center x={960} y={760}><In at={5.4} from="fade"><Plate6 at={5.4}><Label6 at={5.4} size={44} color={C6.accent}>FOR THREE MONTHS</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: John Margolies · Library of Congress · public domain (illustrative)</Source6>
 </>) },
   { from: 271.1, to: 277.6, tag: [3, "The Machine", false], cut: true, back: (<><Stock6 cut n={66} dur={6.5} dim={0.65} graphics={true} /></>), el: (<>
 <Center y={500}><MenuShrink at={0.1} cutAt={5.26} /></Center>
@@ -238,8 +238,8 @@ const BEATS: Beat[] = [
 <Stock6 cut n={141} from={4.72} dur={10.7} dim={0} graphics={false} /></>), el: (<>
 <Center x={960} y={150}><In at={4.72} from="fade"><Plate6 at={4.72}><Label6 at={4.72} size={40} color={C6.accent}>1997 · CAMPAIGN 55</Label6></Plate6></In></Center><Source6 at={0.3}>Footage: AP Archive · Feb 1997</Source6>
 </>) },
-  { from: 403.02, to: 409.46, tag: [4, "Price Wars", false], cut: true, back: null, el: (<>
-<Evidence src="evidence/t11/reuters-v2.png" size={[2340, 690]} dur={6.44} frame="screen" marks={[{ x: 2018, y: 595, w: 106, h: 34, at: 4.52 }]} zoom={0.8} source="REUTERS · FEB 26, 1997 · VIA McSPOTLIGHT.ORG" url="mcspotlight.org" />
+  { from: 403.02, to: 409.46, tag: [4, "Price Wars", false], cut: true, back: (<><Stock6 cut n={71} dur={6.44} dim={0.6} graphics={true} /></>), el: (<>
+<Center y={470}><Words text="$1.90 → 55¢" at={4.52} size={200} hl={["55¢"]} /></Center><Center x={960} y={780}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={38} color={C6.ink}>A BIG MAC, NORMALLY ~$1.90</Label6></Plate6></In></Center><Source6 at={0.3}>Source: Reuters, Feb 26, 1997</Source6>
 </>) },
   { from: 409.46, to: 415.96, tag: [4, "Price Wars", false], cut: true, back: (<><Stock6 cut n={140} dur={6.5} dim={0} graphics={false} /></>), el: (<>
 <Center x={960} y={150}><In at={4.2} from="fade"><Plate6 at={4.2}><Label6 at={4.2} size={40} color={C6.accent}>*WITH PURCHASE OF FRIES AND A DRINK</Label6></Plate6></In></Center><Source6 at={0.3}>McDonald's TV ad · 1997</Source6>
@@ -407,7 +407,7 @@ const BEATS: Beat[] = [
 <Drift><Center y={560}><TenSplit at={0.05} w={1500} hlLast={7.22} note="McDONALD'S-OPERATED RESTAURANTS · 2025 ANNUAL REPORT · ROUNDED" stacks={[{ label: "FOOD & PAPER · 31%", value: "~$3.00", pct: 31, at: 0.05 }, { label: "PEOPLE · 30%", value: "~$3.00", pct: 30, at: 2.04 }, { label: "BUILDING & EVERYTHING ELSE · 24%", value: "~$2.40", pct: 24, at: 3.64 }, { label: "LEFT · 15%", value: "~$1.50", pct: 15, at: 7.22 }]} /></Center></Drift>
 </>) },
   { from: 760.48, to: 766.76, tag: [7, "Follow the Money", false], cut: true, back: null, el: (<>
-<Evidence src="evidence/t11/letter-v2.png" size={[2490, 1300]} dur={6.28} frame="screen" marks={[{ x: 1910, y: 1114, w: 64, h: 32, at: 0.05 }]} zoom={0.75} source="McDONALD'S OPEN LETTER · JOE ERLINGER · MAY 29, 2024" url="web.archive.org" /><Center x={960} y={960}><In at={3.5} from="fade"><Plate6 at={3.5}><Label6 at={3.5} size={34} color={C6.accent}>THEY PAY McDONALD'S RENT AND FEES</Label6></Plate6></In></Center>
+<Evidence src="evidence/t11/letter-v2.png" size={[2490, 1300]} dur={6.28} frame="screen" marks={[{ x: 1910, y: 1114, w: 64, h: 32, at: 0.05 }]} focus={{ x: 0, y: 0, w: 2490, h: 1300 }} zoom={0.68} source="McDONALD'S OPEN LETTER · JOE ERLINGER · MAY 29, 2024" url="web.archive.org" /><Center x={960} y={1012}><In at={3.5} from="fade"><Plate6 at={3.5}><Label6 at={3.5} size={30} color={C6.accent}>THEY PAY McDONALD'S RENT AND FEES</Label6></Plate6></In></Center>
 </>) },
   { from: 766.76, to: 776.86, tag: [7, "Follow the Money", false], cut: true, back: null, el: (<>
 <Drift><Center y={500}><Jars at={0.05} aAt={4.68} bAt={1.5} /></Center><Source6 at={0.3}>OUR MATH · McDONALD'S 2025 10-K · MARGIN PER $1 OF REVENUE</Source6></Drift>
@@ -459,7 +459,7 @@ const BEATS: Beat[] = [
 <Evidence src="evidence/t11/mcd-letter-top.png" size={[2880, 1800]} dur={6.2} frame="screen" zoom={0.75} source="McDONALD'S OPEN LETTER · JOE ERLINGER · MAY 29, 2024 · VIA WEB.ARCHIVE.ORG" url="web.archive.org" />
 </>) },
   { from: 876.28, to: 884.72, tag: [8, "The Costs", false], cut: true, back: null, el: (<>
-<Evidence src="evidence/t11/letter-v2.png" size={[2490, 1300]} dur={8.44} frame="screen" marks={[{ x: 727, y: 980, w: 77, h: 34, at: 1.64 }, { x: 793, y: 1028, w: 83, h: 34, at: 2.76 }, { x: 1175, y: 1030, w: 70, h: 30, at: 5.58 }]} zoom={0.66} source="McDONALD'S OPEN LETTER · MAY 29, 2024" url="web.archive.org" /><Center x={960} y={980}><In at={6.26} from="fade"><Plate6 at={6.26}><Label6 at={6.26} size={32} color={C6.ink}>NOT A HUNDRED. FAIR ENOUGH.</Label6></Plate6></In></Center>
+<Evidence src="evidence/t11/letter-v2.png" size={[2490, 1300]} dur={8.44} frame="screen" marks={[{ x: 727, y: 980, w: 77, h: 34, at: 1.64 }, { x: 793, y: 1028, w: 83, h: 34, at: 2.76 }, { x: 1175, y: 1030, w: 70, h: 30, at: 5.58 }]} focus={{ x: 0, y: 0, w: 2490, h: 1300 }} zoom={0.68} source="McDONALD'S OPEN LETTER · MAY 29, 2024" url="web.archive.org" /><Center x={960} y={1012}><In at={6.26} from="fade"><Plate6 at={6.26}><Label6 at={6.26} size={30} color={C6.ink}>NOT A HUNDRED. FAIR ENOUGH.</Label6></Plate6></In></Center>
 </>) },
   { from: 884.72, to: 892.84, tag: [8, "The Costs", false], cut: true, back: null, el: (<>
 <Evidence src="evidence/t11/mcd-myths.png" size={[1700, 2400]} dur={8.12} frame="paper" marks={[{ x: 700, y: 1522, w: 820, h: 64, at: 1.44 }, { x: 700, y: 392, w: 860, h: 32, at: 4.32 }]} zoom={0.9} source="McDONALD'S “PRICING MYTHS VS. FACTS” · MAY 2024" />
@@ -689,8 +689,8 @@ const BEATS: Beat[] = [
 <Drift><Center y={520}><Checklist w={1240} items={[{ text: "Check the app against the board", at: 0.05 }, { text: "Skip delivery, pick it up", at: 0.2 }, { text: "Compare two locations in the app", at: 0.35 }, { text: "Count prices in minutes of work", at: 1.9 }]} /></Center></Drift>
 </>) },
   { from: 1389.38, to: 1400.5, tag: [11, "The Way Back", false], cut: true, back: (<><Stock6 cut n={72} dur={11.12} dim={0} graphics={true} />
-<Stock6 cut n={171} from={3.6} dur={11.12} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={0.2} out={6.94-0.3} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.ink}>JIM DELLIGATTI · NO ROYALTIES</Label6></Plate6></In></Center><Center x={960} y={880}><In at={6.94} from="fade"><Plate6 at={6.94}><Label6 at={6.94} size={44} color={C6.accent}>“ALL I GOT WAS A PLAQUE”</Label6></Plate6></In></Center><Source6 at={0.4}>Big Mac Museum, North Huntingdon, PA · CC0 · 1967 photo: railfan 44, public domain</Source6>
+<Stock6 cut n={73} from={3.6} dur={11.12} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={880}><In at={0.2} out={6.94-0.3} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.ink}>JIM DELLIGATTI · NO ROYALTIES</Label6></Plate6></In></Center><Center x={960} y={880}><In at={6.94} from="fade"><Plate6 at={6.94}><Label6 at={6.94} size={44} color={C6.accent}>“ALL I GOT WAS A PLAQUE”</Label6></Plate6></In></Center><Source6 at={0.4}>Big Mac Museum, North Huntingdon, PA · CC0 · Uniontown, PA: WeaponizingArchitecture, CC BY-SA</Source6>
 </>) },
   { from: 1400.5, to: 1404.38, tag: [11, "The Way Back", false], cut: true, back: (<><Stock6 cut n={74} dur={3.88} dim={0} graphics={true} />
 <Stock6 cut n={2} from={1.58} dur={3.88} dim={0} graphics={true} /></>), el: (<>
