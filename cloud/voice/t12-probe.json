@@ -1,0 +1,13 @@
+{
+ "episode": "t12p",
+ "lang": "en",
+ "words_out": "src/videos/t12-probe-words.json",
+ "audio_out": "public/audio/t12-probe.mp3",
+ "pause_sec": 1.2,
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/mVqENlm19SBqtgCf4aq7/WuXCxwq9DaVCUdEBnZCS/content.mp3?Expires=1796295600&KeyName=assets-cdn-key-1&Signature=gq2yXqivxxN88PX67n96CCOPTHY="
+  }
+ ]
+}
