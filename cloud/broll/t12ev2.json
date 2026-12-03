@@ -14,13 +14,10 @@
    "hide": [
     "#onetrust-banner-sdk",
     "#onetrust-consent-sdk",
-    "[class*=cookie]",
-    "[id*=cookie]",
-    "[class*=consent]",
-    "[id*=consent]",
+    "body [class*=cookie]",
     "[id*=google_ads]",
-    "[class*=ad-slot]",
-    "[class*=AdSlot]"
+    ".ad-container",
+    ".vendor-unit"
    ]
   },
   {
@@ -34,13 +31,10 @@
    "hide": [
     "#onetrust-banner-sdk",
     "#onetrust-consent-sdk",
-    "[class*=cookie]",
-    "[id*=cookie]",
-    "[class*=consent]",
-    "[id*=consent]",
+    "body [class*=cookie]",
     "[id*=google_ads]",
-    "[class*=ad-slot]",
-    "[class*=AdSlot]"
+    ".ad-container",
+    ".vendor-unit"
    ]
   },
   {
@@ -53,13 +47,10 @@
    "hide": [
     "#onetrust-banner-sdk",
     "#onetrust-consent-sdk",
-    "[class*=cookie]",
-    "[id*=cookie]",
-    "[class*=consent]",
-    "[id*=consent]",
+    "body [class*=cookie]",
     "[id*=google_ads]",
-    "[class*=ad-slot]",
-    "[class*=AdSlot]"
+    ".ad-container",
+    ".vendor-unit"
    ]
   },
   {
@@ -72,13 +63,10 @@
    "hide": [
     "#onetrust-banner-sdk",
     "#onetrust-consent-sdk",
-    "[class*=cookie]",
-    "[id*=cookie]",
-    "[class*=consent]",
-    "[id*=consent]",
+    "body [class*=cookie]",
     "[id*=google_ads]",
-    "[class*=ad-slot]",
-    "[class*=AdSlot]"
+    ".ad-container",
+    ".vendor-unit"
    ]
   },
   {
@@ -86,20 +74,16 @@
    "url": "https://www.texasmonthly.com/food/pizza-hut-classic/",
    "html": "public/research/snap/t12-tm-classic.html",
    "find": [
-    "cardboard boxes",
-    "five bucks"
+    "cardboard boxes"
    ],
    "hide": [
     "#onetrust-banner-sdk",
     "#onetrust-consent-sdk",
-    "[class*=cookie]",
-    "[id*=cookie]",
-    "[class*=consent]",
-    "[id*=consent]",
+    "body [class*=cookie]",
     "[id*=google_ads]",
-    "[class*=ad-slot]",
-    "[class*=AdSlot]"
-   ]
+    ".ad-container"
+   ],
+   "declutter": false
   },
   {
    "name": "cbs-npc",
@@ -112,14 +96,11 @@
    "hide": [
     "#onetrust-banner-sdk",
     "#onetrust-consent-sdk",
-    "[class*=cookie]",
-    "[id*=cookie]",
-    "[class*=consent]",
-    "[id*=consent]",
+    "body [class*=cookie]",
     "[id*=google_ads]",
-    "[class*=ad-slot]",
-    "[class*=AdSlot]"
-   ]
+    ".ad-container"
+   ],
+   "declutter": false
   },
   {
    "name": "rb-shift",
@@ -140,7 +121,8 @@
     "[class*=AdSlot]",
     "[class*=paywall]",
     "[class*=meter]",
-    "[id*=paywall]"
+    "[id*=paywall]",
+    ".section-premium-gated-form"
    ]
   },
   {

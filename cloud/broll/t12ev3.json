@@ -1,0 +1,41 @@
+{
+ "out": "public/broll/t12ev2",
+ "sheet": "public/research/t12ev3-evidence-sheet.jpg",
+ "evidence_out": "public/evidence/t12",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "tm-classic",
+   "url": "https://www.texasmonthly.com/food/pizza-hut-classic/",
+   "html": "public/research/snap/t12-tm-classic.html",
+   "find": [
+    "cardboard boxes"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    ".ad-container"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "cbs-npc",
+   "url": "https://www.cbsnews.com/news/pizza-hut-close-300-restaurants/",
+   "html": "public/research/snap/t12-cbs-npc.html",
+   "find": [
+    "Up to 300 Pizza Hut restaurants will be closed",
+    "most of them dine-in"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    ".ad-container"
+   ],
+   "declutter": false
+  }
+ ]
+}

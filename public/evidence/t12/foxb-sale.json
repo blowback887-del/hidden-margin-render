@@ -6,5 +6,18 @@
  "url": "https://www.foxbusiness.com/markets/pizza-hut-sold-private-equity-firm-2-7b",
  "host": "foxbusiness.com",
  "frame": "screen",
- "finds": {}
+ "finds": {
+  "approximately $1.5 billion": [
+   1060,
+   666,
+   446,
+   48
+  ],
+  "roughly $1.2 billion": [
+   443,
+   794,
+   328,
+   48
+  ]
+ }
 }

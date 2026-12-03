@@ -6,5 +6,12 @@
  "url": "https://www.foxbusiness.com/markets/2-former-deliver-drivers-sue-pizza-hut-saying-fees-illegally-cut-into-tips",
  "host": "foxbusiness.com",
  "frame": "screen",
- "finds": {}
+ "finds": {
+  "delivery fees on orders illegally cuts into their tips": [
+   384,
+   666,
+   1176,
+   112
+  ]
+ }
 }
