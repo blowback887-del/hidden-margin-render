@@ -84,13 +84,14 @@ def check(lines, year="1997", at="0.05", total=None, stamp=None, stampAt=None, x
     return f'<Center x={{{x}}} y={{{y}}}><GuestCheck year="{year}" table="{table}" at={{{at}}} w={{{w}}}{t}{st} lines={{[{", ".join(ls)}]}} /></Center>'
 
 
+BAND = '<div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 270, background: "linear-gradient(180deg, rgba(4,30,38,0) 0%, rgba(4,30,38,.96) 28%, #04202a 100%)" }} />'
 ILL = "ILLUSTRATIVE FOOTAGE"
 PH = lambda who: src(f"Photo: {who}", "0.3")
 
 S = [
 # ======================= PART 1 · ХОЛОДНЫЙ ВХОД =======================
-dict(start="There used to be a Pizza Hut", stock=K("town-dusk"), alt=(K("wm-former-adel"), "With a red roof"), sfx=[],
-     el=PH("Michael Rivera · CC BY-SA 4.0 (a former Pizza Hut)").replace('at={0.3}', 'at={@{With a red roof}}')),
+dict(start="There used to be a Pizza Hut", stock=K("town-dusk"), alt=(K("wm-hillsboro"), "With a red roof"), sfx=[],
+     el=PH("M.O. Stevens · CC BY-SA (Hillsboro, Oregon)").replace('at={0.3}', 'at={@{With a red roof}}')),
 dict(start="This September, the corporate family", stock=K("wm-closed-elkhart"), alt=(K("wm-former-monticello"), "first PepsiCo"), sfx=[('ep06-stamp:0.3', '@{sold it off}')],
      el=plate("PEPSICO → YUM · ALMOST 50 YEARS", "@{first PepsiCo}", y=880, size=38, out="@{sold it off}") +
         plate("SOLD · 2026", "@{sold it off}", y=880, size=60, color="C6.accent") + PH("Bugsfroms (a closed Pizza Hut, Elkhart, Indiana)")),
@@ -113,7 +114,7 @@ dict(start="And by the end of this video", stock=K("wm-classic-kilmarnock"), alt
         plate("HIS FIX: ABOUT 1/3 OF A NORMAL REMODEL", "@{His fix costs}", y=880, size=42, color="C6.accent") + PH("Aaron F. Stone · CC BY-SA (Pizza Hut Classic, Virginia)")),
 
 # ======================= PART 2 · КРАСНАЯ КРЫША =======================
-dict(start="It started in 1958", tag=C2, hard=True, stock=K("kansas-hills"), sfx=[('ep06-whoosh:0.2', '0.05')],
+dict(start="It started in 1958", tag=C2, hard=True, stock=K("country-road"), sfx=[('ep06-whoosh:0.2', '0.05')],
      el=plate("WICHITA, KANSAS · 1958", "0.2", y=880, size=46)),
 dict(start="Two college brothers", stock=K("wm-first-wichita"), sfx=[],
      el=plate("DAN & FRANK CARNEY · THE FIRST PIZZA HUT", "0.2", y=880, size=38) + PH("Sanjay Acharya · CC BY-SA 3.0")),
@@ -122,17 +123,17 @@ dict(start="borrowed six hundred dollars", sfx=[('ep06-coin:0.3', '@{six hundred
             fb='<Center y={470}><BigNum at={@{six hundred dollars}} size={240} color={C6.money} label="BORROWED FROM MOM">$600</BigNum></Center>')),
 dict(start="They called it Pizza Hut partly because", stock=K("vintage-60s"), archive=True, sfx=[],
      el=plate("THE SIGN DIDN'T HAVE ROOM FOR MORE LETTERS", "@{the sign they bought}", y=880, size=38) + src(ILL, "0.3")),
-dict(start="By 1971, it was the biggest", stock=K("vintage-super8"), archive=True, sfx=[('impact:0.25', '@{the biggest pizza chain}')],
-     el=plate("1971 · THE BIGGEST PIZZA CHAIN ON THE PLANET", "@{the biggest pizza chain}", y=880, size=40, color="C6.accent") + src(ILL, "0.3")),
+dict(start="By 1971, it was the biggest", dim=0.0, sfx=[('impact:0.25', '@{the biggest pizza chain}')],
+     el='<Center y={430}><BigNum at={0.1} size={260} color={C6.accent} label="1971 · THE BIGGEST PIZZA CHAIN ON THE PLANET">#1</BigNum></Center>' + src("Nation's Restaurant News", "0.4")),
 dict(start="In 1977, PepsiCo bought it", sfx=[('ep06-counter:0.3', '@{three hundred million}'), ('ep06-stamp:0.25', '@{Keep that number}')],
      el=doc("foxb-carney", [("$300 million", "three hundred million")], source="FOX BUSINESS · 2026", zoom=0.6,
             fb='<Center y={440}><BigNum at={@{three hundred million}} size={230} color={C6.money} label="PEPSICO BUYS PIZZA HUT · 1977">$300M</BigNum></Center>') +
         plate("KEEP THAT NUMBER IN YOUR HEAD", "@{Keep that number}", y=990, size=36, color="C6.accent")),
 dict(start="If you're over forty", stock=K("vintage-family-garden"), archive=True, sfx=[],
      el=plate("IF YOU'RE OVER 40, YOU REMEMBER", "0.2", y=880, size=42) + src(ILL, "0.3")),
-dict(start="The red roof. The booth", stock=K("wm-elko-night"), alt=(K("wm-interior-westampton"), "The booth by the window"), sfx=[],
-     el=PH("Famartin · CC BY-SA 4.0").replace('at={0.3}', 'at={@{The booth by the window}}')),
-dict(start="The pitcher of soda", stock=K("veg-display"), alt=(K("buffet-trays"), "The salad bar"), sfx=[],
+dict(start="The red roof. The booth", stock=K("wm-elko-night"), alt=(K("live-cbs-interior"), "The booth by the window"), sfx=[],
+     el=PH("Famartin · CC BY-SA 4.0") + src("Footage: CBS News · 2026", "@{The booth by the window}")),
+dict(start="The pitcher of soda", stock=K("soda-pour"), alt=(K("buffet-trays"), "The salad bar"), sfx=[],
      el=plate("THE SALAD BAR YOU HIT TWICE", "@{The salad bar}", y=880, size=40)),
 dict(start="The Pac-Man machine in the corner", stock=K("boy-arcade"), sfx=[('ep06-pop:0.2', '0.1')],
      el=plate("THE ARCADE MACHINE IN THE CORNER", "0.1", y=880, size=38)),
@@ -185,22 +186,21 @@ dict(start="That was the same summer people were stuck", stock=K("remote-pizza-c
 dict(start="Domino's had just reported quarterly net income", dim=0.0, sfx=[('ep06-counter:0.3', '@{more than twenty-eight percent}')],
      el='<Center y={450}><BigNum at={0.1} size={240} color={C6.money} label="DOMINO\'S QUARTERLY NET INCOME · Q2 2020">+28%</BigNum></Center>' + src("Domino's Q2 2020 results", "0.4")),
 dict(start="And even before that, many Pizza Hut dining rooms", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{cardboard boxes}')],
-     el=doc("tm-classic", [("cardboard boxes", "cardboard boxes")], source="TEXAS MONTHLY · 2019", inset=None, zoom=0.55,
-            fb=plate("THE DINING ROOM: CARDBOARD BOXES · PLASTIC FORKS · ORDER AT THE COUNTER", "@{cardboard boxes}", y=880, size=32) + src("Texas Monthly · 2019", "0.3"))),
-dict(start="Now look at what replaced the booth", stock=K("driver-delivering"), sfx=[],
-     el=plate("WHAT REPLACED THE BOOTH", "0.2", y=880, size=44)),
+     stock=K("wm-interior-westampton"), el=plate("THE DINING ROOM: CARDBOARD BOXES · PLASTIC FORKS · ORDER AT THE COUNTER", "@{cardboard boxes}", y=880, size=32, color="C6.accent") + src("Texas Monthly · 2019 · photo: Famartin · CC BY-SA 4.0", "0.3")),
+dict(start="Now look at what replaced the booth", stock=K("wm-delivery-sunnyvale"), sfx=[],
+     el=plate("WHAT REPLACED THE BOOTH", "0.2", y=880, size=44) + PH("Windell Oskay · CC BY 2.0")),
 dict(start="In the early two-thousands", sfx=[('t02-paper:0.3', '0.05'), ('ep06-coin:0.25', '@{fifty cents to a dollar}'), ('ep06-kaching:0.3', '@{closer to five dollars}')],
      el=doc("hustle-fee", [("between 50 cents and $1", "fifty cents to a dollar"), ("closer to $5", "closer to five dollars")], source="THE HUSTLE · FEB 2025", zoom=0.85,
             fb=plate("DELIVERY FEE: 50¢–$1 → CLOSER TO $5", "@{closer to five dollars}", y=880, size=44, color="C6.accent"))),
-dict(start="And that fee is not the tip", stock=K("driver-doorbell"), sfx=[('ep06-stamp:0.3', '@{is not the tip}')],
+dict(start="And that fee is not the tip", stock=K("driver-driving"), sfx=[('ep06-stamp:0.3', '@{is not the tip}')],
      el=plate("THE FEE IS NOT THE TIP", "@{is not the tip}", y=880, size=56, color="C6.accent")),
 dict(start="In 2015, two former Pizza Hut drivers sued", sfx=[('t02-paper:0.3', '0.05')],
      el=doc("foxb-drivers", [("delivery fees on orders illegally cuts into their tips", "drivers sued")], source="FOX BUSINESS · 2015 · ALLEGATIONS IN A LAWSUIT",
             fb=plate("2015 · TWO FORMER PIZZA HUT DRIVERS SUE", "0.2", y=880, size=40) + src("Fox Business · 2015", "0.3"))),
-dict(start="Their claim:", stock=K("driver-phone"), alt=(K("driver-driving"), "according to the drivers"), sfx=[('ep06-pop:0.25', '@{part of the tip}'), ('ep06-fall:0.3', "@{they didn't get any of it}")],
+dict(start="Their claim:", stock=K("driver-phone"), alt=(K("terminal-receipt"), "according to the drivers"), sfx=[('ep06-pop:0.25', '@{part of the tip}'), ('ep06-fall:0.3', "@{they didn't get any of it}")],
      el=plate("CUSTOMERS THOUGHT THE FEE WAS PART OF THE TIP", "@{customers saw}", y=880, size=36, out="@{according to the drivers}") +
-        plate("THE DRIVERS: WE GOT NONE OF IT", "@{according to the drivers}", y=880, size=42, color="C6.accent") + src("According to the lawsuit · 2015", "@{according to the drivers}")),
-dict(start="So here's your first move", stock=K("couple-pizza-to-go"), alt=(K("terminal-receipt"), "That five-dollar line"), sfx=[('ding:0.3', '@{pick it up yourself}'), ('ep06-pop:0.25', '@{just disappears}')],
+        plate("THE LAWSUIT: DRIVERS GOT NONE OF IT", "@{according to the drivers}", y=880, size=42, color="C6.accent") + src("According to the lawsuit · 2015", "@{according to the drivers}")),
+dict(start="So here's your first move", stock=K("couple-pizza-to-go"), alt=(K("dollar-bills"), "That five-dollar line"), sfx=[('ding:0.3', '@{pick it up yourself}'), ('ep06-pop:0.25', '@{just disappears}')],
      el=plate("MOVE #1 · PICK IT UP YOURSELF", "@{pick it up yourself}", y=880, size=46, color="C6.accent", out="@{That five-dollar line}") +
         plate("−$5 DELIVERY FEE", "@{That five-dollar line}", y=880, size=56, color="C6.money")),
 dict(start="So here's the trade", dim=0.0, sfx=[('t02-paper:0.3', '0.05'), ('ep06-counter:0.3', '@{about twenty-seven dollars}')],
@@ -216,14 +216,14 @@ dict(start="They didn't raise the price of the pizza", stock=K("boxes-front-door
         plate("…THEN CHARGED YOU TO BRING IT TO YOUR DOOR", "@{And then charged you}", y=880, size=38, color="C6.accent")),
 
 # ======================= PART 4 · ВСЕ ПРОДАЮТ КОРОБКУ =======================
-dict(start="And once Pizza Hut became just a box", tag=C4, hard=True, stock=K("pizza-box"), alt=(K("pizza-box2"), "Everybody sells a box"), sfx=[('ep06-whoosh:0.2', '0.05'), ('ep06-stamp:0.3', '@{Everybody sells a box}')],
+dict(start="And once Pizza Hut became just a box", tag=C4, hard=True, stock=K("man-pizza-kitchen"), alt=(K("pizza-box2"), "Everybody sells a box"), sfx=[('ep06-whoosh:0.2', '0.05'), ('ep06-stamp:0.3', '@{Everybody sells a box}')],
      el=plate("EVERYBODY SELLS A BOX", "@{Everybody sells a box}", y=880, size=52, color="C6.accent")),
 dict(start="By the late nineties, Little Caesars", stock=K("wm-littlecaesars"), alt=(K("slice-pull"), "About half"), sfx=[('ep06-kaching:0.3', '@{for five dollars}')],
      el=plate("LITTLE CAESARS · A LARGE, HOT-N-READY: $5", "@{for five dollars}", y=880, size=40, color="C6.accent", out="@{About half}") +
         plate("ABOUT HALF A PIZZA HUT STUFFED CRUST", "@{About half}", y=880, size=40) + src("Texas Monthly · photo: The Bushranger · CC BY-SA", "0.3")),
 dict(start="Domino's put a five ninety-nine deal", dim=0.0, sfx=[('ep06-kaching:0.3', '@{five ninety-nine}'), ('tick:0.3', '@{more than twelve years}')],
-     el='<Center y={420}><BigNum at={@{five ninety-nine}} size={230} color={C6.accent} label="DOMINO\'S MIX & MATCH">$5.99</BigNum></Center>' +
-        plate("THE SAME PRICE: 2009 → 2022", "@{more than twelve years}", y=840, size=44) + src("QSR Magazine · Restaurant Dive", "0.4")),
+     el='<Center y={420}><BigNum at={0.1} size={230} color={C6.accent} label="DOMINO\'S MIX & MATCH">$5.99</BigNum></Center>' +
+        plate("THE SAME PRICE: 2009 → 2022", "@{Then it left}", y=840, size=44) + src("QSR Magazine · Restaurant Dive", "0.4")),
 dict(start="A medium pizza, six bucks", stock=K("pepperoni-takeout-box"), sfx=[],
      el=plate("YOU KNEW WHAT YOU'D PAY", "@{You knew roughly}", y=880, size=46)),
 dict(start="In 2013, Pizza Hut still sold", sfx=[('t02-paper:0.3', '0.05')],
@@ -241,18 +241,18 @@ dict(start="For the whole year, sales at existing stores", sfx=[('t02-paper:0.3'
             fb='<Center y={440}><BigNum at={@{down five percent}} size={220} color={C6.loss} label="2025 · SALES AT EXISTING U.S. STORES">−5%</BigNum></Center>') +
         plate("Q1 2026: ANOTHER −4%", "@{Down another four percent}", y=960, size=44, color="C6.loss")),
 dict(start="So the closures came", stock=K("live-usat-closed"), clean=True, sfx=[('impact:0.35', '0.1')],
-     el=src("Footage: USA TODAY", "0.3")),
+     el=BAND + plate("SO THE CLOSURES CAME", "0.1", y=960, size=44, color="C6.accent") + src("Footage: USA TODAY", "0.3")),
 dict(start="Three hundred and seventy-five U.S. Pizza Huts", stock=None if has("qsr-250", "closing 375 U.S. restaurants") else K("closed-sign"), sfx=[('t02-paper:0.3', '0.05'), ('ep06-stamp:0.3', '@{two hundred and fifty more}')],
-     el=doc("qsr-250", [("closing 375 U.S. restaurants", "Three hundred and seventy-five")], source="QSR MAGAZINE · 2026",
+     el=doc("qsr-250", [("closing 375 U.S. restaurants", "Three hundred and seventy-five")], source="QSR MAGAZINE · 2026", focus="closing 375 U.S. restaurants", zoom=1.5,
             fb=plate("375 U.S. PIZZA HUTS CLOSED IN 2025", "0.1", y=880, size=42, color="C6.accent", out="@{two hundred and fifty more}")) +
         plate("+ ~250 MORE · FIRST HALF OF 2026", "@{two hundred and fifty more}", y=990, size=36, color="C6.accent")),
 dict(start="By the end of 2025, Pizza Hut was down", dim=0.0, sfx=[('ep06-fall:0.35', '@{six thousand three hundred}')],
-     el='<Center y={480}><StoreDots at={0.05} from={75} to={63} goneAt={@{six thousand three hundred}} cols={15} cell={70} /></Center>' + src("QSR Magazine · PMQ", "0.4")),
+     el='<Center y={480}><StoreDots at={0.05} from={75} to={63} goneAt={0.15} aAt={@{close to seventy-five hundred}} cols={15} cell={70} /></Center>' + src("QSR Magazine · PMQ", "0.4")),
 dict(start="If you want to see which chain gets the bill next", stock=K("door-sign-turn"), alt=(K("closed-sign"), "Every week"), sfx=[('ding:0.25', '@{subscribe}')],
      el='<Subscribe6 at={@{subscribe}} />' + plate("EVERY WEEK · ONE FAMOUS NAME · LINE BY LINE", "@{Every week}", y=880, size=34, color="C6.accent")),
 
 # ======================= PART 5 · ПРОДАНО =======================
-dict(start="So in November 2025, Pizza Hut's owner", tag=C5, hard=True, stock=K("stock-market"), alt=(K("documents"), "By September 1st"), sfx=[('ep06-whoosh:0.2', '0.05'), ('ep06-stamp:0.3', '@{the deal was done}')],
+dict(start="So in November 2025, Pizza Hut's owner", tag=C5, hard=True, stock=K("documents"), alt=(K("calendar"), "By September 1st"), sfx=[('ep06-whoosh:0.2', '0.05'), ('ep06-stamp:0.3', '@{the deal was done}')],
      el=plate("NOV 2025 · YUM PUTS A SALE ON THE TABLE", "@{made it official}", y=880, size=38, out="@{By September 1st}") +
         plate("SEPT 1, 2026 · DEAL DONE", "@{By September 1st}", y=880, size=46, color="C6.accent")),
 dict(start="A private equity firm called LongRange", sfx=[('t02-paper:0.3', '0.05'), ('ep06-kaching:0.3', '@{one point five billion}'), ('ep06-pop:0.25', '@{one point two}')],
@@ -261,7 +261,7 @@ dict(start="A private equity firm called LongRange", sfx=[('t02-paper:0.3', '0.0
 dict(start="Now remember that number from 1977", dim=0.0, sfx=[('ep06-pop:0.25', '@{Three hundred million}'), ('ep06-counter:0.35', '@{about one point six billion}')],
      el=plate("REMEMBER 1977?", "0.1", y=200, size=40, color="C6.accent") + '<Center x={620} y={440}><BigNum at={@{Three hundred million}} size={190} color={C6.money} label="PEPSICO · 1977">$300M</BigNum></Center>' +
         '<Center x={1320} y={440}><BigNum at={@{about one point six billion}} size={190} color={C6.accent} label="SAME MONEY · TODAY">≈$1.6B</BigNum></Center>' + src("Our calculation · BLS CPI-U", "@{about one point six billion}")),
-dict(start="Almost fifty years", stock=K("wm-elko"), sfx=[('ep06-counter:0.3', '@{nearly twenty thousand}')],
+dict(start="Almost fifty years", stock=K("wm-night-westampton"), sfx=[('ep06-counter:0.3', '@{nearly twenty thousand}')],
      el=plate("~4,000 → NEARLY 20,000 RESTAURANTS WORLDWIDE", "@{From four thousand}", y=880, size=40, color="C6.accent") + PH("Famartin · CC BY-SA 4.0")),
 dict(start="And in today's money, everything outside China", dim=0.0, sfx=[('ep06-coin:0.3', '0.1'), ('ep06-stamp:0.3', '@{Slightly less}')],
      el='<Center y={500}><MoneyStacks at={0.1} a={{ label: "PEPSI PAID · 1977", value: "≈$1.6B", h: 1.0, sub: "IN TODAY\'S MONEY" }} b={{ label: "SOLD · 2026", value: "~$1.5B", h: 0.94, sub: "OUTSIDE MAINLAND CHINA", at: @{sold for about} }} H={440} /></Center>' +
@@ -269,36 +269,36 @@ dict(start="And in today's money, everything outside China", dim=0.0, sfx=[('ep0
 dict(start="And Yum? On its books", sfx=[('t02-paper:0.3', '0.05'), ('ep06-kaching:0.3', '@{one point seven billion}')],
      el=doc("yum-q3", [("pre-tax gain of approximately $1.7 billion", "one point seven billion")], source="YUM! BRANDS · Q3 2026 RESULTS",
             fb='<Center y={440}><BigNum at={@{one point seven billion}} size={220} color={C6.money} label="YUM\'S PRE-TAX ACCOUNTING GAIN">$1.7B</BigNum></Center>')),
-dict(start="When the deal was announced, Yum's stock", stock=K("stacking-bills"), alt=(K("counting-money"), "Wall Street didn't"), sfx=[('rise:0.25', '@{three and a half percent}')],
+dict(start="When the deal was announced, Yum's stock", stock=K("stacking-bills"), sfx=[('rise:0.25', '@{three and a half percent}')],
      el=plate("YUM STOCK: UP AS MUCH AS 3.5% ON THE NEWS", "@{three and a half percent}", y=880, size=40, color="C6.money", out="@{Wall Street didn't}") +
         plate("WALL STREET DIDN'T MOURN THE RED ROOF", "@{Wall Street didn't}", y=880, size=40) + src("Bloomberg · via Spokesman-Review", "0.4")),
 dict(start="And what did the buyer say", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{rich heritage}')],
      el=doc("wapo-cost", [("rich heritage and a loyal customer base", "rich heritage")], source="WASHINGTON POST · VIA SPOKESMAN-REVIEW", inset=None,
             fb=quote("“…a rich heritage and a loyal customer base.”", "LONGRANGE CAPITAL", at="@{rich heritage}", size=84))),
-dict(start="The heritage is the red roof", stock=K("wm-former-lakeland"), alt=(K("wm-former-coyle"), "The same red roof"), sfx=[],
-     el=plate("THE SAME RED ROOF THEY SPENT YEARS WALKING AWAY FROM", "@{The same red roof}", y=880, size=36, color="C6.accent") + PH("Pokemonprime · Corey Coyle (former Pizza Huts)")),
+dict(start="The heritage is the red roof", stock=K("wm-elko"), alt=(K("wm-classic-kilmarnock"), "The same red roof"), sfx=[],
+     el=plate("THE SAME RED ROOF THEY SPENT YEARS WALKING AWAY FROM", "@{The same red roof}", y=880, size=36, color="C6.accent") + PH("Famartin · Aaron F. Stone · CC BY-SA")),
 dict(start="About ten weeks after the sale closed", sfx=[('t02-paper:0.3', '0.05')],
      el=doc("nrn-carney-top", [("Dan Carney has died", "Dan Carney died")], source="NATION'S RESTAURANT NEWS · NOV 2026", inset=None, zoom=0.75,
             fb=plate("NOV 13, 2026 · DAN CARNEY, 95", "@{Dan Carney died}", y=880, size=44)) +
         plate("NOV 13, 2026 · DAN CARNEY · 95", "@{He was ninety-five}", y=990, size=34)),
 dict(start="He was there for the start", stock=K("wm-first-wichita"), alt=(K("wm-randomretail"), "The biggest pizza chain"), sfx=[('ep06-coin:0.25', '@{The six hundred dollars}')],
      el=plate("$600", "@{The six hundred dollars}", y=880, size=56, color="C6.money", out="@{The first red roof}") +
-        plate("THE FIRST RED ROOF", "@{The first red roof}", y=880, size=44, out="@{The biggest pizza chain}") +
+        plate("THE FIRST PIZZA HUT · 1958", "@{The first red roof}", y=880, size=44, out="@{The biggest pizza chain}") +
         plate("THE BIGGEST PIZZA CHAIN IN THE WORLD", "@{The biggest pizza chain}", y=880, size=40)),
-dict(start="And he lived to see most of it sell", stock=K("wm-former-tworivers"), alt=(K("wm-closed-elkhart"), "in today's money"), sfx=[],
-     el=plate("SOLD FOR ABOUT WHAT PEPSI PAID IN 1977 · IN TODAY'S MONEY", "0.3", y=880, size=34, color="C6.accent") + PH("MichaelSteeber · Flickr (a former Pizza Hut)")),
+dict(start="And he lived to see most of it sell", stock=K("wm-former-fortvalley"), alt=(K("wm-closed-elkhart"), "in today's money"), sfx=[],
+     el=plate("SOLD FOR ABOUT WHAT PEPSI PAID IN 1977 · IN TODAY'S MONEY", "0.3", y=880, size=34, color="C6.accent") + PH("Michael Rivera · Bugsfroms (former Pizza Huts)")),
 
 # ======================= PART 6 · ДОРОГА НАЗАД =======================
 dict(start="But here's the part the spreadsheet missed", tag=C6x, hard=True, stock=K("wm-classic-kilmarnock"), sfx=[('ep06-whoosh:0.2', '0.05'), ('rise:0.3', '0.3')],
      el=plate("THE PART THE SPREADSHEET MISSED", "0.2", y=880, size=44, color="C6.accent")),
 dict(start="Tim Sparks runs ninety-four Pizza Huts", stock=K("live-fox-sparks"), clean=True, sfx=[],
-     el=src("Footage: Fox News · 2026", "0.3")),
+     el=BAND + plate("TIM SPARKS · FRANCHISEE · 94 PIZZA HUTS", "0.1", y=960, size=40, color="C6.accent") + src("Footage: Fox News · 2026", "0.3")),
 dict(start="For about nine years now", stock=K("live-cbs-aerial"), clean=True, alt=(K("wm-classic-kilmarnock"), "He's been turning them back"), sfx=[('ding:0.25', "@{He's been turning them back}")],
      el=src("Footage: CBS News · 2026", "0.3") + plate("HE'S BEEN TURNING THEM BACK", "@{He's been turning them back}", y=880, size=44, color="C6.accent")),
 dict(start="Thirty-eight so far", sfx=[('t02-paper:0.3', '0.05'), ('ep06-counter:0.3', '@{Thirty-eight so far}')],
      el=doc("wapo-sparks", [("38 of the 94 restaurants", "Thirty-eight so far")], source="WASHINGTON POST · VIA SPOKESMAN-REVIEW", zoom=0.85,
             fb='<Center y={440}><BigNum at={0.1} size={220} label="OF HIS 94 · TURNED BACK">38</BigNum></Center>')),
-dict(start="Red roof. Checkered tablecloths.", stock=K("live-cbs-interior"), clean=True, alt=(K("wm-interior-westampton"), "The red plastic cups"), sfx=[],
+dict(start="Red roof. Checkered tablecloths.", stock=K("live-cbs-interior"), clean=True, sfx=[],
      el=src("Footage: CBS News · 2026", "0.3")),
 dict(start="A classic makeover costs him", dim=0.0, sfx=[('ep06-kaching:0.25', '@{ninety to ninety-five thousand}'), ('ep06-kaching:0.25', '@{two hundred fifty to three hundred}'), ('ding:0.3', '@{the cheap option}')],
      el='<Center y={420}><TwoBars at={0.1} h={330} a={{ label: "CLASSIC MAKEOVER", value: "$90–95K", v: 92.5, color: C6.money }} b={{ label: "STANDARD REMODEL", value: "$250–300K", v: 275, color: C6.loss, at: @{two hundred fifty to three hundred} }} /></Center>' +
@@ -306,8 +306,8 @@ dict(start="A classic makeover costs him", dim=0.0, sfx=[('ep06-kaching:0.25', '
 dict(start="His own explanation is one sentence", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{lost our way}')],
      el=doc("wapo-lost", [("kind of lost our way", "kind of lost our way")], source="WASHINGTON POST · TIM SPARKS", inset=None,
             fb=quote("“I think that we kind of lost our way.”", "TIM SPARKS · FRANCHISEE, 94 PIZZA HUTS", at="0.3", size=88))),
-dict(start="And here's the kicker", stock=K("wm-stuffed-box"), alt=(K("wm-kalamazoo"), "when the company brought"), sfx=[],
-     el=plate("2019 · THE OLD RED-ROOF LOGO COMES BACK", "@{brought the old red-roof logo}", y=880, size=40, color="C6.accent") + PH("Famartin · CC BY-SA 4.0")),
+dict(start="And here's the kicker", stock=K("wm-stuffed-box"), alt=(K("wm-elko-night"), "Pizza Hut's own chief brand officer"), sfx=[],
+     el=plate("2019 · THE OLD RED-ROOF LOGO COMES BACK", "0.3", y=880, size=40, color="C6.accent") + PH("Famartin · CC BY-SA 4.0")),
 dict(start="We should never have lost sight", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{never have lost sight}')],
      el=doc("wapo-logo", [("should never have lost sight", "never have lost sight")], source="WASHINGTON POST · PIZZA HUT CHIEF BRAND OFFICER, 2019", inset=None,
             fb=quote("“We should never have lost sight of where we came from.”", "PIZZA HUT CHIEF BRAND OFFICER · 2019", at="0.2", size=78))),
@@ -318,7 +318,7 @@ dict(start="So until the rest of the chain finds", dim=0.0, sfx=[('ding:0.25', '
      el='''<Center y={560}><div style={{ scale: "1.45" }}><Checklist w={1000} items={[{ text: "Pick it up yourself when you can", at: @{Pick it up yourself} }, { text: "Delivery? Tip the driver separately", at: @{tip the driver separately} }, { text: "The fee is NOT the tip", at: @{The fee is not the tip} }, { text: "Compare the TOTAL at checkout, not the menu price", at: @{compare the total} }]} /></div></Center>''' +
         plate("HOW YOU DON'T GET PLAYED", "0.1", y=150, size=36, color="C6.accent")),
 dict(start="Pizza Hut sold you that booth", stock=K("empty-table-high"), alt=(K("wm-interior-westampton"), "Then it decided"), sfx=[],
-     el=plate("40 YEARS OF THE BOOTH", "0.2", y=880, size=44, out="@{Then it decided}") + plate("THEN: “YOU DON'T NEED IT”", "@{Then it decided}", y=880, size=44)),
+     el=plate("40 YEARS OF THE BOOTH", "0.2", y=880, size=44, out="@{Then it decided}") + plate("THEN IT DECIDED YOU DIDN'T NEED IT", "@{Then it decided}", y=880, size=42)),
 dict(start="Tim Sparks is betting you still do", stock=K("wm-hillsboro"), sfx=[('rise:0.3', '0.1')],
      el=plate("TIM SPARKS IS BETTING YOU STILL DO", "0.2", y=880, size=44, color="C6.accent") + PH("M.O. Stevens · CC BY-SA")),
 dict(start="When was the last time you sat", dim=0.0, end_pad=5.0, sfx=[('ding:0.3', '@{Tell me in the comments}')],

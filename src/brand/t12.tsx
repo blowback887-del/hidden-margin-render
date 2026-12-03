@@ -150,7 +150,7 @@ export const QuarterBars: React.FC<{ at?: number; vals: number[]; labels: string
 };
 
 /** Сетка точек-ресторанов: каждая точка = 100 ресторанов; в goneAt гаснут (from − to) точек. */
-export const StoreDots: React.FC<{ at?: number; from: number; to: number; goneAt: number; cols?: number; cell?: number; aLabel?: string; bLabel?: string }> = ({ at = 0.05, from, to, goneAt, cols = 15, cell = 64, aLabel = "2019 · ~7,500", bLabel = "END OF 2025 · ~6,300" }) => {
+export const StoreDots: React.FC<{ at?: number; from: number; to: number; goneAt: number; aAt?: number; cols?: number; cell?: number; aLabel?: string; bLabel?: string }> = ({ at = 0.05, from, to, goneAt, aAt, cols = 15, cell = 64, aLabel = "2019 · ~7,500", bLabel = "END OF 2025 · ~6,300" }) => {
   const { p } = useT();
   const gone = p(goneAt, goneAt + 1.6, Easing.inOut(Easing.cubic));
   const lost = from - to;
@@ -165,10 +165,10 @@ export const StoreDots: React.FC<{ at?: number; from: number; to: number; goneAt
         })}
       </div>
       <div style={{ display: "flex", gap: 120, fontFamily: SANS, fontWeight: 800, letterSpacing: "0.14em", fontSize: 32 }}>
-        <span style={{ color: C6.ink, opacity: 1 - 0.5 * gone }}>{aLabel}</span>
+        <span style={{ color: C6.ink, opacity: aAt !== undefined ? p(aAt, aAt + 0.3) : 1 - 0.5 * gone }}>{aLabel}</span>
         <span style={{ color: C6.loss, opacity: gone }}>{bLabel}</span>
       </div>
-      <div style={{ fontFamily: SANS, fontWeight: 600, letterSpacing: "0.16em", fontSize: 22, color: C6.mint }}>EACH ROOF = ~100 U.S. RESTAURANTS</div>
+      <div style={{ fontFamily: SANS, fontWeight: 700, letterSpacing: "0.14em", fontSize: 30, color: C6.mint }}>EACH ROOF = ~100 U.S. RESTAURANTS</div>
     </div>
   );
 };

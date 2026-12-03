@@ -19,8 +19,8 @@ setClips(CLIP_FN);
 type Beat = { from: number; to: number; tag?: [number, string, boolean]; hard?: boolean; cut?: boolean; back: React.ReactNode; el: React.ReactNode };
 const BEATS: Beat[] = [
   { from: 0.0, to: 6.94, back: (<><Stock6 n={1} dur={6.94} dim={0} graphics={true} />
-<Stock6 n={56} from={3.62} dur={6.94} dim={0} graphics={true} /></>), el: (<>
-<Source6 at={3.62}>Photo: Michael Rivera · CC BY-SA 4.0 (a former Pizza Hut)</Source6>
+<Stock6 n={67} from={3.62} dur={6.94} dim={0} graphics={true} /></>), el: (<>
+<Source6 at={3.62}>Photo: M.O. Stevens · CC BY-SA (Hillsboro, Oregon)</Source6>
 </>) },
   { from: 6.94, to: 14.3, back: (<><Stock6 n={52} dur={7.36} dim={0} graphics={true} />
 <Stock6 n={55} from={4.28} dur={7.36} dim={0} graphics={true} /></>), el: (<>
@@ -46,7 +46,7 @@ const BEATS: Beat[] = [
 <Stock6 n={66} from={4.24} dur={7.92} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={0.2} out={4.24} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.ink}>ONE FRANCHISE OWNER FIGURED IT OUT</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.24} from="fade"><Plate6 at={4.24}><Label6 at={4.24} size={42} color={C6.accent}>HIS FIX: ABOUT 1/3 OF A NORMAL REMODEL</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Aaron F. Stone · CC BY-SA (Pizza Hut Classic, Virginia)</Source6>
 </>) },
-  { from: 56.56, to: 60.56, tag: [2, "The Red Roof", true], hard: true, back: (<><Stock6 n={47} dur={4.0} dim={0} graphics={true} /></>), el: (<>
+  { from: 56.56, to: 60.56, tag: [2, "The Red Roof", true], hard: true, back: (<><Stock6 n={48} dur={4.0} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={46} color={C6.ink}>WICHITA, KANSAS · 1958</Label6></Plate6></In></Center>
 </>) },
   { from: 60.56, to: 63.24, back: (<><Stock6 n={63} dur={2.68} dim={0} graphics={true} /></>), el: (<>
@@ -59,9 +59,8 @@ const BEATS: Beat[] = [
 <ArchiveFx /></>), el: (<>
 <Center x={960} y={880}><In at={2.02} from="fade"><Plate6 at={2.02}><Label6 at={2.02} size={38} color={C6.ink}>THE SIGN DIDN'T HAVE ROOM FOR MORE LETTERS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
-  { from: 70.82, to: 75.26, back: (<><Stock6 n={50} dur={4.44} dim={0} graphics={true} sepia />
-<ArchiveFx /></>), el: (<>
-<Center x={960} y={880}><In at={1.72} from="fade"><Plate6 at={1.72}><Label6 at={1.72} size={40} color={C6.accent}>1971 · THE BIGGEST PIZZA CHAIN ON THE PLANET</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 70.82, to: 75.26, back: null, el: (<>
+<Drift><Center y={430}><BigNum at={0.1} size={260} color={C6.accent} label="1971 · THE BIGGEST PIZZA CHAIN ON THE PLANET">#1</BigNum></Center><Source6 at={0.4}>Nation's Restaurant News</Source6></Drift>
 </>) },
   { from: 75.26, to: 82.86, back: null, el: (<>
 <Evidence src="evidence/t12/foxb-carney.png" size={[2880, 1800]} dur={7.6} frame="screen" marks={[{ x: 598, y: 858, w: 214, h: 48, at: 2.96 }]} zoom={0.6} source="FOX BUSINESS · 2026" url="foxbusiness.com" /><Center x={960} y={990}><In at={5.28} from="fade"><Plate6 at={5.28}><Label6 at={5.28} size={36} color={C6.accent}>KEEP THAT NUMBER IN YOUR HEAD</Label6></Plate6></In></Center>
@@ -71,10 +70,10 @@ const BEATS: Beat[] = [
 <Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.ink}>IF YOU'RE OVER 40, YOU REMEMBER</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 86.42, to: 89.0, back: (<><Stock6 n={77} dur={2.58} dim={0} graphics={true} />
-<Stock6 n={74} from={1.26} dur={2.58} dim={0} graphics={true} /></>), el: (<>
-<Source6 at={1.26}>Photo: Famartin · CC BY-SA 4.0</Source6>
+<Stock6 n={79} from={1.26} dur={2.58} dim={0} graphics={true} /></>), el: (<>
+<Source6 at={0.3}>Photo: Famartin · CC BY-SA 4.0</Source6><Source6 at={1.26}>Footage: CBS News · 2026</Source6>
 </>) },
-  { from: 89.0, to: 93.5, back: (<><Stock6 n={20} dur={4.5} dim={0} graphics={true} />
+  { from: 89.0, to: 93.5, back: (<><Stock6 n={31} dur={4.5} dim={0} graphics={true} />
 <Stock6 n={21} from={2.7} dur={4.5} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={2.7} from="fade"><Plate6 at={2.7}><Label6 at={2.7} size={40} color={C6.ink}>THE SALAD BAR YOU HIT TWICE</Label6></Plate6></In></Center>
 </>) },
@@ -139,27 +138,27 @@ const BEATS: Beat[] = [
   { from: 196.68, to: 201.34, back: null, el: (<>
 <Drift><Center y={450}><BigNum at={0.1} size={240} color={C6.money} label="DOMINO'S QUARTERLY NET INCOME · Q2 2020">+28%</BigNum></Center><Source6 at={0.4}>Domino's Q2 2020 results</Source6></Drift>
 </>) },
-  { from: 201.34, to: 209.76, back: null, el: (<>
-<Evidence src="evidence/t12/tm-classic.png" size={[2880, 1800]} dur={8.42} frame="screen" marks={[{ x: 1422, y: 1720, w: 252, h: 42, at: 4.56 }]} zoom={0.55} source="TEXAS MONTHLY · 2019" url="texasmonthly.com" />
+  { from: 201.34, to: 209.76, back: (<><Stock6 n={74} dur={8.42} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={880}><In at={4.56} from="fade"><Plate6 at={4.56}><Label6 at={4.56} size={32} color={C6.accent}>THE DINING ROOM: CARDBOARD BOXES · PLASTIC FORKS · ORDER AT THE COUNTER</Label6></Plate6></In></Center><Source6 at={0.3}>Texas Monthly · 2019 · photo: Famartin · CC BY-SA 4.0</Source6>
 </>) },
-  { from: 209.76, to: 211.62, back: (<><Stock6 n={13} dur={1.86} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.ink}>WHAT REPLACED THE BOOTH</Label6></Plate6></In></Center>
+  { from: 209.76, to: 211.62, back: (<><Stock6 n={70} dur={1.86} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.ink}>WHAT REPLACED THE BOOTH</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Windell Oskay · CC BY 2.0</Source6>
 </>) },
   { from: 211.62, to: 220.3, back: null, el: (<>
 <Evidence src="evidence/t12/hustle-fee.png" size={[2880, 1800]} dur={8.68} frame="screen" marks={[{ x: 1583, y: 700, w: 395, h: 48, at: 3.28 }, { x: 1854, y: 752, w: 186, h: 48, at: 7.14 }]} zoom={0.85} inset={{ src: "evidence/t12/hustle-top.png", size: [2880, 1800] }} source="THE HUSTLE · FEB 2025" url="thehustle.co" />
 </>) },
-  { from: 220.3, to: 222.96, back: (<><Stock6 n={12} dur={2.66} dim={0} graphics={true} /></>), el: (<>
+  { from: 220.3, to: 222.96, back: (<><Stock6 n={15} dur={2.66} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={0.94} from="fade"><Plate6 at={0.94}><Label6 at={0.94} size={56} color={C6.accent}>THE FEE IS NOT THE TIP</Label6></Plate6></In></Center>
 </>) },
   { from: 222.96, to: 226.52, back: null, el: (<>
 <Evidence src="evidence/t12/foxb-drivers.png" size={[2880, 1800]} dur={3.56} frame="screen" marks={[{ x: 384, y: 666, w: 1176, h: 112, at: 2.26 }]} zoom={0.9} source="FOX BUSINESS · 2015 · ALLEGATIONS IN A LAWSUIT" url="foxbusiness.com" />
 </>) },
   { from: 226.52, to: 234.38, back: (<><Stock6 n={16} dur={7.86} dim={0} graphics={true} />
-<Stock6 n={15} from={4.82} dur={7.86} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={1.0} out={4.82} from="fade"><Plate6 at={1.0}><Label6 at={1.0} size={36} color={C6.ink}>CUSTOMERS THOUGHT THE FEE WAS PART OF THE TIP</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.82} from="fade"><Plate6 at={4.82}><Label6 at={4.82} size={42} color={C6.accent}>THE DRIVERS: WE GOT NONE OF IT</Label6></Plate6></In></Center><Source6 at={4.82}>According to the lawsuit · 2015</Source6>
+<Stock6 n={43} from={4.82} dur={7.86} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={880}><In at={1.0} out={4.82} from="fade"><Plate6 at={1.0}><Label6 at={1.0} size={36} color={C6.ink}>CUSTOMERS THOUGHT THE FEE WAS PART OF THE TIP</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.82} from="fade"><Plate6 at={4.82}><Label6 at={4.82} size={42} color={C6.accent}>THE LAWSUIT: DRIVERS GOT NONE OF IT</Label6></Plate6></In></Center><Source6 at={4.82}>According to the lawsuit · 2015</Source6>
 </>) },
   { from: 234.38, to: 242.96, back: (<><Stock6 n={35} dur={8.58} dim={0} graphics={true} />
-<Stock6 n={43} from={5.14} dur={8.58} dim={0} graphics={true} /></>), el: (<>
+<Stock6 n={39} from={5.14} dur={8.58} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={4.2} out={5.14} from="fade"><Plate6 at={4.2}><Label6 at={4.2} size={46} color={C6.accent}>MOVE #1 · PICK IT UP YOURSELF</Label6></Plate6></In></Center><Center x={960} y={880}><In at={5.14} from="fade"><Plate6 at={5.14}><Label6 at={5.14} size={56} color={C6.money}>−$5 DELIVERY FEE</Label6></Plate6></In></Center>
 </>) },
   { from: 242.96, to: 256.26, back: null, el: (<>
@@ -172,7 +171,7 @@ const BEATS: Beat[] = [
 <Stock6 n={14} from={4.44} dur={7.7} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={2.08} out={4.44} from="fade"><Plate6 at={2.08}><Label6 at={2.08} size={38} color={C6.ink}>THEY TOOK AWAY EVERYTHING THAT CAME WITH IT</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.44} from="fade"><Plate6 at={4.44}><Label6 at={4.44} size={38} color={C6.accent}>…THEN CHARGED YOU TO BRING IT TO YOUR DOOR</Label6></Plate6></In></Center>
 </>) },
-  { from: 270.32, to: 276.42, tag: [4, "Everybody Sells a Box", true], hard: true, back: (<><Stock6 n={8} dur={6.1} dim={0} graphics={true} />
+  { from: 270.32, to: 276.42, tag: [4, "Everybody Sells a Box", true], hard: true, back: (<><Stock6 n={44} dur={6.1} dim={0} graphics={true} />
 <Stock6 n={9} from={4.2} dur={6.1} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={4.2} from="fade"><Plate6 at={4.2}><Label6 at={4.2} size={52} color={C6.accent}>EVERYBODY SELLS A BOX</Label6></Plate6></In></Center>
 </>) },
@@ -181,7 +180,7 @@ const BEATS: Beat[] = [
 <Center x={960} y={880}><In at={3.76} out={5.26} from="fade"><Plate6 at={3.76}><Label6 at={3.76} size={40} color={C6.accent}>LITTLE CAESARS · A LARGE, HOT-N-READY: $5</Label6></Plate6></In></Center><Center x={960} y={880}><In at={5.26} from="fade"><Plate6 at={5.26}><Label6 at={5.26} size={40} color={C6.ink}>ABOUT HALF A PIZZA HUT STUFFED CRUST</Label6></Plate6></In></Center><Source6 at={0.3}>Texas Monthly · photo: The Bushranger · CC BY-SA</Source6>
 </>) },
   { from: 284.92, to: 292.66, back: null, el: (<>
-<Drift><Center y={420}><BigNum at={0.88} size={230} color={C6.accent} label="DOMINO'S MIX & MATCH">$5.99</BigNum></Center><Center x={960} y={840}><In at={5.76} from="fade"><Plate6 at={5.76}><Label6 at={5.76} size={44} color={C6.ink}>THE SAME PRICE: 2009 → 2022</Label6></Plate6></In></Center><Source6 at={0.4}>QSR Magazine · Restaurant Dive</Source6></Drift>
+<Drift><Center y={420}><BigNum at={0.1} size={230} color={C6.accent} label="DOMINO'S MIX & MATCH">$5.99</BigNum></Center><Center x={960} y={840}><In at={3.7} from="fade"><Plate6 at={3.7}><Label6 at={3.7} size={44} color={C6.ink}>THE SAME PRICE: 2009 → 2022</Label6></Plate6></In></Center><Source6 at={0.4}>QSR Magazine · Restaurant Dive</Source6></Drift>
 </>) },
   { from: 292.66, to: 297.06, back: (<><Stock6 n={7} dur={4.4} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={1.9} from="fade"><Plate6 at={1.9}><Label6 at={1.9} size={46} color={C6.ink}>YOU KNEW WHAT YOU'D PAY</Label6></Plate6></In></Center>
@@ -203,20 +202,20 @@ const BEATS: Beat[] = [
 <Evidence src="evidence/t12/qsr-250-sss.png" size={[2880, 1800]} dur={8.2} frame="screen" marks={[{ x: 272, y: 621, w: 214, h: 44, at: 2.74 }]} zoom={0.9} source="QSR MAGAZINE · 2026" url="qsrmagazine.com" /><Center x={960} y={960}><In at={6.4} from="fade"><Plate6 at={6.4}><Label6 at={6.4} size={44} color={C6.loss}>Q1 2026: ANOTHER −4%</Label6></Plate6></In></Center>
 </>) },
   { from: 337.14, to: 340.44, back: (<><Stock6 n={81} dur={3.3} dim={0} graphics={false} /></>), el: (<>
-<Source6 at={0.3}>Footage: USA TODAY</Source6>
+<div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 270, background: "linear-gradient(180deg, rgba(4,30,38,0) 0%, rgba(4,30,38,.96) 28%, #04202a 100%)" }} /><Center x={960} y={960}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={44} color={C6.accent}>SO THE CLOSURES CAME</Label6></Plate6></In></Center><Source6 at={0.3}>Footage: USA TODAY</Source6>
 </>) },
   { from: 340.44, to: 348.2, back: null, el: (<>
-<Evidence src="evidence/t12/qsr-250.png" size={[2880, 1800]} dur={7.76} frame="screen" marks={[{ x: 554, y: 659, w: 442, h: 44, at: 0.05 }]} zoom={0.9} source="QSR MAGAZINE · 2026" url="qsrmagazine.com" /><Center x={960} y={990}><In at={4.14} from="fade"><Plate6 at={4.14}><Label6 at={4.14} size={36} color={C6.accent}>+ ~250 MORE · FIRST HALF OF 2026</Label6></Plate6></In></Center>
+<Evidence src="evidence/t12/qsr-250.png" size={[2880, 1800]} dur={7.76} frame="screen" marks={[{ x: 554, y: 659, w: 442, h: 44, at: 0.05 }]} focus={{ x: 554, y: 659, w: 442, h: 44 }} zoom={1.5} source="QSR MAGAZINE · 2026" url="qsrmagazine.com" /><Center x={960} y={990}><In at={4.14} from="fade"><Plate6 at={4.14}><Label6 at={4.14} size={36} color={C6.accent}>+ ~250 MORE · FIRST HALF OF 2026</Label6></Plate6></In></Center>
 </>) },
   { from: 348.2, to: 358.8, back: null, el: (<>
-<Drift><Center y={480}><StoreDots at={0.05} from={75} to={63} goneAt={3.6} cols={15} cell={70} /></Center><Source6 at={0.4}>QSR Magazine · PMQ</Source6></Drift>
+<Drift><Center y={480}><StoreDots at={0.05} from={75} to={63} goneAt={0.15} aAt={8.16} cols={15} cell={70} /></Center><Source6 at={0.4}>QSR Magazine · PMQ</Source6></Drift>
 </>) },
   { from: 358.8, to: 367.26, back: (<><Stock6 n={4} dur={8.46} dim={0} graphics={true} />
 <Stock6 n={3} from={3.38} dur={8.46} dim={0} graphics={true} /></>), el: (<>
 <Subscribe6 at={2.48} /><Center x={960} y={880}><In at={3.38} from="fade"><Plate6 at={3.38}><Label6 at={3.38} size={34} color={C6.accent}>EVERY WEEK · ONE FAMOUS NAME · LINE BY LINE</Label6></Plate6></In></Center>
 </>) },
-  { from: 367.26, to: 379.94, tag: [5, "Sold", true], hard: true, back: (<><Stock6 n={40} dur={12.68} dim={0} graphics={true} />
-<Stock6 n={34} from={8.64} dur={12.68} dim={0} graphics={true} /></>), el: (<>
+  { from: 367.26, to: 379.94, tag: [5, "Sold", true], hard: true, back: (<><Stock6 n={34} dur={12.68} dim={0} graphics={true} />
+<Stock6 n={42} from={8.64} dur={12.68} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={3.26} out={8.64} from="fade"><Plate6 at={3.26}><Label6 at={3.26} size={38} color={C6.ink}>NOV 2025 · YUM PUTS A SALE ON THE TABLE</Label6></Plate6></In></Center><Center x={960} y={880}><In at={8.64} from="fade"><Plate6 at={8.64}><Label6 at={8.64} size={46} color={C6.accent}>SEPT 1, 2026 · DEAL DONE</Label6></Plate6></In></Center>
 </>) },
   { from: 379.94, to: 392.6, back: null, el: (<>
@@ -225,7 +224,7 @@ const BEATS: Beat[] = [
   { from: 392.6, to: 403.94, back: null, el: (<>
 <Drift><Center x={960} y={200}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={40} color={C6.accent}>REMEMBER 1977?</Label6></Plate6></In></Center><Center x={620} y={440}><BigNum at={3.04} size={190} color={C6.money} label="PEPSICO · 1977">$300M</BigNum></Center><Center x={1320} y={440}><BigNum at={7.96} size={190} color={C6.accent} label="SAME MONEY · TODAY">≈$1.6B</BigNum></Center><Source6 at={7.96}>Our calculation · BLS CPI-U</Source6></Drift>
 </>) },
-  { from: 403.94, to: 410.9, back: (<><Stock6 n={76} dur={6.96} dim={0} graphics={true} /></>), el: (<>
+  { from: 403.94, to: 410.9, back: (<><Stock6 n={75} dur={6.96} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={2.54} from="fade"><Plate6 at={2.54}><Label6 at={2.54} size={40} color={C6.accent}>~4,000 → NEARLY 20,000 RESTAURANTS WORLDWIDE</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Famartin · CC BY-SA 4.0</Source6>
 </>) },
   { from: 410.9, to: 419.16, back: null, el: (<>
@@ -234,33 +233,32 @@ const BEATS: Beat[] = [
   { from: 419.16, to: 427.28, back: null, el: (<>
 <Evidence src="evidence/t12/yum-q3.png" size={[2880, 1800]} dur={8.12} frame="screen" marks={[{ x: 1257, y: 600, w: 610, h: 38, at: 5.48 }]} zoom={0.9} source="YUM! BRANDS · Q3 2026 RESULTS" url="financialcontent.com" />
 </>) },
-  { from: 427.28, to: 434.58, back: (<><Stock6 n={38} dur={7.3} dim={0} graphics={true} />
-<Stock6 n={37} from={4.52} dur={7.3} dim={0} graphics={true} /></>), el: (<>
+  { from: 427.28, to: 434.58, back: (<><Stock6 n={38} dur={7.3} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={3.2} out={4.52} from="fade"><Plate6 at={3.2}><Label6 at={3.2} size={40} color={C6.money}>YUM STOCK: UP AS MUCH AS 3.5% ON THE NEWS</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.52} from="fade"><Plate6 at={4.52}><Label6 at={4.52} size={40} color={C6.ink}>WALL STREET DIDN'T MOURN THE RED ROOF</Label6></Plate6></In></Center><Source6 at={0.4}>Bloomberg · via Spokesman-Review</Source6>
 </>) },
   { from: 434.58, to: 440.28, back: null, el: (<>
 <Evidence src="evidence/t12/wapo-cost.png" size={[2880, 1800]} dur={5.7} frame="screen" marks={[{ x: 195, y: 655, w: 562, h: 40, at: 2.42 }]} zoom={0.9} source="WASHINGTON POST · VIA SPOKESMAN-REVIEW" url="spokesman.com" />
 </>) },
-  { from: 440.28, to: 446.94, back: (<><Stock6 n={58} dur={6.66} dim={0} graphics={true} />
-<Stock6 n={57} from={2.2} dur={6.66} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={2.2} from="fade"><Plate6 at={2.2}><Label6 at={2.2} size={36} color={C6.accent}>THE SAME RED ROOF THEY SPENT YEARS WALKING AWAY FROM</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Pokemonprime · Corey Coyle (former Pizza Huts)</Source6>
+  { from: 440.28, to: 446.94, back: (<><Stock6 n={76} dur={6.66} dim={0} graphics={true} />
+<Stock6 n={62} from={2.2} dur={6.66} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={880}><In at={2.2} from="fade"><Plate6 at={2.2}><Label6 at={2.2} size={36} color={C6.accent}>THE SAME RED ROOF THEY SPENT YEARS WALKING AWAY FROM</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Famartin · Aaron F. Stone · CC BY-SA</Source6>
 </>) },
   { from: 446.94, to: 454.02, back: null, el: (<>
 <Evidence src="evidence/t12/nrn-carney-top.png" size={[2880, 1800]} dur={7.08} frame="screen" marks={[{ x: 1126, y: 598, w: 667, h: 88, at: 4.02 }]} zoom={0.75} source="NATION'S RESTAURANT NEWS · NOV 2026" url="nrn.com" /><Center x={960} y={990}><In at={5.5} from="fade"><Plate6 at={5.5}><Label6 at={5.5} size={34} color={C6.ink}>NOV 13, 2026 · DAN CARNEY · 95</Label6></Plate6></In></Center>
 </>) },
   { from: 454.02, to: 461.54, back: (<><Stock6 n={63} dur={7.52} dim={0} graphics={true} />
 <Stock6 n={65} from={4.56} dur={7.52} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={1.68} out={3.26} from="fade"><Plate6 at={1.68}><Label6 at={1.68} size={56} color={C6.money}>$600</Label6></Plate6></In></Center><Center x={960} y={880}><In at={3.26} out={4.56} from="fade"><Plate6 at={3.26}><Label6 at={3.26} size={44} color={C6.ink}>THE FIRST RED ROOF</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.56} from="fade"><Plate6 at={4.56}><Label6 at={4.56} size={40} color={C6.ink}>THE BIGGEST PIZZA CHAIN IN THE WORLD</Label6></Plate6></In></Center>
+<Center x={960} y={880}><In at={1.68} out={3.26} from="fade"><Plate6 at={1.68}><Label6 at={1.68} size={56} color={C6.money}>$600</Label6></Plate6></In></Center><Center x={960} y={880}><In at={3.26} out={4.56} from="fade"><Plate6 at={3.26}><Label6 at={3.26} size={44} color={C6.ink}>THE FIRST PIZZA HUT · 1958</Label6></Plate6></In></Center><Center x={960} y={880}><In at={4.56} from="fade"><Plate6 at={4.56}><Label6 at={4.56} size={40} color={C6.ink}>THE BIGGEST PIZZA CHAIN IN THE WORLD</Label6></Plate6></In></Center>
 </>) },
-  { from: 461.54, to: 468.62, back: (<><Stock6 n={61} dur={7.08} dim={0} graphics={true} />
+  { from: 461.54, to: 468.62, back: (<><Stock6 n={53} dur={7.08} dim={0} graphics={true} />
 <Stock6 n={52} from={4.74} dur={7.08} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={34} color={C6.accent}>SOLD FOR ABOUT WHAT PEPSI PAID IN 1977 · IN TODAY'S MONEY</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: MichaelSteeber · Flickr (a former Pizza Hut)</Source6>
+<Center x={960} y={880}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={34} color={C6.accent}>SOLD FOR ABOUT WHAT PEPSI PAID IN 1977 · IN TODAY'S MONEY</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Michael Rivera · Bugsfroms (former Pizza Huts)</Source6>
 </>) },
   { from: 468.62, to: 471.46, tag: [6, "The Way Back", true], hard: true, back: (<><Stock6 n={62} dur={2.84} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.accent}>THE PART THE SPREADSHEET MISSED</Label6></Plate6></In></Center>
 </>) },
   { from: 471.46, to: 474.78, back: (<><Stock6 n={80} dur={3.32} dim={0} graphics={false} /></>), el: (<>
-<Source6 at={0.3}>Footage: Fox News · 2026</Source6>
+<div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 270, background: "linear-gradient(180deg, rgba(4,30,38,0) 0%, rgba(4,30,38,.96) 28%, #04202a 100%)" }} /><Center x={960} y={960}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={40} color={C6.accent}>TIM SPARKS · FRANCHISEE · 94 PIZZA HUTS</Label6></Plate6></In></Center><Source6 at={0.3}>Footage: Fox News · 2026</Source6>
 </>) },
   { from: 474.78, to: 480.62, back: (<><Stock6 n={78} dur={5.84} dim={0} graphics={false} />
 <Stock6 n={62} from={3.78} dur={5.84} dim={0} graphics={false} /></>), el: (<>
@@ -269,8 +267,7 @@ const BEATS: Beat[] = [
   { from: 480.62, to: 483.76, back: null, el: (<>
 <Evidence src="evidence/t12/wapo-sparks.png" size={[2880, 1800]} dur={3.14} frame="screen" marks={[{ x: 357, y: 763, w: 338, h: 40, at: 0.05 }]} zoom={0.85} inset={{ src: "evidence/t12/wapo-top.png", size: [2880, 1800] }} source="WASHINGTON POST · VIA SPOKESMAN-REVIEW" url="spokesman.com" />
 </>) },
-  { from: 483.76, to: 489.38, back: (<><Stock6 n={79} dur={5.62} dim={0} graphics={false} />
-<Stock6 n={74} from={3.32} dur={5.62} dim={0} graphics={false} /></>), el: (<>
+  { from: 483.76, to: 489.38, back: (<><Stock6 n={79} dur={5.62} dim={0} graphics={false} /></>), el: (<>
 <Source6 at={0.3}>Footage: CBS News · 2026</Source6>
 </>) },
   { from: 489.38, to: 502.0, back: null, el: (<>
@@ -280,8 +277,8 @@ const BEATS: Beat[] = [
 <Evidence src="evidence/t12/wapo-lost.png" size={[2880, 1800]} dur={6.02} frame="screen" marks={[{ x: 1072, y: 709, w: 288, h: 40, at: 3.64 }]} zoom={0.9} source="WASHINGTON POST · TIM SPARKS" url="spokesman.com" />
 </>) },
   { from: 508.02, to: 517.32, back: (<><Stock6 n={73} dur={9.3} dim={0} graphics={true} />
-<Stock6 n={64} from={6.08} dur={9.3} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={6.98} from="fade"><Plate6 at={6.98}><Label6 at={6.98} size={40} color={C6.accent}>2019 · THE OLD RED-ROOF LOGO COMES BACK</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Famartin · CC BY-SA 4.0</Source6>
+<Stock6 n={77} from={1.34} dur={9.3} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={880}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={40} color={C6.accent}>2019 · THE OLD RED-ROOF LOGO COMES BACK</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Famartin · CC BY-SA 4.0</Source6>
 </>) },
   { from: 517.32, to: 520.68, back: null, el: (<>
 <Evidence src="evidence/t12/wapo-logo.png" size={[2880, 1800]} dur={3.36} frame="screen" marks={[{ x: 1135, y: 655, w: 402, h: 40, at: 0.38 }]} zoom={0.9} source="WASHINGTON POST · PIZZA HUT CHIEF BRAND OFFICER, 2019" url="spokesman.com" />
@@ -294,7 +291,7 @@ const BEATS: Beat[] = [
 </>) },
   { from: 541.72, to: 547.36, back: (<><Stock6 n={19} dur={5.64} dim={0} graphics={true} />
 <Stock6 n={74} from={3.58} dur={5.64} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={880}><In at={0.2} out={3.58} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.ink}>40 YEARS OF THE BOOTH</Label6></Plate6></In></Center><Center x={960} y={880}><In at={3.58} from="fade"><Plate6 at={3.58}><Label6 at={3.58} size={44} color={C6.ink}>THEN: “YOU DON'T NEED IT”</Label6></Plate6></In></Center>
+<Center x={960} y={880}><In at={0.2} out={3.58} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.ink}>40 YEARS OF THE BOOTH</Label6></Plate6></In></Center><Center x={960} y={880}><In at={3.58} from="fade"><Plate6 at={3.58}><Label6 at={3.58} size={42} color={C6.ink}>THEN IT DECIDED YOU DIDN'T NEED IT</Label6></Plate6></In></Center>
 </>) },
   { from: 547.36, to: 550.32, back: (<><Stock6 n={67} dur={2.96} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={880}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.accent}>TIM SPARKS IS BETTING YOU STILL DO</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: M.O. Stevens · CC BY-SA</Source6>
