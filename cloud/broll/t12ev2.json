@@ -1,0 +1,263 @@
+{
+ "out": "public/broll/t12ev2",
+ "sheet": "public/research/t12ev2-evidence-sheet.jpg",
+ "evidence_out": "public/evidence/t12",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "foxb-sale-top",
+   "url": "https://www.foxbusiness.com/markets/pizza-hut-sold-private-equity-firm-2-7b",
+   "html": "public/research/snap/t12-foxb-sale.html",
+   "find": [
+    "Pizza Hut for $2.7B"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "foxb-sale",
+   "url": "https://www.foxbusiness.com/markets/pizza-hut-sold-private-equity-firm-2-7b",
+   "html": "public/research/snap/t12-foxb-sale.html",
+   "find": [
+    "approximately $1.5 billion",
+    "roughly $1.2 billion"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "foxb-drivers",
+   "url": "https://www.foxbusiness.com/markets/2-former-deliver-drivers-sue-pizza-hut-saying-fees-illegally-cut-into-tips",
+   "html": "public/research/snap/t12-foxb-drivers.html",
+   "find": [
+    "delivery fees on orders illegally cuts into their tips"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "foxb-carney",
+   "url": "https://www.foxbusiness.com/business-leaders/pizza-hut-co-founder-dan-carney-who-turned-600-loan-from-mom-global-restaurant-empire-dead-95",
+   "html": "public/research/snap/t12-foxb-carney.html",
+   "find": [
+    "$300 million"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "tm-classic",
+   "url": "https://www.texasmonthly.com/food/pizza-hut-classic/",
+   "html": "public/research/snap/t12-tm-classic.html",
+   "find": [
+    "cardboard boxes",
+    "five bucks"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "cbs-npc",
+   "url": "https://www.cbsnews.com/news/pizza-hut-close-300-restaurants/",
+   "html": "public/research/snap/t12-cbs-npc.html",
+   "find": [
+    "Up to 300 Pizza Hut restaurants will be closed",
+    "most of them dine-in"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "rb-shift",
+   "url": "https://www.restaurantbusinessonline.com/financing/was-pizza-huts-shift-away-full-service-mistake-its-complicated",
+   "html": "public/research/snap/t12-rb-shift.html",
+   "find": [
+    "biggest service model shift"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    "[class*=paywall]",
+    "[class*=meter]",
+    "[id*=paywall]"
+   ]
+  },
+  {
+   "name": "wapo-top",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "red-roof nostalgia"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".Mg2-connext",
+    "[id^=ConneXt]",
+    "#adb-mb-anchor-container",
+    "[class*=Mg2]",
+    "[class*=mg2]"
+   ]
+  },
+  {
+   "name": "wapo-sparks",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "38 of the 94 restaurants"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".Mg2-connext",
+    "[id^=ConneXt]",
+    "#adb-mb-anchor-container",
+    "[class*=Mg2]",
+    "[class*=mg2]"
+   ]
+  },
+  {
+   "name": "wapo-lost",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "kind of lost our way"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".Mg2-connext",
+    "[id^=ConneXt]",
+    "#adb-mb-anchor-container",
+    "[class*=Mg2]",
+    "[class*=mg2]"
+   ]
+  },
+  {
+   "name": "wapo-cost",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "rich heritage and a loyal customer base",
+    "$90,000 to $95,000"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".Mg2-connext",
+    "[id^=ConneXt]",
+    "#adb-mb-anchor-container",
+    "[class*=Mg2]",
+    "[class*=mg2]"
+   ]
+  },
+  {
+   "name": "wapo-logo",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "should never have lost sight"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".Mg2-connext",
+    "[id^=ConneXt]",
+    "#adb-mb-anchor-container",
+    "[class*=Mg2]",
+    "[class*=mg2]"
+   ]
+  }
+ ]
+}
