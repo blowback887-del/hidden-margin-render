@@ -1,0 +1,938 @@
+[
+{
+"text": "There",
+"start": 0.0,
+"end": 0.22,
+"part": 1
+},
+{
+"text": "used",
+"start": 0.22,
+"end": 0.46,
+"part": 1
+},
+{
+"text": "to",
+"start": 0.46,
+"end": 0.62,
+"part": 1
+},
+{
+"text": "be",
+"start": 0.62,
+"end": 0.74,
+"part": 1
+},
+{
+"text": "a",
+"start": 0.74,
+"end": 0.94,
+"part": 1
+},
+{
+"text": "Pizza",
+"start": 0.94,
+"end": 1.18,
+"part": 1
+},
+{
+"text": "Hut",
+"start": 1.18,
+"end": 1.38,
+"part": 1
+},
+{
+"text": "in",
+"start": 1.38,
+"end": 1.64,
+"part": 1
+},
+{
+"text": "almost",
+"start": 1.64,
+"end": 1.98,
+"part": 1
+},
+{
+"text": "every",
+"start": 1.98,
+"end": 2.58,
+"part": 1
+},
+{
+"text": "town",
+"start": 2.58,
+"end": 2.94,
+"part": 1
+},
+{
+"text": "in",
+"start": 2.94,
+"end": 3.18,
+"part": 1
+},
+{
+"text": "America,",
+"start": 3.18,
+"end": 3.7,
+"part": 1
+},
+{
+"text": "with",
+"start": 3.7,
+"end": 4.34,
+"part": 1
+},
+{
+"text": "a",
+"start": 4.34,
+"end": 4.54,
+"part": 1
+},
+{
+"text": "red",
+"start": 4.54,
+"end": 4.76,
+"part": 1
+},
+{
+"text": "roof",
+"start": 4.76,
+"end": 5.02,
+"part": 1
+},
+{
+"text": "you",
+"start": 5.02,
+"end": 5.18,
+"part": 1
+},
+{
+"text": "could",
+"start": 5.18,
+"end": 5.34,
+"part": 1
+},
+{
+"text": "spot",
+"start": 5.34,
+"end": 5.66,
+"part": 1
+},
+{
+"text": "from",
+"start": 5.66,
+"end": 5.88,
+"part": 1
+},
+{
+"text": "the",
+"start": 5.88,
+"end": 6.08,
+"part": 1
+},
+{
+"text": "highway.",
+"start": 6.08,
+"end": 6.44,
+"part": 1
+},
+{
+"text": "This",
+"start": 7.04,
+"end": 7.18,
+"part": 1
+},
+{
+"text": "September,",
+"start": 7.18,
+"end": 7.72,
+"part": 1
+},
+{
+"text": "the",
+"start": 8.0,
+"end": 8.14,
+"part": 1
+},
+{
+"text": "corporate",
+"start": 8.14,
+"end": 8.46,
+"part": 1
+},
+{
+"text": "family",
+"start": 8.46,
+"end": 8.86,
+"part": 1
+},
+{
+"text": "that",
+"start": 8.86,
+"end": 9.08,
+"part": 1
+},
+{
+"text": "owned",
+"start": 9.08,
+"end": 9.28,
+"part": 1
+},
+{
+"text": "it",
+"start": 9.28,
+"end": 9.44,
+"part": 1
+},
+{
+"text": "for",
+"start": 9.44,
+"end": 9.6,
+"part": 1
+},
+{
+"text": "almost",
+"start": 9.6,
+"end": 9.94,
+"part": 1
+},
+{
+"text": "50",
+"start": 9.94,
+"end": 10.44,
+"part": 1
+},
+{
+"text": "years,",
+"start": 10.44,
+"end": 10.96,
+"part": 1
+},
+{
+"text": "first",
+"start": 11.3,
+"end": 11.48,
+"part": 1
+},
+{
+"text": "Pepsi",
+"start": 11.48,
+"end": 11.84,
+"part": 1
+},
+{
+"text": "Co,",
+"start": 11.84,
+"end": 12.1,
+"part": 1
+},
+{
+"text": "then",
+"start": 12.36,
+"end": 12.6,
+"part": 1
+},
+{
+"text": "Yum,",
+"start": 12.6,
+"end": 12.96,
+"part": 1
+},
+{
+"text": "sold",
+"start": 13.32,
+"end": 13.46,
+"part": 1
+},
+{
+"text": "it",
+"start": 13.46,
+"end": 13.68,
+"part": 1
+},
+{
+"text": "off.",
+"start": 13.68,
+"end": 14.08,
+"part": 1
+},
+{
+"text": "Its",
+"start": 14.4,
+"end": 14.54,
+"part": 1
+},
+{
+"text": "own",
+"start": 14.54,
+"end": 14.84,
+"part": 1
+},
+{
+"text": "parent",
+"start": 14.84,
+"end": 15.18,
+"part": 1
+},
+{
+"text": "company",
+"start": 15.18,
+"end": 15.58,
+"part": 1
+},
+{
+"text": "looked",
+"start": 15.58,
+"end": 15.88,
+"part": 1
+},
+{
+"text": "at",
+"start": 15.88,
+"end": 16.1,
+"part": 1
+},
+{
+"text": "Pizza",
+"start": 16.1,
+"end": 16.36,
+"part": 1
+},
+{
+"text": "Hut",
+"start": 16.36,
+"end": 16.58,
+"part": 1
+},
+{
+"text": "and",
+"start": 16.58,
+"end": 16.8,
+"part": 1
+},
+{
+"text": "decided",
+"start": 16.8,
+"end": 17.2,
+"part": 1
+},
+{
+"text": "someone",
+"start": 17.2,
+"end": 17.72,
+"part": 1
+},
+{
+"text": "else",
+"start": 17.72,
+"end": 17.92,
+"part": 1
+},
+{
+"text": "should",
+"start": 17.92,
+"end": 18.1,
+"part": 1
+},
+{
+"text": "have",
+"start": 18.1,
+"end": 18.3,
+"part": 1
+},
+{
+"text": "it.",
+"start": 18.3,
+"end": 18.56,
+"part": 1
+},
+{
+"text": "Yum's",
+"start": 18.98,
+"end": 19.38,
+"part": 1
+},
+{
+"text": "CEO",
+"start": 19.38,
+"end": 19.72,
+"part": 1
+},
+{
+"text": "said",
+"start": 19.72,
+"end": 20.08,
+"part": 1
+},
+{
+"text": "the",
+"start": 20.08,
+"end": 20.28,
+"part": 1
+},
+{
+"text": "action",
+"start": 20.28,
+"end": 20.58,
+"part": 1
+},
+{
+"text": "the",
+"start": 20.58,
+"end": 20.78,
+"part": 1
+},
+{
+"text": "brand",
+"start": 20.78,
+"end": 21.0,
+"part": 1
+},
+{
+"text": "needed",
+"start": 21.0,
+"end": 21.4,
+"part": 1
+},
+{
+"text": "may",
+"start": 21.4,
+"end": 21.84,
+"part": 1
+},
+{
+"text": "be",
+"start": 21.84,
+"end": 22.1,
+"part": 1
+},
+{
+"text": "better",
+"start": 22.1,
+"end": 22.32,
+"part": 1
+},
+{
+"text": "executed",
+"start": 22.32,
+"end": 22.98,
+"part": 1
+},
+{
+"text": "outside",
+"start": 22.98,
+"end": 23.58,
+"part": 1
+},
+{
+"text": "of",
+"start": 23.58,
+"end": 23.92,
+"part": 1
+},
+{
+"text": "Yum",
+"start": 23.92,
+"end": 24.1,
+"part": 1
+},
+{
+"text": "brands.",
+"start": 24.1,
+"end": 24.6,
+"part": 1
+},
+{
+"text": "Here's",
+"start": 25.44,
+"end": 25.8,
+"part": 1
+},
+{
+"text": "the",
+"start": 25.8,
+"end": 26.0,
+"part": 1
+},
+{
+"text": "strange",
+"start": 26.0,
+"end": 26.36,
+"part": 1
+},
+{
+"text": "part.",
+"start": 26.36,
+"end": 26.74,
+"part": 1
+},
+{
+"text": "The",
+"start": 26.98,
+"end": 27.26,
+"part": 1
+},
+{
+"text": "pizza",
+"start": 27.26,
+"end": 27.54,
+"part": 1
+},
+{
+"text": "didn't",
+"start": 27.54,
+"end": 27.98,
+"part": 1
+},
+{
+"text": "get",
+"start": 27.98,
+"end": 28.24,
+"part": 1
+},
+{
+"text": "crazy",
+"start": 28.24,
+"end": 28.64,
+"part": 1
+},
+{
+"text": "expensive.",
+"start": 28.64,
+"end": 29.24,
+"part": 1
+},
+{
+"text": "A",
+"start": 29.24,
+"end": 29.86,
+"part": 1
+},
+{
+"text": "large",
+"start": 29.86,
+"end": 30.16,
+"part": 1
+},
+{
+"text": "pepperoni",
+"start": 30.16,
+"end": 30.72,
+"part": 1
+},
+{
+"text": "was",
+"start": 30.72,
+"end": 30.94,
+"part": 1
+},
+{
+"text": "$13",
+"start": 30.94,
+"end": 31.42,
+"part": 1
+},
+{
+"text": ".49",
+"start": 31.42,
+"end": 32.0,
+"part": 1
+},
+{
+"text": "in",
+"start": 32.0,
+"end": 32.26,
+"part": 1
+},
+{
+"text": "1997.",
+"start": 32.26,
+"end": 33.04,
+"part": 1
+},
+{
+"text": "Early",
+"start": 33.62,
+"end": 33.92,
+"part": 1
+},
+{
+"text": "last",
+"start": 33.92,
+"end": 34.2,
+"part": 1
+},
+{
+"text": "year,",
+"start": 34.2,
+"end": 34.58,
+"part": 1
+},
+{
+"text": "it",
+"start": 34.8,
+"end": 34.88,
+"part": 1
+},
+{
+"text": "was",
+"start": 34.88,
+"end": 35.06,
+"part": 1
+},
+{
+"text": "$15",
+"start": 35.06,
+"end": 35.44,
+"part": 1
+},
+{
+"text": ".98.",
+"start": 35.44,
+"end": 36.0,
+"part": 1
+},
+{
+"text": "On",
+"start": 36.46,
+"end": 36.68,
+"part": 1
+},
+{
+"text": "the",
+"start": 36.68,
+"end": 36.84,
+"part": 1
+},
+{
+"text": "sticker,",
+"start": 36.84,
+"end": 37.2,
+"part": 1
+},
+{
+"text": "adjusted",
+"start": 37.54,
+"end": 37.88,
+"part": 1
+},
+{
+"text": "for",
+"start": 37.88,
+"end": 38.14,
+"part": 1
+},
+{
+"text": "inflation,",
+"start": 38.14,
+"end": 38.6,
+"part": 1
+},
+{
+"text": "that's",
+"start": 38.98,
+"end": 39.26,
+"part": 1
+},
+{
+"text": "actually",
+"start": 39.26,
+"end": 39.7,
+"part": 1
+},
+{
+"text": "cheaper.",
+"start": 39.7,
+"end": 40.2,
+"part": 1
+},
+{
+"text": "So",
+"start": 40.82,
+"end": 41.12,
+"part": 1
+},
+{
+"text": "how",
+"start": 41.12,
+"end": 41.5,
+"part": 1
+},
+{
+"text": "do",
+"start": 41.5,
+"end": 41.6,
+"part": 1
+},
+{
+"text": "you",
+"start": 41.6,
+"end": 41.74,
+"part": 1
+},
+{
+"text": "lose",
+"start": 41.74,
+"end": 41.98,
+"part": 1
+},
+{
+"text": "a",
+"start": 41.98,
+"end": 42.26,
+"part": 1
+},
+{
+"text": "whole",
+"start": 42.26,
+"end": 42.46,
+"part": 1
+},
+{
+"text": "country",
+"start": 42.46,
+"end": 42.92,
+"part": 1
+},
+{
+"text": "with",
+"start": 42.92,
+"end": 43.16,
+"part": 1
+},
+{
+"text": "a",
+"start": 43.16,
+"end": 43.34,
+"part": 1
+},
+{
+"text": "cheaper",
+"start": 43.34,
+"end": 43.62,
+"part": 1
+},
+{
+"text": "pizza?",
+"start": 43.62,
+"end": 44.08,
+"part": 1
+},
+{
+"text": "Simple.",
+"start": 44.76,
+"end": 45.02,
+"part": 1
+},
+{
+"text": "You",
+"start": 45.5,
+"end": 45.62,
+"part": 1
+},
+{
+"text": "stop",
+"start": 45.62,
+"end": 45.96,
+"part": 1
+},
+{
+"text": "selling",
+"start": 45.96,
+"end": 46.38,
+"part": 1
+},
+{
+"text": "what",
+"start": 46.38,
+"end": 46.6,
+"part": 1
+},
+{
+"text": "people",
+"start": 46.6,
+"end": 46.88,
+"part": 1
+},
+{
+"text": "were",
+"start": 46.88,
+"end": 47.1,
+"part": 1
+},
+{
+"text": "actually",
+"start": 47.1,
+"end": 47.64,
+"part": 1
+},
+{
+"text": "paying",
+"start": 47.64,
+"end": 47.98,
+"part": 1
+},
+{
+"text": "for.",
+"start": 47.98,
+"end": 48.46,
+"part": 1
+},
+{
+"text": "And",
+"start": 48.82,
+"end": 48.96,
+"part": 1
+},
+{
+"text": "by",
+"start": 48.96,
+"end": 49.08,
+"part": 1
+},
+{
+"text": "the",
+"start": 49.08,
+"end": 49.26,
+"part": 1
+},
+{
+"text": "end",
+"start": 49.26,
+"end": 49.36,
+"part": 1
+},
+{
+"text": "of",
+"start": 49.36,
+"end": 49.5,
+"part": 1
+},
+{
+"text": "this",
+"start": 49.5,
+"end": 49.66,
+"part": 1
+},
+{
+"text": "video,",
+"start": 49.66,
+"end": 50.0,
+"part": 1
+},
+{
+"text": "you'll",
+"start": 50.28,
+"end": 50.5,
+"part": 1
+},
+{
+"text": "meet",
+"start": 50.5,
+"end": 50.62,
+"part": 1
+},
+{
+"text": "a",
+"start": 50.62,
+"end": 50.86,
+"part": 1
+},
+{
+"text": "franchise",
+"start": 50.86,
+"end": 51.16,
+"part": 1
+},
+{
+"text": "owner",
+"start": 51.16,
+"end": 51.52,
+"part": 1
+},
+{
+"text": "who",
+"start": 51.52,
+"end": 51.7,
+"part": 1
+},
+{
+"text": "figured",
+"start": 51.7,
+"end": 52.04,
+"part": 1
+},
+{
+"text": "that",
+"start": 52.04,
+"end": 52.28,
+"part": 1
+},
+{
+"text": "out.",
+"start": 52.28,
+"end": 52.6,
+"part": 1
+},
+{
+"text": "His",
+"start": 53.0,
+"end": 53.22,
+"part": 1
+},
+{
+"text": "fix",
+"start": 53.22,
+"end": 53.52,
+"part": 1
+},
+{
+"text": "costs",
+"start": 53.52,
+"end": 53.92,
+"part": 1
+},
+{
+"text": "about",
+"start": 53.92,
+"end": 54.18,
+"part": 1
+},
+{
+"text": "a",
+"start": 54.18,
+"end": 54.46,
+"part": 1
+},
+{
+"text": "third",
+"start": 54.46,
+"end": 54.66,
+"part": 1
+},
+{
+"text": "of",
+"start": 54.66,
+"end": 54.86,
+"part": 1
+},
+{
+"text": "a",
+"start": 54.86,
+"end": 55.0,
+"part": 1
+},
+{
+"text": "normal",
+"start": 55.0,
+"end": 55.26,
+"part": 1
+},
+{
+"text": "remodel.",
+"start": 55.26,
+"end": 55.84,
+"part": 1
+}
+]
