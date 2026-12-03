@@ -1,0 +1,485 @@
+{
+ "out": "public/evidence/t12",
+ "sheet": "public/research/t12ev-evidence-sheet.jpg",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "foxb-sale-top",
+   "url": "https://www.foxbusiness.com/markets/pizza-hut-sold-private-equity-firm-2-7b",
+   "find": [
+    "Pizza Hut for $2.7B"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "foxb-sale",
+   "url": "https://www.foxbusiness.com/markets/pizza-hut-sold-private-equity-firm-2-7b",
+   "find": [
+    "approximately $1.5 billion",
+    "roughly $1.2 billion"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "b25-turner",
+   "url": "https://www.boston25news.com/news/trending/pizza-hut-closing-hundreds-locations-nationwide/PNRHGM3RUFA7TFOH74R5KYTDDA/",
+   "find": [
+    "better executed outside",
+    "ninth"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "rb-asset-top",
+   "url": "https://restaurantbusinessonline.com/financing/pizza-hut-works-fix-its-asset-problem",
+   "find": [
+    "asset problem"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "rb-asset",
+   "url": "https://restaurantbusinessonline.com/financing/pizza-hut-works-fix-its-asset-problem",
+   "find": [
+    "3,000 restaurants",
+    "just 10% of Pizza Hut"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "rb-asset-race",
+   "url": "https://restaurantbusinessonline.com/financing/pizza-hut-works-fix-its-asset-problem",
+   "find": [
+    "$5.8 billion",
+    "system sales by 75%"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "rb-shift",
+   "url": "https://www.restaurantbusinessonline.com/financing/was-pizza-huts-shift-away-full-service-mistake-its-complicated",
+   "find": [
+    "biggest service model shift"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "qsr-haunting",
+   "url": "https://www.qsrmagazine.com/growth/finance/red-roofs-are-haunting-pizza-huts-sales/",
+   "find": [
+    "clearly need to go away"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "dallas-npc",
+   "url": "https://www.dallasnews.com/business/local-companies/2020/08/17/pizza-huts-largest-franchise-operator-plans-to-close-as-many-as-300-pizza-shops/",
+   "find": [
+    "300"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "tm-classic",
+   "url": "https://www.texasmonthly.com/food/pizza-hut-classic/",
+   "find": [
+    "cardboard boxes",
+    "five bucks"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "hustle-top",
+   "url": "https://thehustle.co/originals/is-dominos-pizza-inflation-proof",
+   "find": [
+    "inflation-proof"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "hustle-price",
+   "url": "https://thehustle.co/originals/is-dominos-pizza-inflation-proof",
+   "find": [
+    "$15.98 in late February",
+    "$13.49 in 1997"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "hustle-fee",
+   "url": "https://thehustle.co/originals/is-dominos-pizza-inflation-proof",
+   "find": [
+    "between 50 cents and $1",
+    "closer to $5"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "foxb-drivers",
+   "url": "https://www.foxbusiness.com/markets/2-former-deliver-drivers-sue-pizza-hut-saying-fees-illegally-cut-into-tips",
+   "find": [
+    "delivery fees on orders illegally cuts into their tips"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "qsr-250",
+   "url": "https://www.qsrmagazine.com/story/pizza-hut-to-shutter-250-u-s-restaurants/",
+   "find": [
+    "closing 375 U.S. restaurants",
+    "6,307 domestic locations"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "qsr-250-sss",
+   "url": "https://www.qsrmagazine.com/story/pizza-hut-to-shutter-250-u-s-restaurants/",
+   "find": [
+    "fell 5 percent"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "yum-q3",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-11-3-yum-brands-reports-third-quarter-results",
+   "find": [
+    "pre-tax gain of approximately $1.7 billion"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "cnbc-dominos",
+   "url": "https://www.cnbc.com/2018/03/01/no-point-1-pizza-chain-dominos-outperformed-amazon-google-and-apple-stocks.html",
+   "find": [
+    "Pizza Hut"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "wapo-top",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "red-roof nostalgia"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "wapo-sparks",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "38 of the 94 restaurants"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "wapo-lost",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "kind of lost our way"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "wapo-cost",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "rich heritage and a loyal customer base",
+    "$90,000 to $95,000"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "wapo-logo",
+   "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+   "find": [
+    "should never have lost sight"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "nrn-carney-top",
+   "url": "https://www.nrn.com/quick-service/pizza-hut-co-founder-dan-carney-has-died",
+   "find": [
+    "Dan Carney has died"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "nrn-carney",
+   "url": "https://www.nrn.com/quick-service/pizza-hut-co-founder-dan-carney-has-died",
+   "find": [
+    "$600 borrowed from his mother",
+    "world’s largest pizza chain"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  },
+  {
+   "name": "foxb-carney",
+   "url": "https://www.foxbusiness.com/business-leaders/pizza-hut-co-founder-dan-carney-who-turned-600-loan-from-mom-global-restaurant-empire-dead-95",
+   "find": [
+    "$300 million"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]"
+   ]
+  }
+ ]
+}
