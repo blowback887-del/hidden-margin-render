@@ -1,0 +1,8822 @@
+[
+{
+"text": "There",
+"start": 0.0,
+"end": 0.22,
+"part": 1
+},
+{
+"text": "used",
+"start": 0.22,
+"end": 0.46,
+"part": 1
+},
+{
+"text": "to",
+"start": 0.46,
+"end": 0.62,
+"part": 1
+},
+{
+"text": "be",
+"start": 0.62,
+"end": 0.74,
+"part": 1
+},
+{
+"text": "a",
+"start": 0.74,
+"end": 0.94,
+"part": 1
+},
+{
+"text": "Pizza",
+"start": 0.94,
+"end": 1.18,
+"part": 1
+},
+{
+"text": "Hut",
+"start": 1.18,
+"end": 1.38,
+"part": 1
+},
+{
+"text": "in",
+"start": 1.38,
+"end": 1.64,
+"part": 1
+},
+{
+"text": "almost",
+"start": 1.64,
+"end": 1.98,
+"part": 1
+},
+{
+"text": "every",
+"start": 1.98,
+"end": 2.58,
+"part": 1
+},
+{
+"text": "town",
+"start": 2.58,
+"end": 2.94,
+"part": 1
+},
+{
+"text": "in",
+"start": 2.94,
+"end": 3.18,
+"part": 1
+},
+{
+"text": "America,",
+"start": 3.18,
+"end": 3.7,
+"part": 1
+},
+{
+"text": "with",
+"start": 3.7,
+"end": 4.34,
+"part": 1
+},
+{
+"text": "a",
+"start": 4.34,
+"end": 4.54,
+"part": 1
+},
+{
+"text": "red",
+"start": 4.54,
+"end": 4.76,
+"part": 1
+},
+{
+"text": "roof",
+"start": 4.76,
+"end": 5.02,
+"part": 1
+},
+{
+"text": "you",
+"start": 5.02,
+"end": 5.18,
+"part": 1
+},
+{
+"text": "could",
+"start": 5.18,
+"end": 5.34,
+"part": 1
+},
+{
+"text": "spot",
+"start": 5.34,
+"end": 5.66,
+"part": 1
+},
+{
+"text": "from",
+"start": 5.66,
+"end": 5.88,
+"part": 1
+},
+{
+"text": "the",
+"start": 5.88,
+"end": 6.08,
+"part": 1
+},
+{
+"text": "highway.",
+"start": 6.08,
+"end": 6.44,
+"part": 1
+},
+{
+"text": "This",
+"start": 7.04,
+"end": 7.18,
+"part": 1
+},
+{
+"text": "September,",
+"start": 7.18,
+"end": 7.72,
+"part": 1
+},
+{
+"text": "the",
+"start": 8.0,
+"end": 8.14,
+"part": 1
+},
+{
+"text": "corporate",
+"start": 8.14,
+"end": 8.46,
+"part": 1
+},
+{
+"text": "family",
+"start": 8.46,
+"end": 8.86,
+"part": 1
+},
+{
+"text": "that",
+"start": 8.86,
+"end": 9.08,
+"part": 1
+},
+{
+"text": "owned",
+"start": 9.08,
+"end": 9.28,
+"part": 1
+},
+{
+"text": "it",
+"start": 9.28,
+"end": 9.44,
+"part": 1
+},
+{
+"text": "for",
+"start": 9.44,
+"end": 9.6,
+"part": 1
+},
+{
+"text": "almost",
+"start": 9.6,
+"end": 9.94,
+"part": 1
+},
+{
+"text": "50",
+"start": 9.94,
+"end": 10.44,
+"part": 1
+},
+{
+"text": "years,",
+"start": 10.44,
+"end": 10.94,
+"part": 1
+},
+{
+"text": "first",
+"start": 11.3,
+"end": 11.48,
+"part": 1
+},
+{
+"text": "PepsiCo,",
+"start": 11.48,
+"end": 12.1,
+"part": 1
+},
+{
+"text": "then",
+"start": 12.38,
+"end": 12.6,
+"part": 1
+},
+{
+"text": "Yum,",
+"start": 12.6,
+"end": 12.96,
+"part": 1
+},
+{
+"text": "sold",
+"start": 13.32,
+"end": 13.46,
+"part": 1
+},
+{
+"text": "it",
+"start": 13.46,
+"end": 13.68,
+"part": 1
+},
+{
+"text": "off.",
+"start": 13.68,
+"end": 14.08,
+"part": 1
+},
+{
+"text": "Its",
+"start": 14.4,
+"end": 14.56,
+"part": 1
+},
+{
+"text": "own",
+"start": 14.56,
+"end": 14.84,
+"part": 1
+},
+{
+"text": "parent",
+"start": 14.84,
+"end": 15.18,
+"part": 1
+},
+{
+"text": "company",
+"start": 15.18,
+"end": 15.58,
+"part": 1
+},
+{
+"text": "looked",
+"start": 15.58,
+"end": 15.88,
+"part": 1
+},
+{
+"text": "at",
+"start": 15.88,
+"end": 16.1,
+"part": 1
+},
+{
+"text": "Pizza",
+"start": 16.1,
+"end": 16.36,
+"part": 1
+},
+{
+"text": "Hut",
+"start": 16.36,
+"end": 16.58,
+"part": 1
+},
+{
+"text": "and",
+"start": 16.58,
+"end": 16.8,
+"part": 1
+},
+{
+"text": "decided",
+"start": 16.8,
+"end": 17.2,
+"part": 1
+},
+{
+"text": "someone",
+"start": 17.2,
+"end": 17.72,
+"part": 1
+},
+{
+"text": "else",
+"start": 17.72,
+"end": 17.92,
+"part": 1
+},
+{
+"text": "should",
+"start": 17.92,
+"end": 18.1,
+"part": 1
+},
+{
+"text": "have",
+"start": 18.1,
+"end": 18.3,
+"part": 1
+},
+{
+"text": "it.",
+"start": 18.3,
+"end": 18.56,
+"part": 1
+},
+{
+"text": "Yum's",
+"start": 18.98,
+"end": 19.38,
+"part": 1
+},
+{
+"text": "CEO",
+"start": 19.38,
+"end": 19.72,
+"part": 1
+},
+{
+"text": "said",
+"start": 19.72,
+"end": 20.08,
+"part": 1
+},
+{
+"text": "the",
+"start": 20.08,
+"end": 20.28,
+"part": 1
+},
+{
+"text": "action",
+"start": 20.28,
+"end": 20.58,
+"part": 1
+},
+{
+"text": "the",
+"start": 20.58,
+"end": 20.78,
+"part": 1
+},
+{
+"text": "brand",
+"start": 20.78,
+"end": 21.0,
+"part": 1
+},
+{
+"text": "needed",
+"start": 21.0,
+"end": 21.4,
+"part": 1
+},
+{
+"text": "may",
+"start": 21.4,
+"end": 21.86,
+"part": 1
+},
+{
+"text": "be",
+"start": 21.86,
+"end": 22.1,
+"part": 1
+},
+{
+"text": "better",
+"start": 22.1,
+"end": 22.32,
+"part": 1
+},
+{
+"text": "executed",
+"start": 22.32,
+"end": 22.98,
+"part": 1
+},
+{
+"text": "outside",
+"start": 22.98,
+"end": 23.58,
+"part": 1
+},
+{
+"text": "of",
+"start": 23.58,
+"end": 23.92,
+"part": 1
+},
+{
+"text": "Yum",
+"start": 23.92,
+"end": 24.1,
+"part": 1
+},
+{
+"text": "brands.",
+"start": 24.1,
+"end": 24.6,
+"part": 1
+},
+{
+"text": "Here's",
+"start": 25.42,
+"end": 25.8,
+"part": 1
+},
+{
+"text": "the",
+"start": 25.8,
+"end": 26.0,
+"part": 1
+},
+{
+"text": "strange",
+"start": 26.0,
+"end": 26.36,
+"part": 1
+},
+{
+"text": "part.",
+"start": 26.36,
+"end": 26.74,
+"part": 1
+},
+{
+"text": "The",
+"start": 26.96,
+"end": 27.26,
+"part": 1
+},
+{
+"text": "pizza",
+"start": 27.26,
+"end": 27.54,
+"part": 1
+},
+{
+"text": "didn't",
+"start": 27.54,
+"end": 27.98,
+"part": 1
+},
+{
+"text": "get",
+"start": 27.98,
+"end": 28.24,
+"part": 1
+},
+{
+"text": "crazy",
+"start": 28.24,
+"end": 28.64,
+"part": 1
+},
+{
+"text": "expensive.",
+"start": 28.64,
+"end": 29.24,
+"part": 1
+},
+{
+"text": "A",
+"start": 29.24,
+"end": 29.86,
+"part": 1
+},
+{
+"text": "large",
+"start": 29.86,
+"end": 30.16,
+"part": 1
+},
+{
+"text": "pepperoni",
+"start": 30.16,
+"end": 30.72,
+"part": 1
+},
+{
+"text": "was",
+"start": 30.72,
+"end": 30.94,
+"part": 1
+},
+{
+"text": "$13",
+"start": 30.94,
+"end": 31.42,
+"part": 1
+},
+{
+"text": ".49",
+"start": 31.42,
+"end": 32.0,
+"part": 1
+},
+{
+"text": "in",
+"start": 32.0,
+"end": 32.26,
+"part": 1
+},
+{
+"text": "1997.",
+"start": 32.26,
+"end": 33.06,
+"part": 1
+},
+{
+"text": "Early",
+"start": 33.64,
+"end": 33.92,
+"part": 1
+},
+{
+"text": "last",
+"start": 33.92,
+"end": 34.22,
+"part": 1
+},
+{
+"text": "year,",
+"start": 34.22,
+"end": 34.58,
+"part": 1
+},
+{
+"text": "it",
+"start": 34.8,
+"end": 34.88,
+"part": 1
+},
+{
+"text": "was",
+"start": 34.88,
+"end": 35.08,
+"part": 1
+},
+{
+"text": "$15",
+"start": 35.08,
+"end": 35.46,
+"part": 1
+},
+{
+"text": ".98.",
+"start": 35.46,
+"end": 36.0,
+"part": 1
+},
+{
+"text": "On",
+"start": 36.5,
+"end": 36.68,
+"part": 1
+},
+{
+"text": "the",
+"start": 36.68,
+"end": 36.86,
+"part": 1
+},
+{
+"text": "sticker,",
+"start": 36.86,
+"end": 37.22,
+"part": 1
+},
+{
+"text": "adjusted",
+"start": 37.52,
+"end": 37.88,
+"part": 1
+},
+{
+"text": "for",
+"start": 37.88,
+"end": 38.14,
+"part": 1
+},
+{
+"text": "inflation,",
+"start": 38.14,
+"end": 38.62,
+"part": 1
+},
+{
+"text": "that's",
+"start": 38.98,
+"end": 39.26,
+"part": 1
+},
+{
+"text": "actually",
+"start": 39.26,
+"end": 39.7,
+"part": 1
+},
+{
+"text": "cheaper.",
+"start": 39.7,
+"end": 40.2,
+"part": 1
+},
+{
+"text": "So",
+"start": 40.8,
+"end": 41.1,
+"part": 1
+},
+{
+"text": "how",
+"start": 41.1,
+"end": 41.5,
+"part": 1
+},
+{
+"text": "do",
+"start": 41.5,
+"end": 41.6,
+"part": 1
+},
+{
+"text": "you",
+"start": 41.6,
+"end": 41.76,
+"part": 1
+},
+{
+"text": "lose",
+"start": 41.76,
+"end": 41.98,
+"part": 1
+},
+{
+"text": "a",
+"start": 41.98,
+"end": 42.28,
+"part": 1
+},
+{
+"text": "whole",
+"start": 42.28,
+"end": 42.46,
+"part": 1
+},
+{
+"text": "country",
+"start": 42.46,
+"end": 42.92,
+"part": 1
+},
+{
+"text": "with",
+"start": 42.92,
+"end": 43.14,
+"part": 1
+},
+{
+"text": "a",
+"start": 43.14,
+"end": 43.38,
+"part": 1
+},
+{
+"text": "cheaper",
+"start": 43.38,
+"end": 43.64,
+"part": 1
+},
+{
+"text": "pizza?",
+"start": 43.64,
+"end": 44.06,
+"part": 1
+},
+{
+"text": "Simple.",
+"start": 44.74,
+"end": 45.04,
+"part": 1
+},
+{
+"text": "You",
+"start": 45.46,
+"end": 45.62,
+"part": 1
+},
+{
+"text": "stop",
+"start": 45.62,
+"end": 45.96,
+"part": 1
+},
+{
+"text": "selling",
+"start": 45.96,
+"end": 46.38,
+"part": 1
+},
+{
+"text": "what",
+"start": 46.38,
+"end": 46.6,
+"part": 1
+},
+{
+"text": "people",
+"start": 46.6,
+"end": 46.88,
+"part": 1
+},
+{
+"text": "were",
+"start": 46.88,
+"end": 47.14,
+"part": 1
+},
+{
+"text": "actually",
+"start": 47.14,
+"end": 47.66,
+"part": 1
+},
+{
+"text": "paying",
+"start": 47.66,
+"end": 47.98,
+"part": 1
+},
+{
+"text": "for.",
+"start": 47.98,
+"end": 48.48,
+"part": 1
+},
+{
+"text": "And",
+"start": 48.74,
+"end": 48.96,
+"part": 1
+},
+{
+"text": "by",
+"start": 48.96,
+"end": 49.08,
+"part": 1
+},
+{
+"text": "the",
+"start": 49.08,
+"end": 49.26,
+"part": 1
+},
+{
+"text": "end",
+"start": 49.26,
+"end": 49.38,
+"part": 1
+},
+{
+"text": "of",
+"start": 49.38,
+"end": 49.5,
+"part": 1
+},
+{
+"text": "this",
+"start": 49.5,
+"end": 49.66,
+"part": 1
+},
+{
+"text": "video,",
+"start": 49.66,
+"end": 50.02,
+"part": 1
+},
+{
+"text": "you'll",
+"start": 50.22,
+"end": 50.5,
+"part": 1
+},
+{
+"text": "meet",
+"start": 50.5,
+"end": 50.62,
+"part": 1
+},
+{
+"text": "a",
+"start": 50.62,
+"end": 50.86,
+"part": 1
+},
+{
+"text": "franchise",
+"start": 50.86,
+"end": 51.16,
+"part": 1
+},
+{
+"text": "owner",
+"start": 51.16,
+"end": 51.52,
+"part": 1
+},
+{
+"text": "who",
+"start": 51.52,
+"end": 51.7,
+"part": 1
+},
+{
+"text": "figured",
+"start": 51.7,
+"end": 52.06,
+"part": 1
+},
+{
+"text": "that",
+"start": 52.06,
+"end": 52.28,
+"part": 1
+},
+{
+"text": "out.",
+"start": 52.28,
+"end": 52.62,
+"part": 1
+},
+{
+"text": "His",
+"start": 52.96,
+"end": 53.24,
+"part": 1
+},
+{
+"text": "fix",
+"start": 53.24,
+"end": 53.52,
+"part": 1
+},
+{
+"text": "costs",
+"start": 53.52,
+"end": 53.92,
+"part": 1
+},
+{
+"text": "about",
+"start": 53.92,
+"end": 54.18,
+"part": 1
+},
+{
+"text": "a",
+"start": 54.18,
+"end": 54.48,
+"part": 1
+},
+{
+"text": "third",
+"start": 54.48,
+"end": 54.66,
+"part": 1
+},
+{
+"text": "of",
+"start": 54.66,
+"end": 54.84,
+"part": 1
+},
+{
+"text": "a",
+"start": 54.84,
+"end": 55.02,
+"part": 1
+},
+{
+"text": "normal",
+"start": 55.02,
+"end": 55.26,
+"part": 1
+},
+{
+"text": "remodel.",
+"start": 55.26,
+"end": 55.9,
+"part": 1
+},
+{
+"text": "It",
+"start": 56.66,
+"end": 57.22,
+"part": 1
+},
+{
+"text": "started",
+"start": 57.22,
+"end": 57.6,
+"part": 2
+},
+{
+"text": "in",
+"start": 57.6,
+"end": 57.94,
+"part": 2
+},
+{
+"text": "1958",
+"start": 57.94,
+"end": 58.84,
+"part": 2
+},
+{
+"text": "in",
+"start": 58.84,
+"end": 59.14,
+"part": 2
+},
+{
+"text": "Wichita,",
+"start": 59.14,
+"end": 59.58,
+"part": 2
+},
+{
+"text": "Kansas.",
+"start": 59.78,
+"end": 60.08,
+"part": 2
+},
+{
+"text": "Two",
+"start": 60.66,
+"end": 60.82,
+"part": 2
+},
+{
+"text": "college",
+"start": 60.82,
+"end": 61.22,
+"part": 2
+},
+{
+"text": "brothers,",
+"start": 61.22,
+"end": 61.62,
+"part": 2
+},
+{
+"text": "Dan",
+"start": 62.04,
+"end": 62.12,
+"part": 2
+},
+{
+"text": "and",
+"start": 62.12,
+"end": 62.34,
+"part": 2
+},
+{
+"text": "Frank",
+"start": 62.34,
+"end": 62.62,
+"part": 2
+},
+{
+"text": "Carney,",
+"start": 62.62,
+"end": 63.02,
+"part": 2
+},
+{
+"text": "borrowed",
+"start": 63.34,
+"end": 63.54,
+"part": 2
+},
+{
+"text": "$600",
+"start": 63.54,
+"end": 64.24,
+"part": 2
+},
+{
+"text": "from",
+"start": 64.24,
+"end": 64.94,
+"part": 2
+},
+{
+"text": "their",
+"start": 64.94,
+"end": 65.14,
+"part": 2
+},
+{
+"text": "mom.",
+"start": 65.14,
+"end": 65.44,
+"part": 2
+},
+{
+"text": "They",
+"start": 65.84,
+"end": 66.0,
+"part": 2
+},
+{
+"text": "called",
+"start": 66.0,
+"end": 66.2,
+"part": 2
+},
+{
+"text": "it",
+"start": 66.2,
+"end": 66.44,
+"part": 2
+},
+{
+"text": "Pizza",
+"start": 66.44,
+"end": 66.78,
+"part": 2
+},
+{
+"text": "Hut",
+"start": 66.78,
+"end": 67.02,
+"part": 2
+},
+{
+"text": "partly",
+"start": 67.02,
+"end": 67.48,
+"part": 2
+},
+{
+"text": "because",
+"start": 67.48,
+"end": 67.84,
+"part": 2
+},
+{
+"text": "the",
+"start": 67.84,
+"end": 68.12,
+"part": 2
+},
+{
+"text": "sign",
+"start": 68.12,
+"end": 68.32,
+"part": 2
+},
+{
+"text": "they",
+"start": 68.32,
+"end": 68.54,
+"part": 2
+},
+{
+"text": "bought",
+"start": 68.54,
+"end": 68.76,
+"part": 2
+},
+{
+"text": "didn't",
+"start": 68.76,
+"end": 69.04,
+"part": 2
+},
+{
+"text": "have",
+"start": 69.04,
+"end": 69.32,
+"part": 2
+},
+{
+"text": "room",
+"start": 69.32,
+"end": 69.54,
+"part": 2
+},
+{
+"text": "for",
+"start": 69.54,
+"end": 69.74,
+"part": 2
+},
+{
+"text": "more",
+"start": 69.74,
+"end": 69.96,
+"part": 2
+},
+{
+"text": "letters.",
+"start": 69.96,
+"end": 70.38,
+"part": 2
+},
+{
+"text": "By",
+"start": 70.92,
+"end": 71.06,
+"part": 2
+},
+{
+"text": "1971,",
+"start": 71.06,
+"end": 71.82,
+"part": 2
+},
+{
+"text": "it",
+"start": 72.26,
+"end": 72.44,
+"part": 2
+},
+{
+"text": "was",
+"start": 72.44,
+"end": 72.62,
+"part": 2
+},
+{
+"text": "the",
+"start": 72.62,
+"end": 72.84,
+"part": 2
+},
+{
+"text": "biggest",
+"start": 72.84,
+"end": 73.24,
+"part": 2
+},
+{
+"text": "pizza",
+"start": 73.24,
+"end": 73.66,
+"part": 2
+},
+{
+"text": "chain",
+"start": 73.66,
+"end": 73.96,
+"part": 2
+},
+{
+"text": "on",
+"start": 73.96,
+"end": 74.22,
+"part": 2
+},
+{
+"text": "the",
+"start": 74.22,
+"end": 74.48,
+"part": 2
+},
+{
+"text": "planet.",
+"start": 74.48,
+"end": 74.86,
+"part": 2
+},
+{
+"text": "In",
+"start": 75.36,
+"end": 75.54,
+"part": 2
+},
+{
+"text": "1977,",
+"start": 75.54,
+"end": 76.58,
+"part": 2
+},
+{
+"text": "PepsiCo",
+"start": 77.02,
+"end": 77.46,
+"part": 2
+},
+{
+"text": "bought",
+"start": 77.46,
+"end": 77.72,
+"part": 2
+},
+{
+"text": "it",
+"start": 77.72,
+"end": 77.9,
+"part": 2
+},
+{
+"text": "for",
+"start": 77.9,
+"end": 78.04,
+"part": 2
+},
+{
+"text": "about",
+"start": 78.04,
+"end": 78.3,
+"part": 2
+},
+{
+"text": "$300",
+"start": 78.3,
+"end": 79.12,
+"part": 2
+},
+{
+"text": "million.",
+"start": 79.12,
+"end": 79.74,
+"part": 2
+},
+{
+"text": "Keep",
+"start": 80.62,
+"end": 80.96,
+"part": 2
+},
+{
+"text": "that",
+"start": 80.96,
+"end": 81.16,
+"part": 2
+},
+{
+"text": "number",
+"start": 81.16,
+"end": 81.36,
+"part": 2
+},
+{
+"text": "in",
+"start": 81.36,
+"end": 81.5,
+"part": 2
+},
+{
+"text": "your",
+"start": 81.5,
+"end": 81.68,
+"part": 2
+},
+{
+"text": "head.",
+"start": 81.68,
+"end": 81.92,
+"part": 2
+},
+{
+"text": "It",
+"start": 82.2,
+"end": 82.4,
+"part": 2
+},
+{
+"text": "comes",
+"start": 82.4,
+"end": 82.56,
+"part": 2
+},
+{
+"text": "back.",
+"start": 82.56,
+"end": 82.96,
+"part": 2
+},
+{
+"text": "If",
+"start": 82.96,
+"end": 83.7,
+"part": 2
+},
+{
+"text": "you're",
+"start": 83.7,
+"end": 83.88,
+"part": 2
+},
+{
+"text": "over",
+"start": 83.88,
+"end": 84.12,
+"part": 2
+},
+{
+"text": "40,",
+"start": 84.12,
+"end": 84.52,
+"part": 2
+},
+{
+"text": "you",
+"start": 84.78,
+"end": 84.96,
+"part": 2
+},
+{
+"text": "don't",
+"start": 84.96,
+"end": 85.1,
+"part": 2
+},
+{
+"text": "need",
+"start": 85.1,
+"end": 85.26,
+"part": 2
+},
+{
+"text": "me",
+"start": 85.26,
+"end": 85.4,
+"part": 2
+},
+{
+"text": "to",
+"start": 85.4,
+"end": 85.54,
+"part": 2
+},
+{
+"text": "describe",
+"start": 85.54,
+"end": 85.9,
+"part": 2
+},
+{
+"text": "it.",
+"start": 85.9,
+"end": 86.24,
+"part": 2
+},
+{
+"text": "The",
+"start": 86.52,
+"end": 86.64,
+"part": 2
+},
+{
+"text": "red",
+"start": 86.64,
+"end": 86.9,
+"part": 2
+},
+{
+"text": "roof.",
+"start": 86.9,
+"end": 87.3,
+"part": 2
+},
+{
+"text": "The",
+"start": 87.76,
+"end": 87.86,
+"part": 2
+},
+{
+"text": "booth",
+"start": 87.86,
+"end": 88.06,
+"part": 2
+},
+{
+"text": "by",
+"start": 88.06,
+"end": 88.28,
+"part": 2
+},
+{
+"text": "the",
+"start": 88.28,
+"end": 88.46,
+"part": 2
+},
+{
+"text": "window.",
+"start": 88.46,
+"end": 88.76,
+"part": 2
+},
+{
+"text": "The",
+"start": 89.1,
+"end": 89.24,
+"part": 2
+},
+{
+"text": "pitcher",
+"start": 89.24,
+"end": 89.48,
+"part": 2
+},
+{
+"text": "of",
+"start": 89.48,
+"end": 89.78,
+"part": 2
+},
+{
+"text": "soda",
+"start": 89.78,
+"end": 90.02,
+"part": 2
+},
+{
+"text": "in",
+"start": 90.02,
+"end": 90.22,
+"part": 2
+},
+{
+"text": "a",
+"start": 90.22,
+"end": 90.44,
+"part": 2
+},
+{
+"text": "red",
+"start": 90.44,
+"end": 90.58,
+"part": 2
+},
+{
+"text": "plastic",
+"start": 90.58,
+"end": 91.02,
+"part": 2
+},
+{
+"text": "cup.",
+"start": 91.02,
+"end": 91.4,
+"part": 2
+},
+{
+"text": "The",
+"start": 91.78,
+"end": 91.94,
+"part": 2
+},
+{
+"text": "salad",
+"start": 91.94,
+"end": 92.22,
+"part": 2
+},
+{
+"text": "bar",
+"start": 92.22,
+"end": 92.44,
+"part": 2
+},
+{
+"text": "you",
+"start": 92.44,
+"end": 92.6,
+"part": 2
+},
+{
+"text": "hit",
+"start": 92.6,
+"end": 92.8,
+"part": 2
+},
+{
+"text": "twice.",
+"start": 92.8,
+"end": 93.14,
+"part": 2
+},
+{
+"text": "The",
+"start": 93.6,
+"end": 93.84,
+"part": 2
+},
+{
+"text": "Pac",
+"start": 93.84,
+"end": 94.02,
+"part": 2
+},
+{
+"text": "-Man",
+"start": 94.02,
+"end": 94.24,
+"part": 2
+},
+{
+"text": "machine",
+"start": 94.24,
+"end": 94.5,
+"part": 2
+},
+{
+"text": "in",
+"start": 94.5,
+"end": 94.68,
+"part": 2
+},
+{
+"text": "the",
+"start": 94.68,
+"end": 94.82,
+"part": 2
+},
+{
+"text": "corner.",
+"start": 94.82,
+"end": 95.16,
+"part": 2
+},
+{
+"text": "And",
+"start": 95.46,
+"end": 95.76,
+"part": 2
+},
+{
+"text": "the",
+"start": 95.76,
+"end": 96.02,
+"part": 2
+},
+{
+"text": "book",
+"start": 96.02,
+"end": 96.12,
+"part": 2
+},
+{
+"text": "it",
+"start": 96.12,
+"end": 96.3,
+"part": 2
+},
+{
+"text": "button,",
+"start": 96.3,
+"end": 96.62,
+"part": 2
+},
+{
+"text": "where",
+"start": 96.78,
+"end": 97.0,
+"part": 2
+},
+{
+"text": "reading",
+"start": 97.0,
+"end": 97.26,
+"part": 2
+},
+{
+"text": "enough",
+"start": 97.26,
+"end": 97.54,
+"part": 2
+},
+{
+"text": "books",
+"start": 97.54,
+"end": 97.76,
+"part": 2
+},
+{
+"text": "in",
+"start": 97.76,
+"end": 97.98,
+"part": 2
+},
+{
+"text": "school",
+"start": 97.98,
+"end": 98.28,
+"part": 2
+},
+{
+"text": "got",
+"start": 98.28,
+"end": 98.54,
+"part": 2
+},
+{
+"text": "you",
+"start": 98.54,
+"end": 98.68,
+"part": 2
+},
+{
+"text": "a",
+"start": 98.68,
+"end": 98.96,
+"part": 2
+},
+{
+"text": "free",
+"start": 98.96,
+"end": 99.12,
+"part": 2
+},
+{
+"text": "personal",
+"start": 99.12,
+"end": 99.62,
+"part": 2
+},
+{
+"text": "pan",
+"start": 99.62,
+"end": 99.92,
+"part": 2
+},
+{
+"text": "pizza.",
+"start": 99.92,
+"end": 100.26,
+"part": 2
+},
+{
+"text": "The",
+"start": 100.84,
+"end": 100.96,
+"part": 2
+},
+{
+"text": "pan",
+"start": 100.96,
+"end": 101.24,
+"part": 2
+},
+{
+"text": "pizza",
+"start": 101.24,
+"end": 101.54,
+"part": 2
+},
+{
+"text": "showed",
+"start": 101.54,
+"end": 101.84,
+"part": 2
+},
+{
+"text": "up",
+"start": 101.84,
+"end": 102.06,
+"part": 2
+},
+{
+"text": "in",
+"start": 102.06,
+"end": 102.28,
+"part": 2
+},
+{
+"text": "1980,",
+"start": 102.28,
+"end": 102.9,
+"part": 2
+},
+{
+"text": "stuffed",
+"start": 103.24,
+"end": 103.6,
+"part": 2
+},
+{
+"text": "crust",
+"start": 103.6,
+"end": 103.9,
+"part": 2
+},
+{
+"text": "in",
+"start": 103.9,
+"end": 104.16,
+"part": 2
+},
+{
+"text": "1995,",
+"start": 104.16,
+"end": 104.94,
+"part": 2
+},
+{
+"text": "and",
+"start": 105.26,
+"end": 105.52,
+"part": 2
+},
+{
+"text": "a",
+"start": 105.52,
+"end": 105.74,
+"part": 2
+},
+{
+"text": "large",
+"start": 105.74,
+"end": 105.98,
+"part": 2
+},
+{
+"text": "one",
+"start": 105.98,
+"end": 106.28,
+"part": 2
+},
+{
+"text": "-topping",
+"start": 106.28,
+"end": 106.64,
+"part": 2
+},
+{
+"text": "cost",
+"start": 106.64,
+"end": 106.92,
+"part": 2
+},
+{
+"text": "somewhere",
+"start": 106.92,
+"end": 107.3,
+"part": 2
+},
+{
+"text": "between",
+"start": 107.3,
+"end": 107.76,
+"part": 2
+},
+{
+"text": "$8",
+"start": 107.76,
+"end": 108.1,
+"part": 2
+},
+{
+"text": "and",
+"start": 108.1,
+"end": 108.26,
+"part": 2
+},
+{
+"text": "$10.",
+"start": 108.26,
+"end": 108.64,
+"part": 2
+},
+{
+"text": "Nothing",
+"start": 109.26,
+"end": 109.64,
+"part": 2
+},
+{
+"text": "fancy,",
+"start": 109.64,
+"end": 110.08,
+"part": 2
+},
+{
+"text": "just",
+"start": 110.4,
+"end": 110.72,
+"part": 2
+},
+{
+"text": "yours.",
+"start": 110.72,
+"end": 111.12,
+"part": 2
+},
+{
+"text": "Pizza",
+"start": 111.12,
+"end": 111.88,
+"part": 2
+},
+{
+"text": "Hut",
+"start": 111.88,
+"end": 112.04,
+"part": 2
+},
+{
+"text": "wasn't",
+"start": 112.04,
+"end": 112.5,
+"part": 2
+},
+{
+"text": "takeout,",
+"start": 112.5,
+"end": 113.04,
+"part": 2
+},
+{
+"text": "it",
+"start": 113.18,
+"end": 113.42,
+"part": 2
+},
+{
+"text": "was",
+"start": 113.42,
+"end": 113.58,
+"part": 2
+},
+{
+"text": "where",
+"start": 113.58,
+"end": 113.76,
+"part": 2
+},
+{
+"text": "you",
+"start": 113.76,
+"end": 113.92,
+"part": 2
+},
+{
+"text": "went",
+"start": 113.92,
+"end": 114.18,
+"part": 2
+},
+{
+"text": "on",
+"start": 114.18,
+"end": 114.5,
+"part": 2
+},
+{
+"text": "Friday",
+"start": 114.5,
+"end": 114.82,
+"part": 2
+},
+{
+"text": "night,",
+"start": 114.82,
+"end": 115.28,
+"part": 2
+},
+{
+"text": "birthdays,",
+"start": 115.66,
+"end": 116.22,
+"part": 2
+},
+{
+"text": "the",
+"start": 116.56,
+"end": 116.66,
+"part": 2
+},
+{
+"text": "end",
+"start": 116.66,
+"end": 116.78,
+"part": 2
+},
+{
+"text": "of",
+"start": 116.78,
+"end": 116.94,
+"part": 2
+},
+{
+"text": "the",
+"start": 116.94,
+"end": 117.06,
+"part": 2
+},
+{
+"text": "Little",
+"start": 117.06,
+"end": 117.18,
+"part": 2
+},
+{
+"text": "League",
+"start": 117.18,
+"end": 117.44,
+"part": 2
+},
+{
+"text": "season.",
+"start": 117.44,
+"end": 117.86,
+"part": 2
+},
+{
+"text": "So",
+"start": 118.24,
+"end": 118.46,
+"part": 2
+},
+{
+"text": "that",
+"start": 118.46,
+"end": 118.68,
+"part": 2
+},
+{
+"text": "1349",
+"start": 118.68,
+"end": 119.6,
+"part": 2
+},
+{
+"text": "in",
+"start": 119.6,
+"end": 119.88,
+"part": 2
+},
+{
+"text": "1997,",
+"start": 119.88,
+"end": 120.68,
+"part": 2
+},
+{
+"text": "it",
+"start": 121.08,
+"end": 121.34,
+"part": 2
+},
+{
+"text": "didn't",
+"start": 121.34,
+"end": 121.56,
+"part": 2
+},
+{
+"text": "buy",
+"start": 121.56,
+"end": 121.74,
+"part": 2
+},
+{
+"text": "you",
+"start": 121.74,
+"end": 121.9,
+"part": 2
+},
+{
+"text": "a",
+"start": 121.9,
+"end": 122.1,
+"part": 2
+},
+{
+"text": "pizza,",
+"start": 122.1,
+"end": 122.44,
+"part": 2
+},
+{
+"text": "it",
+"start": 122.58,
+"end": 122.98,
+"part": 2
+},
+{
+"text": "bought",
+"start": 122.98,
+"end": 123.14,
+"part": 2
+},
+{
+"text": "you",
+"start": 123.14,
+"end": 123.32,
+"part": 2
+},
+{
+"text": "a",
+"start": 123.32,
+"end": 123.56,
+"part": 2
+},
+{
+"text": "table,",
+"start": 123.56,
+"end": 123.86,
+"part": 2
+},
+{
+"text": "a",
+"start": 124.16,
+"end": 124.38,
+"part": 2
+},
+{
+"text": "waitress,",
+"start": 124.38,
+"end": 124.74,
+"part": 2
+},
+{
+"text": "refills",
+"start": 125.06,
+"end": 125.56,
+"part": 2
+},
+{
+"text": "and",
+"start": 125.56,
+"end": 125.86,
+"part": 2
+},
+{
+"text": "two",
+"start": 125.86,
+"end": 126.2,
+"part": 2
+},
+{
+"text": "hours",
+"start": 126.2,
+"end": 126.56,
+"part": 2
+},
+{
+"text": "of",
+"start": 126.56,
+"end": 126.78,
+"part": 2
+},
+{
+"text": "your",
+"start": 126.78,
+"end": 126.92,
+"part": 2
+},
+{
+"text": "kid",
+"start": 126.92,
+"end": 127.1,
+"part": 2
+},
+{
+"text": "on",
+"start": 127.1,
+"end": 127.26,
+"part": 2
+},
+{
+"text": "the",
+"start": 127.26,
+"end": 127.4,
+"part": 2
+},
+{
+"text": "arcade",
+"start": 127.4,
+"end": 127.74,
+"part": 2
+},
+{
+"text": "machine.",
+"start": 127.74,
+"end": 128.16,
+"part": 2
+},
+{
+"text": "Remember",
+"start": 128.64,
+"end": 128.96,
+"part": 2
+},
+{
+"text": "that,",
+"start": 128.96,
+"end": 129.34,
+"part": 2
+},
+{
+"text": "it's",
+"start": 129.52,
+"end": 129.78,
+"part": 2
+},
+{
+"text": "the",
+"start": 129.78,
+"end": 129.94,
+"part": 2
+},
+{
+"text": "whole",
+"start": 129.94,
+"end": 130.2,
+"part": 2
+},
+{
+"text": "story.",
+"start": 130.2,
+"end": 130.76,
+"part": 2
+},
+{
+"text": "Then",
+"start": 131.9,
+"end": 132.26,
+"part": 2
+},
+{
+"text": "the",
+"start": 132.26,
+"end": 132.46,
+"part": 3
+},
+{
+"text": "accountants",
+"start": 132.46,
+"end": 133.0,
+"part": 3
+},
+{
+"text": "did",
+"start": 133.0,
+"end": 133.18,
+"part": 3
+},
+{
+"text": "the",
+"start": 133.18,
+"end": 133.4,
+"part": 3
+},
+{
+"text": "math.",
+"start": 133.4,
+"end": 133.72,
+"part": 3
+},
+{
+"text": "Around",
+"start": 133.72,
+"end": 134.48,
+"part": 3
+},
+{
+"text": "2018,",
+"start": 134.48,
+"end": 135.28,
+"part": 3
+},
+{
+"text": "about",
+"start": 135.74,
+"end": 135.84,
+"part": 3
+},
+{
+"text": "40",
+"start": 135.84,
+"end": 136.28,
+"part": 3
+},
+{
+"text": "%",
+"start": 136.28,
+"end": 136.62,
+"part": 3
+},
+{
+"text": "of",
+"start": 136.62,
+"end": 136.88,
+"part": 3
+},
+{
+"text": "Pizza",
+"start": 136.88,
+"end": 137.14,
+"part": 3
+},
+{
+"text": "Hut's",
+"start": 137.14,
+"end": 137.74,
+"part": 3
+},
+{
+"text": "roughly",
+"start": 137.74,
+"end": 137.76,
+"part": 3
+},
+{
+"text": "7",
+"start": 137.76,
+"end": 138.22,
+"part": 3
+},
+{
+"text": ",500",
+"start": 138.22,
+"end": 138.82,
+"part": 3
+},
+{
+"text": "locations",
+"start": 138.82,
+"end": 139.52,
+"part": 3
+},
+{
+"text": "still",
+"start": 139.52,
+"end": 139.94,
+"part": 3
+},
+{
+"text": "had",
+"start": 139.94,
+"end": 140.3,
+"part": 3
+},
+{
+"text": "dining",
+"start": 140.3,
+"end": 140.6,
+"part": 3
+},
+{
+"text": "rooms,",
+"start": 140.6,
+"end": 141.04,
+"part": 3
+},
+{
+"text": "around",
+"start": 141.54,
+"end": 141.78,
+"part": 3
+},
+{
+"text": "3",
+"start": 141.78,
+"end": 142.22,
+"part": 3
+},
+{
+"text": ",000",
+"start": 142.22,
+"end": 142.9,
+"part": 3
+},
+{
+"text": "restaurants,",
+"start": 142.9,
+"end": 143.58,
+"part": 3
+},
+{
+"text": "and",
+"start": 143.92,
+"end": 144.3,
+"part": 3
+},
+{
+"text": "Dine",
+"start": 144.3,
+"end": 144.56,
+"part": 3
+},
+{
+"text": "-In",
+"start": 144.56,
+"end": 144.66,
+"part": 3
+},
+{
+"text": "brought",
+"start": 144.66,
+"end": 144.96,
+"part": 3
+},
+{
+"text": "in",
+"start": 144.96,
+"end": 145.16,
+"part": 3
+},
+{
+"text": "about",
+"start": 145.16,
+"end": 145.4,
+"part": 3
+},
+{
+"text": "10",
+"start": 145.4,
+"end": 145.78,
+"part": 3
+},
+{
+"text": "%",
+"start": 145.78,
+"end": 146.18,
+"part": 3
+},
+{
+"text": "of",
+"start": 146.18,
+"end": 146.38,
+"part": 3
+},
+{
+"text": "U",
+"start": 146.38,
+"end": 146.54,
+"part": 3
+},
+{
+"text": ".S.",
+"start": 146.54,
+"end": 146.72,
+"part": 3
+},
+{
+"text": "sales.",
+"start": 146.76,
+"end": 147.12,
+"part": 3
+},
+{
+"text": "To",
+"start": 147.4,
+"end": 147.66,
+"part": 3
+},
+{
+"text": "a",
+"start": 147.66,
+"end": 147.86,
+"part": 3
+},
+{
+"text": "spreadsheet,",
+"start": 147.86,
+"end": 148.26,
+"part": 3
+},
+{
+"text": "the",
+"start": 148.68,
+"end": 148.84,
+"part": 3
+},
+{
+"text": "booth,",
+"start": 148.84,
+"end": 149.08,
+"part": 3
+},
+{
+"text": "the",
+"start": 149.4,
+"end": 149.54,
+"part": 3
+},
+{
+"text": "salad",
+"start": 149.54,
+"end": 149.84,
+"part": 3
+},
+{
+"text": "bar,",
+"start": 149.84,
+"end": 150.1,
+"part": 3
+},
+{
+"text": "and",
+"start": 150.1,
+"end": 150.34,
+"part": 3
+},
+{
+"text": "the",
+"start": 150.34,
+"end": 150.52,
+"part": 3
+},
+{
+"text": "waitress",
+"start": 150.52,
+"end": 150.84,
+"part": 3
+},
+{
+"text": "weren't",
+"start": 150.84,
+"end": 151.24,
+"part": 3
+},
+{
+"text": "the",
+"start": 151.24,
+"end": 151.46,
+"part": 3
+},
+{
+"text": "magic.",
+"start": 151.46,
+"end": 151.82,
+"part": 3
+},
+{
+"text": "They",
+"start": 152.18,
+"end": 152.46,
+"part": 3
+},
+{
+"text": "were",
+"start": 152.46,
+"end": 152.6,
+"part": 3
+},
+{
+"text": "the",
+"start": 152.6,
+"end": 152.76,
+"part": 3
+},
+{
+"text": "cost.",
+"start": 152.76,
+"end": 153.2,
+"part": 3
+},
+{
+"text": "And",
+"start": 154.28,
+"end": 154.7,
+"part": 3
+},
+{
+"text": "to",
+"start": 154.7,
+"end": 154.86,
+"part": 3
+},
+{
+"text": "be",
+"start": 154.86,
+"end": 155.04,
+"part": 3
+},
+{
+"text": "fair,",
+"start": 155.04,
+"end": 155.36,
+"part": 3
+},
+{
+"text": "the",
+"start": 155.7,
+"end": 155.88,
+"part": 3
+},
+{
+"text": "money",
+"start": 155.88,
+"end": 156.1,
+"part": 3
+},
+{
+"text": "really",
+"start": 156.1,
+"end": 156.48,
+"part": 3
+},
+{
+"text": "had",
+"start": 156.48,
+"end": 156.84,
+"part": 3
+},
+{
+"text": "moved.",
+"start": 156.84,
+"end": 157.34,
+"part": 3
+},
+{
+"text": "Domino's",
+"start": 157.34,
+"end": 158.28,
+"part": 3
+},
+{
+"text": "was",
+"start": 158.28,
+"end": 158.42,
+"part": 3
+},
+{
+"text": "winning",
+"start": 158.42,
+"end": 158.74,
+"part": 3
+},
+{
+"text": "on",
+"start": 158.74,
+"end": 158.98,
+"part": 3
+},
+{
+"text": "delivery",
+"start": 158.98,
+"end": 159.42,
+"part": 3
+},
+{
+"text": "and",
+"start": 159.42,
+"end": 159.66,
+"part": 3
+},
+{
+"text": "apps,",
+"start": 159.66,
+"end": 160.04,
+"part": 3
+},
+{
+"text": "and",
+"start": 160.34,
+"end": 160.46,
+"part": 3
+},
+{
+"text": "Pizza",
+"start": 160.46,
+"end": 160.74,
+"part": 3
+},
+{
+"text": "Hut's",
+"start": 160.74,
+"end": 161.14,
+"part": 3
+},
+{
+"text": "big",
+"start": 161.14,
+"end": 161.3,
+"part": 3
+},
+{
+"text": "old",
+"start": 161.3,
+"end": 161.56,
+"part": 3
+},
+{
+"text": "dining",
+"start": 161.56,
+"end": 161.82,
+"part": 3
+},
+{
+"text": "room",
+"start": 161.82,
+"end": 162.14,
+"part": 3
+},
+{
+"text": "sat",
+"start": 162.14,
+"end": 162.44,
+"part": 3
+},
+{
+"text": "in",
+"start": 162.44,
+"end": 162.58,
+"part": 3
+},
+{
+"text": "the",
+"start": 162.58,
+"end": 162.76,
+"part": 3
+},
+{
+"text": "wrong",
+"start": 162.76,
+"end": 162.94,
+"part": 3
+},
+{
+"text": "spots,",
+"start": 162.94,
+"end": 163.52,
+"part": 3
+},
+{
+"text": "with",
+"start": 163.76,
+"end": 163.96,
+"part": 3
+},
+{
+"text": "kitchens",
+"start": 163.96,
+"end": 164.26,
+"part": 3
+},
+{
+"text": "built",
+"start": 164.26,
+"end": 164.52,
+"part": 3
+},
+{
+"text": "for",
+"start": 164.52,
+"end": 164.74,
+"part": 3
+},
+{
+"text": "a",
+"start": 164.74,
+"end": 164.96,
+"part": 3
+},
+{
+"text": "waitress,",
+"start": 164.96,
+"end": 165.34,
+"part": 3
+},
+{
+"text": "not",
+"start": 165.66,
+"end": 165.82,
+"part": 3
+},
+{
+"text": "a",
+"start": 165.82,
+"end": 166.0,
+"part": 3
+},
+{
+"text": "driver.",
+"start": 166.0,
+"end": 166.34,
+"part": 3
+},
+{
+"text": "One",
+"start": 166.9,
+"end": 167.06,
+"part": 3
+},
+{
+"text": "Pizza",
+"start": 167.06,
+"end": 167.38,
+"part": 3
+},
+{
+"text": "Hut",
+"start": 167.38,
+"end": 167.54,
+"part": 3
+},
+{
+"text": "executive",
+"start": 167.54,
+"end": 168.0,
+"part": 3
+},
+{
+"text": "told",
+"start": 168.0,
+"end": 168.32,
+"part": 3
+},
+{
+"text": "QSR",
+"start": 168.32,
+"end": 168.94,
+"part": 3
+},
+{
+"text": "Magazine",
+"start": 168.94,
+"end": 169.4,
+"part": 3
+},
+{
+"text": "that",
+"start": 169.4,
+"end": 169.8,
+"part": 3
+},
+{
+"text": "a",
+"start": 169.8,
+"end": 170.06,
+"part": 3
+},
+{
+"text": "lot",
+"start": 170.06,
+"end": 170.3,
+"part": 3
+},
+{
+"text": "of",
+"start": 170.3,
+"end": 170.48,
+"part": 3
+},
+{
+"text": "those",
+"start": 170.48,
+"end": 170.68,
+"part": 3
+},
+{
+"text": "Red",
+"start": 170.68,
+"end": 171.02,
+"part": 3
+},
+{
+"text": "Roof",
+"start": 171.02,
+"end": 171.18,
+"part": 3
+},
+{
+"text": "restaurants",
+"start": 171.18,
+"end": 171.76,
+"part": 3
+},
+{
+"text": "clearly",
+"start": 171.76,
+"end": 172.38,
+"part": 3
+},
+{
+"text": "needed",
+"start": 172.38,
+"end": 172.72,
+"part": 3
+},
+{
+"text": "to",
+"start": 172.72,
+"end": 172.92,
+"part": 3
+},
+{
+"text": "go",
+"start": 172.92,
+"end": 173.06,
+"part": 3
+},
+{
+"text": "away.",
+"start": 173.06,
+"end": 173.52,
+"part": 3
+},
+{
+"text": "So",
+"start": 173.96,
+"end": 174.28,
+"part": 3
+},
+{
+"text": "Pizza",
+"start": 174.28,
+"end": 174.82,
+"part": 3
+},
+{
+"text": "Hut",
+"start": 174.82,
+"end": 175.02,
+"part": 3
+},
+{
+"text": "started",
+"start": 175.02,
+"end": 175.36,
+"part": 3
+},
+{
+"text": "walking",
+"start": 175.36,
+"end": 175.72,
+"part": 3
+},
+{
+"text": "away",
+"start": 175.72,
+"end": 176.12,
+"part": 3
+},
+{
+"text": "from",
+"start": 176.12,
+"end": 176.34,
+"part": 3
+},
+{
+"text": "the",
+"start": 176.34,
+"end": 176.48,
+"part": 3
+},
+{
+"text": "Red",
+"start": 176.48,
+"end": 176.62,
+"part": 3
+},
+{
+"text": "Roof.",
+"start": 176.62,
+"end": 176.96,
+"part": 3
+},
+{
+"text": "Restaurant",
+"start": 177.44,
+"end": 177.8,
+"part": 3
+},
+{
+"text": "business",
+"start": 177.8,
+"end": 178.16,
+"part": 3
+},
+{
+"text": "called",
+"start": 178.16,
+"end": 178.56,
+"part": 3
+},
+{
+"text": "it",
+"start": 178.56,
+"end": 178.74,
+"part": 3
+},
+{
+"text": "the",
+"start": 178.74,
+"end": 178.88,
+"part": 3
+},
+{
+"text": "biggest",
+"start": 178.88,
+"end": 179.3,
+"part": 3
+},
+{
+"text": "service",
+"start": 179.3,
+"end": 179.68,
+"part": 3
+},
+{
+"text": "model",
+"start": 179.68,
+"end": 180.0,
+"part": 3
+},
+{
+"text": "shift",
+"start": 180.0,
+"end": 180.3,
+"part": 3
+},
+{
+"text": "in",
+"start": 180.3,
+"end": 180.52,
+"part": 3
+},
+{
+"text": "the",
+"start": 180.52,
+"end": 180.78,
+"part": 3
+},
+{
+"text": "history",
+"start": 180.78,
+"end": 181.14,
+"part": 3
+},
+{
+"text": "of",
+"start": 181.14,
+"end": 181.34,
+"part": 3
+},
+{
+"text": "the",
+"start": 181.34,
+"end": 181.5,
+"part": 3
+},
+{
+"text": "restaurant",
+"start": 181.5,
+"end": 181.82,
+"part": 3
+},
+{
+"text": "industry.",
+"start": 181.82,
+"end": 182.3,
+"part": 3
+},
+{
+"text": "In",
+"start": 182.3,
+"end": 182.9,
+"part": 3
+},
+{
+"text": "2020,",
+"start": 182.9,
+"end": 183.5,
+"part": 3
+},
+{
+"text": "the",
+"start": 183.9,
+"end": 184.0,
+"part": 3
+},
+{
+"text": "chain's",
+"start": 184.0,
+"end": 184.44,
+"part": 3
+},
+{
+"text": "largest",
+"start": 184.44,
+"end": 184.78,
+"part": 3
+},
+{
+"text": "franchisee",
+"start": 184.78,
+"end": 185.58,
+"part": 3
+},
+{
+"text": "went",
+"start": 185.58,
+"end": 185.74,
+"part": 3
+},
+{
+"text": "bankrupt",
+"start": 185.74,
+"end": 186.3,
+"part": 3
+},
+{
+"text": "and",
+"start": 186.3,
+"end": 186.64,
+"part": 3
+},
+{
+"text": "planned",
+"start": 186.64,
+"end": 186.84,
+"part": 3
+},
+{
+"text": "to",
+"start": 186.84,
+"end": 187.08,
+"part": 3
+},
+{
+"text": "close",
+"start": 187.08,
+"end": 187.26,
+"part": 3
+},
+{
+"text": "as",
+"start": 187.26,
+"end": 187.46,
+"part": 3
+},
+{
+"text": "many",
+"start": 187.46,
+"end": 187.66,
+"part": 3
+},
+{
+"text": "as",
+"start": 187.66,
+"end": 187.96,
+"part": 3
+},
+{
+"text": "300",
+"start": 187.96,
+"end": 188.42,
+"part": 3
+},
+{
+"text": "stores,",
+"start": 188.42,
+"end": 189.26,
+"part": 3
+},
+{
+"text": "most",
+"start": 189.66,
+"end": 189.86,
+"part": 3
+},
+{
+"text": "of",
+"start": 189.86,
+"end": 190.02,
+"part": 3
+},
+{
+"text": "them",
+"start": 190.02,
+"end": 190.22,
+"part": 3
+},
+{
+"text": "with",
+"start": 190.22,
+"end": 190.44,
+"part": 3
+},
+{
+"text": "dining",
+"start": 190.44,
+"end": 190.72,
+"part": 3
+},
+{
+"text": "rooms.",
+"start": 190.72,
+"end": 191.12,
+"part": 3
+},
+{
+"text": "That",
+"start": 191.56,
+"end": 191.8,
+"part": 3
+},
+{
+"text": "was",
+"start": 191.8,
+"end": 191.98,
+"part": 3
+},
+{
+"text": "the",
+"start": 191.98,
+"end": 192.18,
+"part": 3
+},
+{
+"text": "same",
+"start": 192.18,
+"end": 192.48,
+"part": 3
+},
+{
+"text": "summer",
+"start": 192.48,
+"end": 192.86,
+"part": 3
+},
+{
+"text": "people",
+"start": 192.86,
+"end": 193.18,
+"part": 3
+},
+{
+"text": "were",
+"start": 193.18,
+"end": 193.38,
+"part": 3
+},
+{
+"text": "stuck",
+"start": 193.38,
+"end": 193.7,
+"part": 3
+},
+{
+"text": "at",
+"start": 193.7,
+"end": 193.94,
+"part": 3
+},
+{
+"text": "home",
+"start": 193.94,
+"end": 194.18,
+"part": 3
+},
+{
+"text": "ordering",
+"start": 194.18,
+"end": 194.6,
+"part": 3
+},
+{
+"text": "pizza",
+"start": 194.6,
+"end": 194.98,
+"part": 3
+},
+{
+"text": "like",
+"start": 194.98,
+"end": 195.24,
+"part": 3
+},
+{
+"text": "never",
+"start": 195.24,
+"end": 195.72,
+"part": 3
+},
+{
+"text": "before.",
+"start": 195.72,
+"end": 196.3,
+"part": 3
+},
+{
+"text": "Domino's",
+"start": 196.78,
+"end": 197.2,
+"part": 3
+},
+{
+"text": "had",
+"start": 197.2,
+"end": 197.34,
+"part": 3
+},
+{
+"text": "just",
+"start": 197.34,
+"end": 197.62,
+"part": 3
+},
+{
+"text": "reported",
+"start": 197.62,
+"end": 198.12,
+"part": 3
+},
+{
+"text": "quarterly",
+"start": 198.12,
+"end": 198.56,
+"part": 3
+},
+{
+"text": "net",
+"start": 198.56,
+"end": 198.84,
+"part": 3
+},
+{
+"text": "income",
+"start": 198.84,
+"end": 199.24,
+"part": 3
+},
+{
+"text": "up",
+"start": 199.24,
+"end": 199.52,
+"part": 3
+},
+{
+"text": "more",
+"start": 199.52,
+"end": 199.76,
+"part": 3
+},
+{
+"text": "than",
+"start": 199.76,
+"end": 200.02,
+"part": 3
+},
+{
+"text": "28%.",
+"start": 200.02,
+"end": 201.44,
+"part": 3
+},
+{
+"text": "And",
+"start": 201.44,
+"end": 201.8,
+"part": 3
+},
+{
+"text": "even",
+"start": 201.8,
+"end": 201.96,
+"part": 3
+},
+{
+"text": "before",
+"start": 201.96,
+"end": 202.28,
+"part": 3
+},
+{
+"text": "that,",
+"start": 202.28,
+"end": 202.72,
+"part": 3
+},
+{
+"text": "many",
+"start": 202.96,
+"end": 203.24,
+"part": 3
+},
+{
+"text": "Pizza",
+"start": 203.24,
+"end": 203.56,
+"part": 3
+},
+{
+"text": "Hut",
+"start": 203.56,
+"end": 203.68,
+"part": 3
+},
+{
+"text": "dining",
+"start": 203.68,
+"end": 204.0,
+"part": 3
+},
+{
+"text": "rooms",
+"start": 204.0,
+"end": 204.3,
+"part": 3
+},
+{
+"text": "were",
+"start": 204.3,
+"end": 204.48,
+"part": 3
+},
+{
+"text": "already",
+"start": 204.48,
+"end": 204.9,
+"part": 3
+},
+{
+"text": "serving",
+"start": 204.9,
+"end": 205.28,
+"part": 3
+},
+{
+"text": "pizza",
+"start": 205.28,
+"end": 205.66,
+"part": 3
+},
+{
+"text": "in",
+"start": 205.66,
+"end": 205.98,
+"part": 3
+},
+{
+"text": "cardboard",
+"start": 205.98,
+"end": 206.32,
+"part": 3
+},
+{
+"text": "boxes",
+"start": 206.32,
+"end": 206.88,
+"part": 3
+},
+{
+"text": "with",
+"start": 206.88,
+"end": 207.32,
+"part": 3
+},
+{
+"text": "plastic",
+"start": 207.32,
+"end": 207.88,
+"part": 3
+},
+{
+"text": "forks",
+"start": 207.88,
+"end": 208.26,
+"part": 3
+},
+{
+"text": "ordered",
+"start": 208.26,
+"end": 208.78,
+"part": 3
+},
+{
+"text": "at",
+"start": 208.78,
+"end": 208.98,
+"part": 3
+},
+{
+"text": "a",
+"start": 208.98,
+"end": 209.18,
+"part": 3
+},
+{
+"text": "counter.",
+"start": 209.18,
+"end": 209.44,
+"part": 3
+},
+{
+"text": "Now",
+"start": 209.86,
+"end": 210.22,
+"part": 3
+},
+{
+"text": "look",
+"start": 210.22,
+"end": 210.46,
+"part": 3
+},
+{
+"text": "at",
+"start": 210.46,
+"end": 210.6,
+"part": 3
+},
+{
+"text": "what",
+"start": 210.6,
+"end": 210.74,
+"part": 3
+},
+{
+"text": "replaced",
+"start": 210.74,
+"end": 211.24,
+"part": 3
+},
+{
+"text": "the",
+"start": 211.24,
+"end": 211.5,
+"part": 3
+},
+{
+"text": "booth.",
+"start": 211.5,
+"end": 211.72,
+"part": 3
+},
+{
+"text": "In",
+"start": 211.72,
+"end": 212.28,
+"part": 3
+},
+{
+"text": "the",
+"start": 212.28,
+"end": 212.44,
+"part": 3
+},
+{
+"text": "early",
+"start": 212.44,
+"end": 212.66,
+"part": 3
+},
+{
+"text": "2000s,",
+"start": 212.66,
+"end": 213.46,
+"part": 3
+},
+{
+"text": "the",
+"start": 213.6,
+"end": 213.72,
+"part": 3
+},
+{
+"text": "big",
+"start": 213.72,
+"end": 213.9,
+"part": 3
+},
+{
+"text": "chain",
+"start": 213.9,
+"end": 214.22,
+"part": 3
+},
+{
+"text": "started",
+"start": 214.22,
+"end": 214.58,
+"part": 3
+},
+{
+"text": "charging",
+"start": 214.58,
+"end": 214.98,
+"part": 3
+},
+{
+"text": "50",
+"start": 214.98,
+"end": 215.42,
+"part": 3
+},
+{
+"text": "cents",
+"start": 215.42,
+"end": 215.7,
+"part": 3
+},
+{
+"text": "to",
+"start": 215.7,
+"end": 215.94,
+"part": 3
+},
+{
+"text": "a",
+"start": 215.94,
+"end": 216.2,
+"part": 3
+},
+{
+"text": "dollar",
+"start": 216.2,
+"end": 216.42,
+"part": 3
+},
+{
+"text": "for",
+"start": 216.42,
+"end": 216.66,
+"part": 3
+},
+{
+"text": "delivery.",
+"start": 216.66,
+"end": 217.12,
+"part": 3
+},
+{
+"text": "Today,",
+"start": 217.54,
+"end": 217.88,
+"part": 3
+},
+{
+"text": "those",
+"start": 218.22,
+"end": 218.42,
+"part": 3
+},
+{
+"text": "fees",
+"start": 218.42,
+"end": 218.6,
+"part": 3
+},
+{
+"text": "are",
+"start": 218.6,
+"end": 218.84,
+"part": 3
+},
+{
+"text": "closer",
+"start": 218.84,
+"end": 219.1,
+"part": 3
+},
+{
+"text": "to",
+"start": 219.1,
+"end": 219.36,
+"part": 3
+},
+{
+"text": "$5.",
+"start": 219.36,
+"end": 219.72,
+"part": 3
+},
+{
+"text": "And",
+"start": 220.4,
+"end": 220.76,
+"part": 3
+},
+{
+"text": "that",
+"start": 220.76,
+"end": 220.98,
+"part": 3
+},
+{
+"text": "fee",
+"start": 220.98,
+"end": 221.32,
+"part": 3
+},
+{
+"text": "is",
+"start": 221.32,
+"end": 221.68,
+"part": 3
+},
+{
+"text": "not",
+"start": 221.68,
+"end": 222.06,
+"part": 3
+},
+{
+"text": "the",
+"start": 222.06,
+"end": 222.3,
+"part": 3
+},
+{
+"text": "tip.",
+"start": 222.3,
+"end": 222.54,
+"part": 3
+},
+{
+"text": "In",
+"start": 223.06,
+"end": 223.18,
+"part": 3
+},
+{
+"text": "2015,",
+"start": 223.18,
+"end": 223.84,
+"part": 3
+},
+{
+"text": "two",
+"start": 224.34,
+"end": 224.44,
+"part": 3
+},
+{
+"text": "former",
+"start": 224.44,
+"end": 224.84,
+"part": 3
+},
+{
+"text": "Pizza",
+"start": 224.84,
+"end": 225.2,
+"part": 3
+},
+{
+"text": "Hut",
+"start": 225.2,
+"end": 225.3,
+"part": 3
+},
+{
+"text": "drivers",
+"start": 225.3,
+"end": 225.72,
+"part": 3
+},
+{
+"text": "sued.",
+"start": 225.72,
+"end": 226.2,
+"part": 3
+},
+{
+"text": "Their",
+"start": 226.62,
+"end": 226.78,
+"part": 3
+},
+{
+"text": "claim?",
+"start": 226.78,
+"end": 227.14,
+"part": 3
+},
+{
+"text": "Customers",
+"start": 227.6,
+"end": 227.92,
+"part": 3
+},
+{
+"text": "saw",
+"start": 227.92,
+"end": 228.28,
+"part": 3
+},
+{
+"text": "the",
+"start": 228.28,
+"end": 228.5,
+"part": 3
+},
+{
+"text": "delivery",
+"start": 228.5,
+"end": 228.86,
+"part": 3
+},
+{
+"text": "fee",
+"start": 228.86,
+"end": 229.22,
+"part": 3
+},
+{
+"text": "and",
+"start": 229.22,
+"end": 229.44,
+"part": 3
+},
+{
+"text": "assumed",
+"start": 229.44,
+"end": 229.86,
+"part": 3
+},
+{
+"text": "it",
+"start": 229.86,
+"end": 230.02,
+"part": 3
+},
+{
+"text": "was",
+"start": 230.02,
+"end": 230.18,
+"part": 3
+},
+{
+"text": "part",
+"start": 230.18,
+"end": 230.36,
+"part": 3
+},
+{
+"text": "of",
+"start": 230.36,
+"end": 230.52,
+"part": 3
+},
+{
+"text": "the",
+"start": 230.52,
+"end": 230.68,
+"part": 3
+},
+{
+"text": "tip.",
+"start": 230.68,
+"end": 230.94,
+"part": 3
+},
+{
+"text": "And",
+"start": 231.2,
+"end": 231.42,
+"part": 3
+},
+{
+"text": "according",
+"start": 231.42,
+"end": 231.66,
+"part": 3
+},
+{
+"text": "to",
+"start": 231.66,
+"end": 231.9,
+"part": 3
+},
+{
+"text": "the",
+"start": 231.9,
+"end": 232.06,
+"part": 3
+},
+{
+"text": "drivers,",
+"start": 232.06,
+"end": 232.36,
+"part": 3
+},
+{
+"text": "they",
+"start": 232.74,
+"end": 232.98,
+"part": 3
+},
+{
+"text": "didn't",
+"start": 232.98,
+"end": 233.18,
+"part": 3
+},
+{
+"text": "get",
+"start": 233.18,
+"end": 233.44,
+"part": 3
+},
+{
+"text": "any",
+"start": 233.44,
+"end": 233.7,
+"part": 3
+},
+{
+"text": "of",
+"start": 233.7,
+"end": 233.88,
+"part": 3
+},
+{
+"text": "it.",
+"start": 233.88,
+"end": 234.1,
+"part": 3
+},
+{
+"text": "So",
+"start": 234.48,
+"end": 234.78,
+"part": 3
+},
+{
+"text": "here's",
+"start": 234.78,
+"end": 235.32,
+"part": 3
+},
+{
+"text": "your",
+"start": 235.32,
+"end": 235.5,
+"part": 3
+},
+{
+"text": "first",
+"start": 235.5,
+"end": 235.72,
+"part": 3
+},
+{
+"text": "move.",
+"start": 235.72,
+"end": 236.1,
+"part": 3
+},
+{
+"text": "And",
+"start": 236.32,
+"end": 236.64,
+"part": 3
+},
+{
+"text": "it's",
+"start": 236.64,
+"end": 237.0,
+"part": 3
+},
+{
+"text": "free.",
+"start": 237.0,
+"end": 237.22,
+"part": 3
+},
+{
+"text": "When",
+"start": 237.68,
+"end": 237.82,
+"part": 3
+},
+{
+"text": "you",
+"start": 237.82,
+"end": 237.94,
+"part": 3
+},
+{
+"text": "can,",
+"start": 237.94,
+"end": 238.3,
+"part": 3
+},
+{
+"text": "pick",
+"start": 238.66,
+"end": 238.78,
+"part": 3
+},
+{
+"text": "it",
+"start": 238.78,
+"end": 238.92,
+"part": 3
+},
+{
+"text": "up",
+"start": 238.92,
+"end": 239.08,
+"part": 3
+},
+{
+"text": "yourself.",
+"start": 239.08,
+"end": 239.6,
+"part": 3
+},
+{
+"text": "That",
+"start": 239.6,
+"end": 240.24,
+"part": 3
+},
+{
+"text": "$5",
+"start": 240.24,
+"end": 240.66,
+"part": 3
+},
+{
+"text": "line",
+"start": 240.66,
+"end": 241.2,
+"part": 3
+},
+{
+"text": "just",
+"start": 241.2,
+"end": 241.64,
+"part": 3
+},
+{
+"text": "disappears.",
+"start": 241.64,
+"end": 242.2,
+"part": 3
+},
+{
+"text": "So",
+"start": 243.06,
+"end": 243.3,
+"part": 3
+},
+{
+"text": "here's",
+"start": 243.3,
+"end": 243.8,
+"part": 3
+},
+{
+"text": "the",
+"start": 243.8,
+"end": 243.94,
+"part": 3
+},
+{
+"text": "trade.",
+"start": 243.94,
+"end": 244.26,
+"part": 3
+},
+{
+"text": "In",
+"start": 244.68,
+"end": 244.82,
+"part": 3
+},
+{
+"text": "1997,",
+"start": 244.82,
+"end": 245.56,
+"part": 3
+},
+{
+"text": "that",
+"start": 246.14,
+"end": 246.24,
+"part": 3
+},
+{
+"text": "same",
+"start": 246.24,
+"end": 246.62,
+"part": 3
+},
+{
+"text": "$13",
+"start": 246.62,
+"end": 247.1,
+"part": 3
+},
+{
+"text": ".49",
+"start": 247.1,
+"end": 247.6,
+"part": 3
+},
+{
+"text": "pizza",
+"start": 247.6,
+"end": 248.04,
+"part": 3
+},
+{
+"text": "came",
+"start": 248.04,
+"end": 248.34,
+"part": 3
+},
+{
+"text": "with",
+"start": 248.34,
+"end": 248.5,
+"part": 3
+},
+{
+"text": "a",
+"start": 248.5,
+"end": 248.7,
+"part": 3
+},
+{
+"text": "table,",
+"start": 248.7,
+"end": 248.96,
+"part": 3
+},
+{
+"text": "a",
+"start": 249.3,
+"end": 249.46,
+"part": 3
+},
+{
+"text": "waitress,",
+"start": 249.46,
+"end": 249.76,
+"part": 3
+},
+{
+"text": "and",
+"start": 250.08,
+"end": 250.32,
+"part": 3
+},
+{
+"text": "refills",
+"start": 250.32,
+"end": 250.76,
+"part": 3
+},
+{
+"text": "if",
+"start": 250.76,
+"end": 250.94,
+"part": 3
+},
+{
+"text": "you",
+"start": 250.94,
+"end": 251.04,
+"part": 3
+},
+{
+"text": "wanted",
+"start": 251.04,
+"end": 251.3,
+"part": 3
+},
+{
+"text": "them.",
+"start": 251.3,
+"end": 251.6,
+"part": 3
+},
+{
+"text": "$13",
+"start": 251.98,
+"end": 252.24,
+"part": 3
+},
+{
+"text": ".49",
+"start": 252.24,
+"end": 252.76,
+"part": 3
+},
+{
+"text": "back",
+"start": 252.76,
+"end": 253.0,
+"part": 3
+},
+{
+"text": "then",
+"start": 253.0,
+"end": 253.4,
+"part": 3
+},
+{
+"text": "is",
+"start": 253.4,
+"end": 253.62,
+"part": 3
+},
+{
+"text": "about",
+"start": 253.62,
+"end": 253.9,
+"part": 3
+},
+{
+"text": "$27",
+"start": 253.9,
+"end": 254.68,
+"part": 3
+},
+{
+"text": "in",
+"start": 254.68,
+"end": 255.3,
+"part": 3
+},
+{
+"text": "today's",
+"start": 255.3,
+"end": 255.7,
+"part": 3
+},
+{
+"text": "money.",
+"start": 255.7,
+"end": 255.94,
+"part": 3
+},
+{
+"text": "Today,",
+"start": 256.36,
+"end": 256.74,
+"part": 3
+},
+{
+"text": "roughly",
+"start": 257.12,
+"end": 257.32,
+"part": 3
+},
+{
+"text": "$21,",
+"start": 257.32,
+"end": 258.14,
+"part": 3
+},
+{
+"text": "before",
+"start": 258.64,
+"end": 258.94,
+"part": 3
+},
+{
+"text": "tax,",
+"start": 258.94,
+"end": 259.44,
+"part": 3
+},
+{
+"text": "gets",
+"start": 259.62,
+"end": 259.88,
+"part": 3
+},
+{
+"text": "you",
+"start": 259.88,
+"end": 260.0,
+"part": 3
+},
+{
+"text": "a",
+"start": 260.0,
+"end": 260.24,
+"part": 3
+},
+{
+"text": "box",
+"start": 260.24,
+"end": 260.42,
+"part": 3
+},
+{
+"text": "on",
+"start": 260.42,
+"end": 260.64,
+"part": 3
+},
+{
+"text": "your",
+"start": 260.64,
+"end": 260.78,
+"part": 3
+},
+{
+"text": "porch,",
+"start": 260.78,
+"end": 261.2,
+"part": 3
+},
+{
+"text": "plus",
+"start": 261.44,
+"end": 261.82,
+"part": 3
+},
+{
+"text": "a",
+"start": 261.82,
+"end": 262.1,
+"part": 3
+},
+{
+"text": "tip.",
+"start": 262.1,
+"end": 262.34,
+"part": 3
+},
+{
+"text": "They",
+"start": 262.72,
+"end": 262.96,
+"part": 3
+},
+{
+"text": "didn't",
+"start": 262.96,
+"end": 263.24,
+"part": 3
+},
+{
+"text": "raise",
+"start": 263.24,
+"end": 263.5,
+"part": 3
+},
+{
+"text": "the",
+"start": 263.5,
+"end": 263.72,
+"part": 3
+},
+{
+"text": "price",
+"start": 263.72,
+"end": 263.9,
+"part": 3
+},
+{
+"text": "of",
+"start": 263.9,
+"end": 264.08,
+"part": 3
+},
+{
+"text": "the",
+"start": 264.08,
+"end": 264.24,
+"part": 3
+},
+{
+"text": "pizza,",
+"start": 264.24,
+"end": 264.58,
+"part": 3
+},
+{
+"text": "they",
+"start": 264.78,
+"end": 265.08,
+"part": 3
+},
+{
+"text": "took",
+"start": 265.08,
+"end": 265.24,
+"part": 3
+},
+{
+"text": "away",
+"start": 265.24,
+"end": 265.5,
+"part": 3
+},
+{
+"text": "everything",
+"start": 265.5,
+"end": 266.12,
+"part": 3
+},
+{
+"text": "that",
+"start": 266.12,
+"end": 266.34,
+"part": 3
+},
+{
+"text": "came",
+"start": 266.34,
+"end": 266.56,
+"part": 3
+},
+{
+"text": "with",
+"start": 266.56,
+"end": 266.84,
+"part": 3
+},
+{
+"text": "it,",
+"start": 266.84,
+"end": 266.98,
+"part": 3
+},
+{
+"text": "and",
+"start": 267.14,
+"end": 267.36,
+"part": 3
+},
+{
+"text": "then",
+"start": 267.36,
+"end": 267.56,
+"part": 3
+},
+{
+"text": "charged",
+"start": 267.56,
+"end": 267.92,
+"part": 3
+},
+{
+"text": "you",
+"start": 267.92,
+"end": 268.14,
+"part": 3
+},
+{
+"text": "to",
+"start": 268.14,
+"end": 268.28,
+"part": 3
+},
+{
+"text": "bring",
+"start": 268.28,
+"end": 268.46,
+"part": 3
+},
+{
+"text": "it",
+"start": 268.46,
+"end": 268.58,
+"part": 3
+},
+{
+"text": "to",
+"start": 268.58,
+"end": 268.68,
+"part": 3
+},
+{
+"text": "your",
+"start": 268.68,
+"end": 268.84,
+"part": 3
+},
+{
+"text": "door.",
+"start": 268.84,
+"end": 269.18,
+"part": 3
+},
+{
+"text": "And",
+"start": 270.42,
+"end": 270.56,
+"part": 4
+},
+{
+"text": "once",
+"start": 270.56,
+"end": 270.82,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 270.82,
+"end": 271.14,
+"part": 4
+},
+{
+"text": "Hut",
+"start": 271.14,
+"end": 271.26,
+"part": 4
+},
+{
+"text": "became",
+"start": 271.26,
+"end": 271.66,
+"part": 4
+},
+{
+"text": "just",
+"start": 271.66,
+"end": 271.98,
+"part": 4
+},
+{
+"text": "a",
+"start": 271.98,
+"end": 272.28,
+"part": 4
+},
+{
+"text": "box,",
+"start": 272.28,
+"end": 272.6,
+"part": 4
+},
+{
+"text": "it",
+"start": 272.92,
+"end": 273.1,
+"part": 4
+},
+{
+"text": "had",
+"start": 273.1,
+"end": 273.26,
+"part": 4
+},
+{
+"text": "a",
+"start": 273.26,
+"end": 273.44,
+"part": 4
+},
+{
+"text": "new",
+"start": 273.44,
+"end": 273.6,
+"part": 4
+},
+{
+"text": "problem.",
+"start": 273.6,
+"end": 274.1,
+"part": 4
+},
+{
+"text": "Everybody",
+"start": 274.6,
+"end": 275.06,
+"part": 4
+},
+{
+"text": "sells",
+"start": 275.06,
+"end": 275.38,
+"part": 4
+},
+{
+"text": "a",
+"start": 275.38,
+"end": 275.64,
+"part": 4
+},
+{
+"text": "box.",
+"start": 275.64,
+"end": 275.94,
+"part": 4
+},
+{
+"text": "By",
+"start": 276.52,
+"end": 276.64,
+"part": 4
+},
+{
+"text": "the",
+"start": 276.64,
+"end": 276.82,
+"part": 4
+},
+{
+"text": "late",
+"start": 276.82,
+"end": 277.0,
+"part": 4
+},
+{
+"text": "90s,",
+"start": 277.0,
+"end": 277.54,
+"part": 4
+},
+{
+"text": "Little",
+"start": 277.82,
+"end": 277.94,
+"part": 4
+},
+{
+"text": "Caesars",
+"start": 277.94,
+"end": 278.44,
+"part": 4
+},
+{
+"text": "was",
+"start": 278.44,
+"end": 278.64,
+"part": 4
+},
+{
+"text": "selling",
+"start": 278.64,
+"end": 278.9,
+"part": 4
+},
+{
+"text": "a",
+"start": 278.9,
+"end": 279.14,
+"part": 4
+},
+{
+"text": "large,",
+"start": 279.14,
+"end": 279.48,
+"part": 4
+},
+{
+"text": "hot",
+"start": 279.58,
+"end": 279.86,
+"part": 4
+},
+{
+"text": "-and",
+"start": 279.86,
+"end": 280.08,
+"part": 4
+},
+{
+"text": "-ready",
+"start": 280.08,
+"end": 280.26,
+"part": 4
+},
+{
+"text": "for",
+"start": 280.26,
+"end": 280.54,
+"part": 4
+},
+{
+"text": "$5,",
+"start": 280.54,
+"end": 281.1,
+"part": 4
+},
+{
+"text": "about",
+"start": 281.76,
+"end": 282.1,
+"part": 4
+},
+{
+"text": "half",
+"start": 282.1,
+"end": 282.5,
+"part": 4
+},
+{
+"text": "what",
+"start": 282.5,
+"end": 282.8,
+"part": 4
+},
+{
+"text": "the",
+"start": 282.8,
+"end": 282.96,
+"part": 4
+},
+{
+"text": "hut",
+"start": 282.96,
+"end": 283.08,
+"part": 4
+},
+{
+"text": "charged",
+"start": 283.08,
+"end": 283.48,
+"part": 4
+},
+{
+"text": "for",
+"start": 283.48,
+"end": 283.7,
+"part": 4
+},
+{
+"text": "a",
+"start": 283.7,
+"end": 283.86,
+"part": 4
+},
+{
+"text": "stuffed",
+"start": 283.86,
+"end": 284.08,
+"part": 4
+},
+{
+"text": "crust.",
+"start": 284.08,
+"end": 284.48,
+"part": 4
+},
+{
+"text": "Domino's",
+"start": 285.02,
+"end": 285.48,
+"part": 4
+},
+{
+"text": "put",
+"start": 285.48,
+"end": 285.62,
+"part": 4
+},
+{
+"text": "a",
+"start": 285.62,
+"end": 285.88,
+"part": 4
+},
+{
+"text": "$5",
+"start": 285.88,
+"end": 286.02,
+"part": 4
+},
+{
+"text": ".99",
+"start": 286.02,
+"end": 286.5,
+"part": 4
+},
+{
+"text": "deal",
+"start": 286.5,
+"end": 286.82,
+"part": 4
+},
+{
+"text": "on",
+"start": 286.82,
+"end": 287.02,
+"part": 4
+},
+{
+"text": "the",
+"start": 287.02,
+"end": 287.14,
+"part": 4
+},
+{
+"text": "menu",
+"start": 287.14,
+"end": 287.32,
+"part": 4
+},
+{
+"text": "in",
+"start": 287.32,
+"end": 287.54,
+"part": 4
+},
+{
+"text": "2009,",
+"start": 287.54,
+"end": 288.26,
+"part": 4
+},
+{
+"text": "then",
+"start": 288.7,
+"end": 289.08,
+"part": 4
+},
+{
+"text": "it",
+"start": 289.08,
+"end": 289.4,
+"part": 4
+},
+{
+"text": "left",
+"start": 289.4,
+"end": 289.62,
+"part": 4
+},
+{
+"text": "that",
+"start": 289.62,
+"end": 289.9,
+"part": 4
+},
+{
+"text": "price",
+"start": 289.9,
+"end": 290.08,
+"part": 4
+},
+{
+"text": "alone",
+"start": 290.08,
+"end": 290.5,
+"part": 4
+},
+{
+"text": "for",
+"start": 290.5,
+"end": 290.76,
+"part": 4
+},
+{
+"text": "more",
+"start": 290.76,
+"end": 290.92,
+"part": 4
+},
+{
+"text": "than",
+"start": 290.92,
+"end": 291.16,
+"part": 4
+},
+{
+"text": "12",
+"start": 291.16,
+"end": 291.7,
+"part": 4
+},
+{
+"text": "years.",
+"start": 291.7,
+"end": 292.36,
+"part": 4
+},
+{
+"text": "A",
+"start": 292.76,
+"end": 293.0,
+"part": 4
+},
+{
+"text": "medium",
+"start": 293.0,
+"end": 293.22,
+"part": 4
+},
+{
+"text": "pizza?",
+"start": 293.22,
+"end": 293.6,
+"part": 4
+},
+{
+"text": "Six",
+"start": 294.08,
+"end": 294.32,
+"part": 4
+},
+{
+"text": "bucks.",
+"start": 294.32,
+"end": 294.64,
+"part": 4
+},
+{
+"text": "You",
+"start": 294.64,
+"end": 295.22,
+"part": 4
+},
+{
+"text": "knew",
+"start": 295.22,
+"end": 295.42,
+"part": 4
+},
+{
+"text": "roughly",
+"start": 295.42,
+"end": 295.9,
+"part": 4
+},
+{
+"text": "what",
+"start": 295.9,
+"end": 296.16,
+"part": 4
+},
+{
+"text": "you'd",
+"start": 296.16,
+"end": 296.4,
+"part": 4
+},
+{
+"text": "pay.",
+"start": 296.4,
+"end": 296.62,
+"part": 4
+},
+{
+"text": "In",
+"start": 297.16,
+"end": 297.18,
+"part": 4
+},
+{
+"text": "2013,",
+"start": 297.18,
+"end": 297.96,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 298.32,
+"end": 298.56,
+"part": 4
+},
+{
+"text": "Hut",
+"start": 298.56,
+"end": 298.68,
+"part": 4
+},
+{
+"text": "still",
+"start": 298.68,
+"end": 299.1,
+"part": 4
+},
+{
+"text": "sold",
+"start": 299.1,
+"end": 299.5,
+"part": 4
+},
+{
+"text": "about",
+"start": 299.5,
+"end": 299.8,
+"part": 4
+},
+{
+"text": "$5",
+"start": 299.8,
+"end": 300.12,
+"part": 4
+},
+{
+"text": ".8",
+"start": 300.12,
+"end": 300.78,
+"part": 4
+},
+{
+"text": "billion",
+"start": 300.78,
+"end": 301.2,
+"part": 4
+},
+{
+"text": "of",
+"start": 301.2,
+"end": 301.8,
+"part": 4
+},
+{
+"text": "pizza",
+"start": 301.8,
+"end": 302.1,
+"part": 4
+},
+{
+"text": "in",
+"start": 302.1,
+"end": 302.26,
+"part": 4
+},
+{
+"text": "the",
+"start": 302.26,
+"end": 302.46,
+"part": 4
+},
+{
+"text": "U",
+"start": 302.46,
+"end": 302.58,
+"part": 4
+},
+{
+"text": ".S.",
+"start": 302.58,
+"end": 302.92,
+"part": 4
+},
+{
+"text": "Domino's",
+"start": 303.24,
+"end": 303.88,
+"part": 4
+},
+{
+"text": "sold",
+"start": 303.88,
+"end": 304.04,
+"part": 4
+},
+{
+"text": "3",
+"start": 304.04,
+"end": 304.36,
+"part": 4
+},
+{
+"text": ".8.",
+"start": 304.36,
+"end": 304.86,
+"part": 4
+},
+{
+"text": "Over",
+"start": 305.24,
+"end": 305.44,
+"part": 4
+},
+{
+"text": "the",
+"start": 305.44,
+"end": 305.64,
+"part": 4
+},
+{
+"text": "following",
+"start": 305.64,
+"end": 305.92,
+"part": 4
+},
+{
+"text": "years,",
+"start": 305.92,
+"end": 306.36,
+"part": 4
+},
+{
+"text": "Domino's",
+"start": 306.7,
+"end": 307.16,
+"part": 4
+},
+{
+"text": "U",
+"start": 307.16,
+"end": 307.28,
+"part": 4
+},
+{
+"text": ".S.",
+"start": 307.28,
+"end": 307.44,
+"part": 4
+},
+{
+"text": "sales",
+"start": 307.56,
+"end": 307.76,
+"part": 4
+},
+{
+"text": "jumped",
+"start": 307.76,
+"end": 308.14,
+"part": 4
+},
+{
+"text": "around",
+"start": 308.14,
+"end": 308.46,
+"part": 4
+},
+{
+"text": "75%.",
+"start": 308.46,
+"end": 310.12,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 310.12,
+"end": 310.74,
+"part": 4
+},
+{
+"text": "Hut",
+"start": 310.74,
+"end": 310.96,
+"part": 4
+},
+{
+"text": "slipped.",
+"start": 310.96,
+"end": 311.56,
+"part": 4
+},
+{
+"text": "And",
+"start": 312.02,
+"end": 312.14,
+"part": 4
+},
+{
+"text": "for",
+"start": 312.14,
+"end": 312.26,
+"part": 4
+},
+{
+"text": "2017,",
+"start": 312.26,
+"end": 313.0,
+"part": 4
+},
+{
+"text": "Domino's",
+"start": 313.52,
+"end": 313.86,
+"part": 4
+},
+{
+"text": "announced",
+"start": 313.86,
+"end": 314.2,
+"part": 4
+},
+{
+"text": "it",
+"start": 314.2,
+"end": 314.4,
+"part": 4
+},
+{
+"text": "had",
+"start": 314.4,
+"end": 314.7,
+"part": 4
+},
+{
+"text": "passed",
+"start": 314.7,
+"end": 315.0,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 315.0,
+"end": 315.38,
+"part": 4
+},
+{
+"text": "Hut",
+"start": 315.38,
+"end": 315.54,
+"part": 4
+},
+{
+"text": "in",
+"start": 315.54,
+"end": 315.84,
+"part": 4
+},
+{
+"text": "global",
+"start": 315.84,
+"end": 316.16,
+"part": 4
+},
+{
+"text": "sales",
+"start": 316.16,
+"end": 316.64,
+"part": 4
+},
+{
+"text": "as",
+"start": 316.64,
+"end": 317.02,
+"part": 4
+},
+{
+"text": "the",
+"start": 317.02,
+"end": 317.28,
+"part": 4
+},
+{
+"text": "biggest",
+"start": 317.28,
+"end": 317.52,
+"part": 4
+},
+{
+"text": "pizza",
+"start": 317.52,
+"end": 317.9,
+"part": 4
+},
+{
+"text": "company",
+"start": 317.9,
+"end": 318.28,
+"part": 4
+},
+{
+"text": "in",
+"start": 318.28,
+"end": 318.5,
+"part": 4
+},
+{
+"text": "the",
+"start": 318.5,
+"end": 318.78,
+"part": 4
+},
+{
+"text": "world.",
+"start": 318.78,
+"end": 319.08,
+"part": 4
+},
+{
+"text": "After",
+"start": 319.68,
+"end": 319.94,
+"part": 4
+},
+{
+"text": "that,",
+"start": 319.94,
+"end": 320.26,
+"part": 4
+},
+{
+"text": "the",
+"start": 320.56,
+"end": 320.74,
+"part": 4
+},
+{
+"text": "slide",
+"start": 320.74,
+"end": 321.06,
+"part": 4
+},
+{
+"text": "never",
+"start": 321.06,
+"end": 321.42,
+"part": 4
+},
+{
+"text": "really",
+"start": 321.42,
+"end": 321.7,
+"part": 4
+},
+{
+"text": "stopped.",
+"start": 321.7,
+"end": 322.26,
+"part": 4
+},
+{
+"text": "At",
+"start": 322.26,
+"end": 322.84,
+"part": 4
+},
+{
+"text": "the",
+"start": 322.84,
+"end": 323.0,
+"part": 4
+},
+{
+"text": "end",
+"start": 323.0,
+"end": 323.1,
+"part": 4
+},
+{
+"text": "of",
+"start": 323.1,
+"end": 323.3,
+"part": 4
+},
+{
+"text": "2025,",
+"start": 323.3,
+"end": 324.12,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 324.48,
+"end": 324.76,
+"part": 4
+},
+{
+"text": "Hut's",
+"start": 324.76,
+"end": 325.16,
+"part": 4
+},
+{
+"text": "U",
+"start": 325.16,
+"end": 325.3,
+"part": 4
+},
+{
+"text": ".S.",
+"start": 325.3,
+"end": 325.46,
+"part": 4
+},
+{
+"text": "same",
+"start": 325.62,
+"end": 325.76,
+"part": 4
+},
+{
+"text": "-store",
+"start": 325.76,
+"end": 326.02,
+"part": 4
+},
+{
+"text": "sales",
+"start": 326.02,
+"end": 326.48,
+"part": 4
+},
+{
+"text": "had",
+"start": 326.48,
+"end": 326.74,
+"part": 4
+},
+{
+"text": "fallen",
+"start": 326.74,
+"end": 327.02,
+"part": 4
+},
+{
+"text": "nine",
+"start": 327.02,
+"end": 327.54,
+"part": 4
+},
+{
+"text": "quarters",
+"start": 327.54,
+"end": 327.96,
+"part": 4
+},
+{
+"text": "in",
+"start": 327.96,
+"end": 328.2,
+"part": 4
+},
+{
+"text": "a",
+"start": 328.2,
+"end": 328.46,
+"part": 4
+},
+{
+"text": "row.",
+"start": 328.46,
+"end": 328.64,
+"part": 4
+},
+{
+"text": "For",
+"start": 329.04,
+"end": 329.14,
+"part": 4
+},
+{
+"text": "the",
+"start": 329.14,
+"end": 329.3,
+"part": 4
+},
+{
+"text": "whole",
+"start": 329.3,
+"end": 329.52,
+"part": 4
+},
+{
+"text": "year,",
+"start": 329.52,
+"end": 329.88,
+"part": 4
+},
+{
+"text": "sales",
+"start": 330.24,
+"end": 330.42,
+"part": 4
+},
+{
+"text": "at",
+"start": 330.42,
+"end": 330.62,
+"part": 4
+},
+{
+"text": "existing",
+"start": 330.62,
+"end": 331.06,
+"part": 4
+},
+{
+"text": "stores",
+"start": 331.06,
+"end": 331.52,
+"part": 4
+},
+{
+"text": "were",
+"start": 331.52,
+"end": 331.76,
+"part": 4
+},
+{
+"text": "down",
+"start": 331.76,
+"end": 331.96,
+"part": 4
+},
+{
+"text": "5%.",
+"start": 331.96,
+"end": 333.04,
+"part": 4
+},
+{
+"text": "The",
+"start": 333.04,
+"end": 333.52,
+"part": 4
+},
+{
+"text": "first",
+"start": 333.52,
+"end": 333.74,
+"part": 4
+},
+{
+"text": "quarter",
+"start": 333.74,
+"end": 334.02,
+"part": 4
+},
+{
+"text": "of",
+"start": 334.02,
+"end": 334.22,
+"part": 4
+},
+{
+"text": "2026?",
+"start": 334.22,
+"end": 334.94,
+"part": 4
+},
+{
+"text": "Down",
+"start": 335.42,
+"end": 335.62,
+"part": 4
+},
+{
+"text": "another",
+"start": 335.62,
+"end": 336.2,
+"part": 4
+},
+{
+"text": "4%.",
+"start": 336.2,
+"end": 337.24,
+"part": 4
+},
+{
+"text": "So",
+"start": 337.24,
+"end": 337.78,
+"part": 4
+},
+{
+"text": "the",
+"start": 337.78,
+"end": 338.26,
+"part": 4
+},
+{
+"text": "closures",
+"start": 338.26,
+"end": 338.58,
+"part": 4
+},
+{
+"text": "came.",
+"start": 338.58,
+"end": 339.08,
+"part": 4
+},
+{
+"text": "375",
+"start": 340.54,
+"end": 341.06,
+"part": 4
+},
+{
+"text": "U",
+"start": 341.06,
+"end": 341.58,
+"part": 4
+},
+{
+"text": ".S.",
+"start": 341.58,
+"end": 341.74,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 341.82,
+"end": 342.08,
+"part": 4
+},
+{
+"text": "Huts",
+"start": 342.08,
+"end": 342.28,
+"part": 4
+},
+{
+"text": "shut",
+"start": 342.28,
+"end": 342.62,
+"part": 4
+},
+{
+"text": "down",
+"start": 342.62,
+"end": 342.98,
+"part": 4
+},
+{
+"text": "in",
+"start": 342.98,
+"end": 343.16,
+"part": 4
+},
+{
+"text": "2025.",
+"start": 343.16,
+"end": 343.88,
+"part": 4
+},
+{
+"text": "About",
+"start": 344.42,
+"end": 344.66,
+"part": 4
+},
+{
+"text": "250",
+"start": 344.66,
+"end": 345.48,
+"part": 4
+},
+{
+"text": "more",
+"start": 345.48,
+"end": 345.94,
+"part": 4
+},
+{
+"text": "were",
+"start": 345.94,
+"end": 346.12,
+"part": 4
+},
+{
+"text": "set",
+"start": 346.12,
+"end": 346.3,
+"part": 4
+},
+{
+"text": "to",
+"start": 346.3,
+"end": 346.52,
+"part": 4
+},
+{
+"text": "close",
+"start": 346.52,
+"end": 346.7,
+"part": 4
+},
+{
+"text": "in",
+"start": 346.7,
+"end": 346.86,
+"part": 4
+},
+{
+"text": "the",
+"start": 346.86,
+"end": 347.02,
+"part": 4
+},
+{
+"text": "first",
+"start": 347.02,
+"end": 347.28,
+"part": 4
+},
+{
+"text": "half",
+"start": 347.28,
+"end": 347.48,
+"part": 4
+},
+{
+"text": "of",
+"start": 347.48,
+"end": 347.74,
+"part": 4
+},
+{
+"text": "this",
+"start": 347.74,
+"end": 347.94,
+"part": 4
+},
+{
+"text": "year.",
+"start": 347.94,
+"end": 348.3,
+"part": 4
+},
+{
+"text": "By",
+"start": 348.3,
+"end": 348.84,
+"part": 4
+},
+{
+"text": "the",
+"start": 348.84,
+"end": 349.0,
+"part": 4
+},
+{
+"text": "end",
+"start": 349.0,
+"end": 349.24,
+"part": 4
+},
+{
+"text": "of",
+"start": 349.24,
+"end": 349.44,
+"part": 4
+},
+{
+"text": "2025,",
+"start": 349.44,
+"end": 350.24,
+"part": 4
+},
+{
+"text": "Pizza",
+"start": 350.62,
+"end": 350.84,
+"part": 4
+},
+{
+"text": "Hut",
+"start": 350.84,
+"end": 350.9,
+"part": 4
+},
+{
+"text": "was",
+"start": 350.9,
+"end": 351.16,
+"part": 4
+},
+{
+"text": "down",
+"start": 351.16,
+"end": 351.42,
+"part": 4
+},
+{
+"text": "to",
+"start": 351.42,
+"end": 351.6,
+"part": 4
+},
+{
+"text": "about",
+"start": 351.6,
+"end": 351.88,
+"part": 4
+},
+{
+"text": "6",
+"start": 351.88,
+"end": 352.3,
+"part": 4
+},
+{
+"text": ",300",
+"start": 352.3,
+"end": 353.54,
+"part": 4
+},
+{
+"text": "U",
+"start": 353.54,
+"end": 353.86,
+"part": 4
+},
+{
+"text": ".S.",
+"start": 353.86,
+"end": 354.02,
+"part": 4
+},
+{
+"text": "restaurants.",
+"start": 354.52,
+"end": 354.52,
+"part": 4
+},
+{
+"text": "In",
+"start": 354.98,
+"end": 355.14,
+"part": 4
+},
+{
+"text": "2019,",
+"start": 355.14,
+"end": 355.76,
+"part": 4
+},
+{
+"text": "it",
+"start": 356.1,
+"end": 356.28,
+"part": 4
+},
+{
+"text": "had",
+"start": 356.28,
+"end": 356.44,
+"part": 4
+},
+{
+"text": "close",
+"start": 356.44,
+"end": 356.74,
+"part": 4
+},
+{
+"text": "to",
+"start": 356.74,
+"end": 357.1,
+"part": 4
+},
+{
+"text": "7",
+"start": 357.1,
+"end": 357.36,
+"part": 4
+},
+{
+"text": ",500.",
+"start": 357.36,
+"end": 358.06,
+"part": 4
+},
+{
+"text": "If",
+"start": 358.9,
+"end": 359.04,
+"part": 4
+},
+{
+"text": "you",
+"start": 359.04,
+"end": 359.18,
+"part": 4
+},
+{
+"text": "want",
+"start": 359.18,
+"end": 359.3,
+"part": 4
+},
+{
+"text": "to",
+"start": 359.3,
+"end": 359.38,
+"part": 4
+},
+{
+"text": "see",
+"start": 359.38,
+"end": 359.56,
+"part": 4
+},
+{
+"text": "which",
+"start": 359.56,
+"end": 359.82,
+"part": 4
+},
+{
+"text": "chain",
+"start": 359.82,
+"end": 360.14,
+"part": 4
+},
+{
+"text": "gets",
+"start": 360.14,
+"end": 360.36,
+"part": 4
+},
+{
+"text": "the",
+"start": 360.36,
+"end": 360.54,
+"part": 4
+},
+{
+"text": "bill",
+"start": 360.54,
+"end": 360.7,
+"part": 4
+},
+{
+"text": "next,",
+"start": 360.7,
+"end": 361.06,
+"part": 4
+},
+{
+"text": "subscribe!",
+"start": 361.36,
+"end": 361.74,
+"part": 4
+},
+{
+"text": "Every",
+"start": 362.26,
+"end": 362.58,
+"part": 4
+},
+{
+"text": "week",
+"start": 362.58,
+"end": 362.84,
+"part": 4
+},
+{
+"text": "we",
+"start": 362.84,
+"end": 363.02,
+"part": 4
+},
+{
+"text": "take",
+"start": 363.02,
+"end": 363.26,
+"part": 4
+},
+{
+"text": "one",
+"start": 363.26,
+"end": 363.62,
+"part": 4
+},
+{
+"text": "famous",
+"start": 363.62,
+"end": 364.02,
+"part": 4
+},
+{
+"text": "name",
+"start": 364.02,
+"end": 364.26,
+"part": 4
+},
+{
+"text": "apart,",
+"start": 364.26,
+"end": 364.7,
+"part": 4
+},
+{
+"text": "line",
+"start": 365.14,
+"end": 365.26,
+"part": 4
+},
+{
+"text": "by",
+"start": 365.26,
+"end": 365.46,
+"part": 4
+},
+{
+"text": "line.",
+"start": 365.46,
+"end": 365.98,
+"part": 4
+},
+{
+"text": "So,",
+"start": 367.36,
+"end": 367.62,
+"part": 5
+},
+{
+"text": "in",
+"start": 367.88,
+"end": 368.0,
+"part": 5
+},
+{
+"text": "November",
+"start": 368.0,
+"end": 368.38,
+"part": 5
+},
+{
+"text": "2025,",
+"start": 368.38,
+"end": 369.22,
+"part": 5
+},
+{
+"text": "Pizza",
+"start": 369.76,
+"end": 370.0,
+"part": 5
+},
+{
+"text": "Hut's",
+"start": 370.0,
+"end": 370.32,
+"part": 5
+},
+{
+"text": "owner",
+"start": 370.32,
+"end": 370.6,
+"part": 5
+},
+{
+"text": "made",
+"start": 370.6,
+"end": 370.98,
+"part": 5
+},
+{
+"text": "it",
+"start": 370.98,
+"end": 371.14,
+"part": 5
+},
+{
+"text": "official.",
+"start": 371.14,
+"end": 371.62,
+"part": 5
+},
+{
+"text": "It",
+"start": 371.96,
+"end": 372.2,
+"part": 5
+},
+{
+"text": "was",
+"start": 372.2,
+"end": 372.38,
+"part": 5
+},
+{
+"text": "reviewing",
+"start": 372.38,
+"end": 372.76,
+"part": 5
+},
+{
+"text": "its",
+"start": 372.76,
+"end": 373.02,
+"part": 5
+},
+{
+"text": "options",
+"start": 373.02,
+"end": 373.36,
+"part": 5
+},
+{
+"text": "for",
+"start": 373.36,
+"end": 373.66,
+"part": 5
+},
+{
+"text": "Pizza",
+"start": 373.66,
+"end": 373.98,
+"part": 5
+},
+{
+"text": "Hut",
+"start": 373.98,
+"end": 374.26,
+"part": 5
+},
+{
+"text": "and",
+"start": 374.26,
+"end": 374.52,
+"part": 5
+},
+{
+"text": "a",
+"start": 374.52,
+"end": 374.76,
+"part": 5
+},
+{
+"text": "sale",
+"start": 374.76,
+"end": 375.06,
+"part": 5
+},
+{
+"text": "was",
+"start": 375.06,
+"end": 375.3,
+"part": 5
+},
+{
+"text": "on",
+"start": 375.3,
+"end": 375.46,
+"part": 5
+},
+{
+"text": "the",
+"start": 375.46,
+"end": 375.6,
+"part": 5
+},
+{
+"text": "table.",
+"start": 375.6,
+"end": 375.98,
+"part": 5
+},
+{
+"text": "By",
+"start": 375.98,
+"end": 376.58,
+"part": 5
+},
+{
+"text": "September",
+"start": 376.58,
+"end": 377.04,
+"part": 5
+},
+{
+"text": "1st",
+"start": 377.04,
+"end": 377.52,
+"part": 5
+},
+{
+"text": "of",
+"start": 377.52,
+"end": 377.62,
+"part": 5
+},
+{
+"text": "this",
+"start": 377.62,
+"end": 377.86,
+"part": 5
+},
+{
+"text": "year,",
+"start": 377.86,
+"end": 378.16,
+"part": 5
+},
+{
+"text": "the",
+"start": 378.44,
+"end": 378.56,
+"part": 5
+},
+{
+"text": "deal",
+"start": 378.56,
+"end": 378.84,
+"part": 5
+},
+{
+"text": "was",
+"start": 378.84,
+"end": 379.14,
+"part": 5
+},
+{
+"text": "done.",
+"start": 379.14,
+"end": 379.48,
+"part": 5
+},
+{
+"text": "A",
+"start": 380.04,
+"end": 380.12,
+"part": 5
+},
+{
+"text": "private",
+"start": 380.12,
+"end": 380.46,
+"part": 5
+},
+{
+"text": "equity",
+"start": 380.46,
+"end": 380.82,
+"part": 5
+},
+{
+"text": "firm",
+"start": 380.82,
+"end": 381.2,
+"part": 5
+},
+{
+"text": "called",
+"start": 381.2,
+"end": 381.52,
+"part": 5
+},
+{
+"text": "Long",
+"start": 381.52,
+"end": 381.86,
+"part": 5
+},
+{
+"text": "Range",
+"start": 381.86,
+"end": 382.14,
+"part": 5
+},
+{
+"text": "Capital",
+"start": 382.14,
+"end": 382.62,
+"part": 5
+},
+{
+"text": "bought",
+"start": 382.62,
+"end": 382.98,
+"part": 5
+},
+{
+"text": "the",
+"start": 382.98,
+"end": 383.22,
+"part": 5
+},
+{
+"text": "Pizza",
+"start": 383.22,
+"end": 383.48,
+"part": 5
+},
+{
+"text": "Hut",
+"start": 383.48,
+"end": 383.62,
+"part": 5
+},
+{
+"text": "business",
+"start": 383.62,
+"end": 384.02,
+"part": 5
+},
+{
+"text": "everywhere",
+"start": 384.02,
+"end": 384.64,
+"part": 5
+},
+{
+"text": "outside",
+"start": 384.64,
+"end": 385.22,
+"part": 5
+},
+{
+"text": "mainland",
+"start": 385.22,
+"end": 385.66,
+"part": 5
+},
+{
+"text": "China",
+"start": 385.66,
+"end": 386.1,
+"part": 5
+},
+{
+"text": "for",
+"start": 386.1,
+"end": 386.42,
+"part": 5
+},
+{
+"text": "about",
+"start": 386.42,
+"end": 386.68,
+"part": 5
+},
+{
+"text": "$1",
+"start": 386.68,
+"end": 387.04,
+"part": 5
+},
+{
+"text": ".5",
+"start": 387.04,
+"end": 387.74,
+"part": 5
+},
+{
+"text": "billion.",
+"start": 387.74,
+"end": 388.16,
+"part": 5
+},
+{
+"text": "The",
+"start": 389.1,
+"end": 389.32,
+"part": 5
+},
+{
+"text": "China",
+"start": 389.32,
+"end": 389.68,
+"part": 5
+},
+{
+"text": "business",
+"start": 389.68,
+"end": 390.04,
+"part": 5
+},
+{
+"text": "went",
+"start": 390.04,
+"end": 390.3,
+"part": 5
+},
+{
+"text": "separately",
+"start": 390.3,
+"end": 390.82,
+"part": 5
+},
+{
+"text": "for",
+"start": 390.82,
+"end": 391.2,
+"part": 5
+},
+{
+"text": "about",
+"start": 391.2,
+"end": 391.42,
+"part": 5
+},
+{
+"text": "$1",
+"start": 391.42,
+"end": 391.68,
+"part": 5
+},
+{
+"text": ".2.",
+"start": 391.68,
+"end": 392.24,
+"part": 5
+},
+{
+"text": "Now",
+"start": 392.7,
+"end": 392.86,
+"part": 5
+},
+{
+"text": "remember",
+"start": 392.86,
+"end": 393.2,
+"part": 5
+},
+{
+"text": "that",
+"start": 393.2,
+"end": 393.48,
+"part": 5
+},
+{
+"text": "number",
+"start": 393.48,
+"end": 393.72,
+"part": 5
+},
+{
+"text": "from",
+"start": 393.72,
+"end": 393.98,
+"part": 5
+},
+{
+"text": "1977,",
+"start": 393.98,
+"end": 394.9,
+"part": 5
+},
+{
+"text": "$300",
+"start": 395.72,
+"end": 396.38,
+"part": 5
+},
+{
+"text": "million.",
+"start": 396.38,
+"end": 397.0,
+"part": 5
+},
+{
+"text": "Run",
+"start": 397.92,
+"end": 398.24,
+"part": 5
+},
+{
+"text": "that",
+"start": 398.24,
+"end": 398.44,
+"part": 5
+},
+{
+"text": "through",
+"start": 398.44,
+"end": 398.58,
+"part": 5
+},
+{
+"text": "the",
+"start": 398.58,
+"end": 398.78,
+"part": 5
+},
+{
+"text": "government's",
+"start": 398.78,
+"end": 399.22,
+"part": 5
+},
+{
+"text": "inflation",
+"start": 399.22,
+"end": 399.7,
+"part": 5
+},
+{
+"text": "numbers",
+"start": 399.7,
+"end": 400.16,
+"part": 5
+},
+{
+"text": "and",
+"start": 400.16,
+"end": 400.44,
+"part": 5
+},
+{
+"text": "it's",
+"start": 400.44,
+"end": 400.64,
+"part": 5
+},
+{
+"text": "about",
+"start": 400.64,
+"end": 400.88,
+"part": 5
+},
+{
+"text": "$1",
+"start": 400.88,
+"end": 401.24,
+"part": 5
+},
+{
+"text": ".6",
+"start": 401.24,
+"end": 401.84,
+"part": 5
+},
+{
+"text": "billion",
+"start": 401.84,
+"end": 402.4,
+"part": 5
+},
+{
+"text": "today.",
+"start": 402.4,
+"end": 403.0,
+"part": 5
+},
+{
+"text": "Almost",
+"start": 404.04,
+"end": 404.72,
+"part": 5
+},
+{
+"text": "50",
+"start": 404.72,
+"end": 405.38,
+"part": 5
+},
+{
+"text": "years.",
+"start": 405.38,
+"end": 405.96,
+"part": 5
+},
+{
+"text": "From",
+"start": 406.56,
+"end": 406.7,
+"part": 5
+},
+{
+"text": "4",
+"start": 406.7,
+"end": 407.12,
+"part": 5
+},
+{
+"text": ",000",
+"start": 407.12,
+"end": 407.54,
+"part": 5
+},
+{
+"text": "restaurants",
+"start": 407.54,
+"end": 408.02,
+"part": 5
+},
+{
+"text": "to",
+"start": 408.02,
+"end": 408.4,
+"part": 5
+},
+{
+"text": "nearly",
+"start": 408.4,
+"end": 408.74,
+"part": 5
+},
+{
+"text": "20",
+"start": 408.74,
+"end": 409.38,
+"part": 5
+},
+{
+"text": ",000",
+"start": 409.38,
+"end": 409.92,
+"part": 5
+},
+{
+"text": "worldwide.",
+"start": 409.92,
+"end": 410.44,
+"part": 5
+},
+{
+"text": "And",
+"start": 411.0,
+"end": 411.08,
+"part": 5
+},
+{
+"text": "in",
+"start": 411.08,
+"end": 411.22,
+"part": 5
+},
+{
+"text": "today's",
+"start": 411.22,
+"end": 411.64,
+"part": 5
+},
+{
+"text": "money,",
+"start": 411.64,
+"end": 411.92,
+"part": 5
+},
+{
+"text": "everything",
+"start": 412.28,
+"end": 412.66,
+"part": 5
+},
+{
+"text": "outside",
+"start": 412.66,
+"end": 413.22,
+"part": 5
+},
+{
+"text": "China",
+"start": 413.22,
+"end": 413.74,
+"part": 5
+},
+{
+"text": "sold",
+"start": 413.74,
+"end": 414.12,
+"part": 5
+},
+{
+"text": "for",
+"start": 414.12,
+"end": 414.4,
+"part": 5
+},
+{
+"text": "about",
+"start": 414.4,
+"end": 414.7,
+"part": 5
+},
+{
+"text": "what",
+"start": 414.7,
+"end": 415.06,
+"part": 5
+},
+{
+"text": "Pepsi",
+"start": 415.06,
+"end": 415.28,
+"part": 5
+},
+{
+"text": "paid",
+"start": 415.28,
+"end": 415.66,
+"part": 5
+},
+{
+"text": "in",
+"start": 415.66,
+"end": 415.8,
+"part": 5
+},
+{
+"text": "the",
+"start": 415.8,
+"end": 416.02,
+"part": 5
+},
+{
+"text": "70s.",
+"start": 416.02,
+"end": 416.56,
+"part": 5
+},
+{
+"text": "Slightly",
+"start": 417.02,
+"end": 417.28,
+"part": 5
+},
+{
+"text": "less,",
+"start": 417.28,
+"end": 417.66,
+"part": 5
+},
+{
+"text": "actually.",
+"start": 417.68,
+"end": 418.22,
+"part": 5
+},
+{
+"text": "And",
+"start": 419.26,
+"end": 419.46,
+"part": 5
+},
+{
+"text": "Yum,",
+"start": 419.46,
+"end": 419.76,
+"part": 5
+},
+{
+"text": "on",
+"start": 420.12,
+"end": 420.36,
+"part": 5
+},
+{
+"text": "its",
+"start": 420.36,
+"end": 420.54,
+"part": 5
+},
+{
+"text": "books,",
+"start": 420.54,
+"end": 420.94,
+"part": 5
+},
+{
+"text": "letting",
+"start": 421.24,
+"end": 421.38,
+"part": 5
+},
+{
+"text": "go",
+"start": 421.38,
+"end": 421.6,
+"part": 5
+},
+{
+"text": "of",
+"start": 421.6,
+"end": 421.82,
+"part": 5
+},
+{
+"text": "Pizza",
+"start": 421.82,
+"end": 422.08,
+"part": 5
+},
+{
+"text": "Hut",
+"start": 422.08,
+"end": 422.26,
+"part": 5
+},
+{
+"text": "produced",
+"start": 422.26,
+"end": 422.64,
+"part": 5
+},
+{
+"text": "a",
+"start": 422.64,
+"end": 422.98,
+"part": 5
+},
+{
+"text": "pre",
+"start": 422.98,
+"end": 423.14,
+"part": 5
+},
+{
+"text": "-tax",
+"start": 423.14,
+"end": 423.42,
+"part": 5
+},
+{
+"text": "accounting",
+"start": 423.42,
+"end": 423.92,
+"part": 5
+},
+{
+"text": "gain",
+"start": 423.92,
+"end": 424.26,
+"part": 5
+},
+{
+"text": "of",
+"start": 424.26,
+"end": 424.42,
+"part": 5
+},
+{
+"text": "about",
+"start": 424.42,
+"end": 424.72,
+"part": 5
+},
+{
+"text": "1",
+"start": 424.72,
+"end": 425.06,
+"part": 5
+},
+{
+"text": ".7",
+"start": 425.06,
+"end": 425.92,
+"part": 5
+},
+{
+"text": "billion",
+"start": 425.92,
+"end": 426.38,
+"part": 5
+},
+{
+"text": "dollars.",
+"start": 426.38,
+"end": 427.06,
+"part": 5
+},
+{
+"text": "When",
+"start": 427.38,
+"end": 427.58,
+"part": 5
+},
+{
+"text": "the",
+"start": 427.58,
+"end": 427.72,
+"part": 5
+},
+{
+"text": "deal",
+"start": 427.72,
+"end": 427.88,
+"part": 5
+},
+{
+"text": "was",
+"start": 427.88,
+"end": 428.08,
+"part": 5
+},
+{
+"text": "announced,",
+"start": 428.08,
+"end": 428.54,
+"part": 5
+},
+{
+"text": "Yum's",
+"start": 428.88,
+"end": 429.24,
+"part": 5
+},
+{
+"text": "stock",
+"start": 429.24,
+"end": 429.46,
+"part": 5
+},
+{
+"text": "rose",
+"start": 429.46,
+"end": 429.78,
+"part": 5
+},
+{
+"text": "as",
+"start": 429.78,
+"end": 430.04,
+"part": 5
+},
+{
+"text": "much",
+"start": 430.04,
+"end": 430.22,
+"part": 5
+},
+{
+"text": "as",
+"start": 430.22,
+"end": 430.56,
+"part": 5
+},
+{
+"text": "3",
+"start": 430.56,
+"end": 430.76,
+"part": 5
+},
+{
+"text": ".5%.",
+"start": 430.76,
+"end": 431.1,
+"part": 5
+},
+{
+"text": "Wall",
+"start": 431.88,
+"end": 432.48,
+"part": 5
+},
+{
+"text": "Street",
+"start": 432.48,
+"end": 432.78,
+"part": 5
+},
+{
+"text": "didn't",
+"start": 432.78,
+"end": 433.08,
+"part": 5
+},
+{
+"text": "mourn",
+"start": 433.08,
+"end": 433.28,
+"part": 5
+},
+{
+"text": "the",
+"start": 433.28,
+"end": 433.48,
+"part": 5
+},
+{
+"text": "red",
+"start": 433.48,
+"end": 433.62,
+"part": 5
+},
+{
+"text": "roof",
+"start": 433.62,
+"end": 433.84,
+"part": 5
+},
+{
+"text": "either.",
+"start": 433.84,
+"end": 434.28,
+"part": 5
+},
+{
+"text": "And",
+"start": 434.68,
+"end": 434.8,
+"part": 5
+},
+{
+"text": "what",
+"start": 434.8,
+"end": 434.96,
+"part": 5
+},
+{
+"text": "did",
+"start": 434.96,
+"end": 435.1,
+"part": 5
+},
+{
+"text": "the",
+"start": 435.1,
+"end": 435.28,
+"part": 5
+},
+{
+"text": "buyer",
+"start": 435.28,
+"end": 435.52,
+"part": 5
+},
+{
+"text": "say",
+"start": 435.52,
+"end": 435.82,
+"part": 5
+},
+{
+"text": "it",
+"start": 435.82,
+"end": 435.96,
+"part": 5
+},
+{
+"text": "was",
+"start": 435.96,
+"end": 436.12,
+"part": 5
+},
+{
+"text": "buying?",
+"start": 436.12,
+"end": 436.5,
+"part": 5
+},
+{
+"text": "A",
+"start": 436.98,
+"end": 437.08,
+"part": 5
+},
+{
+"text": "rich",
+"start": 437.08,
+"end": 437.48,
+"part": 5
+},
+{
+"text": "heritage",
+"start": 437.48,
+"end": 437.96,
+"part": 5
+},
+{
+"text": "and",
+"start": 437.96,
+"end": 438.36,
+"part": 5
+},
+{
+"text": "a",
+"start": 438.36,
+"end": 438.62,
+"part": 5
+},
+{
+"text": "loyal",
+"start": 438.62,
+"end": 438.9,
+"part": 5
+},
+{
+"text": "customer",
+"start": 438.9,
+"end": 439.42,
+"part": 5
+},
+{
+"text": "base.",
+"start": 439.42,
+"end": 439.88,
+"part": 5
+},
+{
+"text": "The",
+"start": 440.38,
+"end": 440.52,
+"part": 5
+},
+{
+"text": "heritage",
+"start": 440.52,
+"end": 440.96,
+"part": 5
+},
+{
+"text": "is",
+"start": 440.96,
+"end": 441.44,
+"part": 5
+},
+{
+"text": "the",
+"start": 441.44,
+"end": 441.64,
+"part": 5
+},
+{
+"text": "red",
+"start": 441.64,
+"end": 441.84,
+"part": 5
+},
+{
+"text": "roof.",
+"start": 441.84,
+"end": 442.22,
+"part": 5
+},
+{
+"text": "The",
+"start": 442.56,
+"end": 442.7,
+"part": 5
+},
+{
+"text": "same",
+"start": 442.7,
+"end": 443.14,
+"part": 5
+},
+{
+"text": "red",
+"start": 443.14,
+"end": 443.42,
+"part": 5
+},
+{
+"text": "roof",
+"start": 443.42,
+"end": 443.72,
+"part": 5
+},
+{
+"text": "the",
+"start": 443.72,
+"end": 443.96,
+"part": 5
+},
+{
+"text": "company",
+"start": 443.96,
+"end": 444.24,
+"part": 5
+},
+{
+"text": "spent",
+"start": 444.24,
+"end": 444.64,
+"part": 5
+},
+{
+"text": "years",
+"start": 444.64,
+"end": 445.16,
+"part": 5
+},
+{
+"text": "walking",
+"start": 445.16,
+"end": 445.6,
+"part": 5
+},
+{
+"text": "away",
+"start": 445.6,
+"end": 445.9,
+"part": 5
+},
+{
+"text": "from.",
+"start": 445.9,
+"end": 446.38,
+"part": 5
+},
+{
+"text": "About",
+"start": 447.04,
+"end": 447.28,
+"part": 5
+},
+{
+"text": "10",
+"start": 447.28,
+"end": 447.6,
+"part": 5
+},
+{
+"text": "weeks",
+"start": 447.6,
+"end": 447.84,
+"part": 5
+},
+{
+"text": "after",
+"start": 447.84,
+"end": 448.18,
+"part": 5
+},
+{
+"text": "the",
+"start": 448.18,
+"end": 448.4,
+"part": 5
+},
+{
+"text": "sale",
+"start": 448.4,
+"end": 448.6,
+"part": 5
+},
+{
+"text": "closed,",
+"start": 448.6,
+"end": 449.18,
+"part": 5
+},
+{
+"text": "on",
+"start": 449.36,
+"end": 449.5,
+"part": 5
+},
+{
+"text": "November",
+"start": 449.5,
+"end": 449.82,
+"part": 5
+},
+{
+"text": "13th,",
+"start": 449.82,
+"end": 450.34,
+"part": 5
+},
+{
+"text": "Dan",
+"start": 451.04,
+"end": 451.18,
+"part": 5
+},
+{
+"text": "Carney",
+"start": 451.18,
+"end": 451.5,
+"part": 5
+},
+{
+"text": "died.",
+"start": 451.5,
+"end": 452.0,
+"part": 5
+},
+{
+"text": "He",
+"start": 452.52,
+"end": 452.68,
+"part": 5
+},
+{
+"text": "was",
+"start": 452.68,
+"end": 452.84,
+"part": 5
+},
+{
+"text": "95.",
+"start": 452.84,
+"end": 453.4,
+"part": 5
+},
+{
+"text": "He",
+"start": 454.12,
+"end": 454.34,
+"part": 5
+},
+{
+"text": "was",
+"start": 454.34,
+"end": 454.5,
+"part": 5
+},
+{
+"text": "there",
+"start": 454.5,
+"end": 454.68,
+"part": 5
+},
+{
+"text": "for",
+"start": 454.68,
+"end": 454.86,
+"part": 5
+},
+{
+"text": "the",
+"start": 454.86,
+"end": 455.06,
+"part": 5
+},
+{
+"text": "start.",
+"start": 455.06,
+"end": 455.4,
+"part": 5
+},
+{
+"text": "The",
+"start": 455.78,
+"end": 455.94,
+"part": 5
+},
+{
+"text": "$600.",
+"start": 455.94,
+"end": 456.52,
+"part": 5
+},
+{
+"text": "The",
+"start": 457.36,
+"end": 457.58,
+"part": 5
+},
+{
+"text": "first",
+"start": 457.58,
+"end": 458.0,
+"part": 5
+},
+{
+"text": "red",
+"start": 458.0,
+"end": 458.3,
+"part": 5
+},
+{
+"text": "roof.",
+"start": 458.3,
+"end": 458.66,
+"part": 5
+},
+{
+"text": "the",
+"start": 458.66,
+"end": 459.14,
+"part": 5
+},
+{
+"text": "biggest",
+"start": 459.14,
+"end": 459.64,
+"part": 5
+},
+{
+"text": "pizza",
+"start": 459.64,
+"end": 460.08,
+"part": 5
+},
+{
+"text": "chain",
+"start": 460.08,
+"end": 460.44,
+"part": 5
+},
+{
+"text": "in",
+"start": 460.44,
+"end": 460.66,
+"part": 5
+},
+{
+"text": "the",
+"start": 460.66,
+"end": 460.94,
+"part": 5
+},
+{
+"text": "world.",
+"start": 460.94,
+"end": 461.3,
+"part": 5
+},
+{
+"text": "And",
+"start": 461.64,
+"end": 461.86,
+"part": 5
+},
+{
+"text": "he",
+"start": 461.86,
+"end": 462.04,
+"part": 5
+},
+{
+"text": "lived",
+"start": 462.04,
+"end": 462.3,
+"part": 5
+},
+{
+"text": "to",
+"start": 462.3,
+"end": 462.5,
+"part": 5
+},
+{
+"text": "see",
+"start": 462.5,
+"end": 462.68,
+"part": 5
+},
+{
+"text": "most",
+"start": 462.68,
+"end": 463.02,
+"part": 5
+},
+{
+"text": "of",
+"start": 463.02,
+"end": 463.2,
+"part": 5
+},
+{
+"text": "it",
+"start": 463.2,
+"end": 463.34,
+"part": 5
+},
+{
+"text": "sell",
+"start": 463.34,
+"end": 463.62,
+"part": 5
+},
+{
+"text": "for",
+"start": 463.62,
+"end": 463.86,
+"part": 5
+},
+{
+"text": "about",
+"start": 463.86,
+"end": 464.22,
+"part": 5
+},
+{
+"text": "what",
+"start": 464.22,
+"end": 464.54,
+"part": 5
+},
+{
+"text": "Pepsi",
+"start": 464.54,
+"end": 464.78,
+"part": 5
+},
+{
+"text": "paid",
+"start": 464.78,
+"end": 465.18,
+"part": 5
+},
+{
+"text": "in",
+"start": 465.18,
+"end": 465.4,
+"part": 5
+},
+{
+"text": "1977,",
+"start": 465.4,
+"end": 466.36,
+"part": 5
+},
+{
+"text": "in",
+"start": 466.36,
+"end": 466.96,
+"part": 5
+},
+{
+"text": "today's",
+"start": 466.96,
+"end": 467.4,
+"part": 5
+},
+{
+"text": "money.",
+"start": 467.4,
+"end": 467.68,
+"part": 5
+},
+{
+"text": "But",
+"start": 468.72,
+"end": 469.04,
+"part": 5
+},
+{
+"text": "here's",
+"start": 469.04,
+"end": 469.44,
+"part": 6
+},
+{
+"text": "the",
+"start": 469.44,
+"end": 469.58,
+"part": 6
+},
+{
+"text": "part",
+"start": 469.58,
+"end": 469.8,
+"part": 6
+},
+{
+"text": "the",
+"start": 469.8,
+"end": 470.02,
+"part": 6
+},
+{
+"text": "spreadsheet",
+"start": 470.02,
+"end": 470.44,
+"part": 6
+},
+{
+"text": "missed.",
+"start": 470.44,
+"end": 471.06,
+"part": 6
+},
+{
+"text": "Tim",
+"start": 471.56,
+"end": 471.72,
+"part": 6
+},
+{
+"text": "Sparks",
+"start": 471.72,
+"end": 472.12,
+"part": 6
+},
+{
+"text": "runs",
+"start": 472.12,
+"end": 472.46,
+"part": 6
+},
+{
+"text": "94",
+"start": 472.46,
+"end": 473.56,
+"part": 6
+},
+{
+"text": "Pizza",
+"start": 473.56,
+"end": 474.18,
+"part": 6
+},
+{
+"text": "Huts.",
+"start": 474.18,
+"end": 474.46,
+"part": 6
+},
+{
+"text": "For",
+"start": 474.88,
+"end": 475.02,
+"part": 6
+},
+{
+"text": "about",
+"start": 475.02,
+"end": 475.28,
+"part": 6
+},
+{
+"text": "nine",
+"start": 475.28,
+"end": 475.64,
+"part": 6
+},
+{
+"text": "years",
+"start": 475.64,
+"end": 475.96,
+"part": 6
+},
+{
+"text": "now,",
+"start": 475.96,
+"end": 476.34,
+"part": 6
+},
+{
+"text": "he's",
+"start": 476.46,
+"end": 476.78,
+"part": 6
+},
+{
+"text": "been",
+"start": 476.78,
+"end": 476.92,
+"part": 6
+},
+{
+"text": "doing",
+"start": 476.92,
+"end": 477.14,
+"part": 6
+},
+{
+"text": "something",
+"start": 477.14,
+"end": 477.5,
+"part": 6
+},
+{
+"text": "strange.",
+"start": 477.5,
+"end": 478.24,
+"part": 6
+},
+{
+"text": "He's",
+"start": 478.64,
+"end": 478.92,
+"part": 6
+},
+{
+"text": "been",
+"start": 478.92,
+"end": 479.08,
+"part": 6
+},
+{
+"text": "turning",
+"start": 479.08,
+"end": 479.44,
+"part": 6
+},
+{
+"text": "them",
+"start": 479.44,
+"end": 479.7,
+"part": 6
+},
+{
+"text": "back.",
+"start": 479.7,
+"end": 480.22,
+"part": 6
+},
+{
+"text": "38",
+"start": 480.72,
+"end": 481.08,
+"part": 6
+},
+{
+"text": "so",
+"start": 481.08,
+"end": 481.4,
+"part": 6
+},
+{
+"text": "far,",
+"start": 481.4,
+"end": 481.76,
+"part": 6
+},
+{
+"text": "mostly",
+"start": 482.02,
+"end": 482.36,
+"part": 6
+},
+{
+"text": "in",
+"start": 482.36,
+"end": 482.58,
+"part": 6
+},
+{
+"text": "smaller",
+"start": 482.58,
+"end": 482.86,
+"part": 6
+},
+{
+"text": "towns.",
+"start": 482.86,
+"end": 483.34,
+"part": 6
+},
+{
+"text": "Red",
+"start": 483.86,
+"end": 484.14,
+"part": 6
+},
+{
+"text": "roof,",
+"start": 484.14,
+"end": 484.42,
+"part": 6
+},
+{
+"text": "checkered",
+"start": 485.0,
+"end": 485.24,
+"part": 6
+},
+{
+"text": "tablecloths,",
+"start": 485.24,
+"end": 485.94,
+"part": 6
+},
+{
+"text": "the",
+"start": 486.32,
+"end": 486.48,
+"part": 6
+},
+{
+"text": "salad",
+"start": 486.48,
+"end": 486.82,
+"part": 6
+},
+{
+"text": "bar,",
+"start": 486.82,
+"end": 487.16,
+"part": 6
+},
+{
+"text": "The",
+"start": 487.16,
+"end": 487.66,
+"part": 6
+},
+{
+"text": "red",
+"start": 487.66,
+"end": 487.96,
+"part": 6
+},
+{
+"text": "plastic",
+"start": 487.96,
+"end": 488.48,
+"part": 6
+},
+{
+"text": "cups.",
+"start": 488.48,
+"end": 488.94,
+"part": 6
+},
+{
+"text": "A",
+"start": 489.48,
+"end": 489.56,
+"part": 6
+},
+{
+"text": "classic",
+"start": 489.56,
+"end": 489.92,
+"part": 6
+},
+{
+"text": "makeover",
+"start": 489.92,
+"end": 490.4,
+"part": 6
+},
+{
+"text": "costs",
+"start": 490.4,
+"end": 490.76,
+"part": 6
+},
+{
+"text": "him",
+"start": 490.76,
+"end": 490.9,
+"part": 6
+},
+{
+"text": "about",
+"start": 490.9,
+"end": 491.2,
+"part": 6
+},
+{
+"text": "90",
+"start": 491.2,
+"end": 491.7,
+"part": 6
+},
+{
+"text": "to",
+"start": 491.7,
+"end": 491.9,
+"part": 6
+},
+{
+"text": "95",
+"start": 491.9,
+"end": 492.52,
+"part": 6
+},
+{
+"text": "thousand",
+"start": 492.52,
+"end": 492.98,
+"part": 6
+},
+{
+"text": "dollars.",
+"start": 492.98,
+"end": 493.44,
+"part": 6
+},
+{
+"text": "A",
+"start": 493.82,
+"end": 494.06,
+"part": 6
+},
+{
+"text": "standard",
+"start": 494.06,
+"end": 494.38,
+"part": 6
+},
+{
+"text": "remodel",
+"start": 494.38,
+"end": 494.92,
+"part": 6
+},
+{
+"text": "runs",
+"start": 494.92,
+"end": 495.2,
+"part": 6
+},
+{
+"text": "250",
+"start": 495.2,
+"end": 495.84,
+"part": 6
+},
+{
+"text": "to",
+"start": 495.84,
+"end": 496.38,
+"part": 6
+},
+{
+"text": "300",
+"start": 496.38,
+"end": 496.86,
+"part": 6
+},
+{
+"text": "thousand.",
+"start": 496.86,
+"end": 497.5,
+"part": 6
+},
+{
+"text": "So",
+"start": 497.9,
+"end": 498.14,
+"part": 6
+},
+{
+"text": "the",
+"start": 498.14,
+"end": 498.34,
+"part": 6
+},
+{
+"text": "thing",
+"start": 498.34,
+"end": 498.52,
+"part": 6
+},
+{
+"text": "people",
+"start": 498.52,
+"end": 498.8,
+"part": 6
+},
+{
+"text": "keep",
+"start": 498.8,
+"end": 499.04,
+"part": 6
+},
+{
+"text": "asking",
+"start": 499.04,
+"end": 499.48,
+"part": 6
+},
+{
+"text": "for",
+"start": 499.48,
+"end": 499.9,
+"part": 6
+},
+{
+"text": "is",
+"start": 499.9,
+"end": 500.22,
+"part": 6
+},
+{
+"text": "also",
+"start": 500.22,
+"end": 500.66,
+"part": 6
+},
+{
+"text": "the",
+"start": 500.66,
+"end": 500.92,
+"part": 6
+},
+{
+"text": "cheap",
+"start": 500.92,
+"end": 501.16,
+"part": 6
+},
+{
+"text": "option.",
+"start": 501.16,
+"end": 501.62,
+"part": 6
+},
+{
+"text": "His",
+"start": 502.1,
+"end": 502.26,
+"part": 6
+},
+{
+"text": "own",
+"start": 502.26,
+"end": 502.48,
+"part": 6
+},
+{
+"text": "explanation",
+"start": 502.48,
+"end": 503.0,
+"part": 6
+},
+{
+"text": "is",
+"start": 503.0,
+"end": 503.36,
+"part": 6
+},
+{
+"text": "one",
+"start": 503.36,
+"end": 503.68,
+"part": 6
+},
+{
+"text": "sentence.",
+"start": 503.68,
+"end": 504.18,
+"part": 6
+},
+{
+"text": "I",
+"start": 504.78,
+"end": 504.9,
+"part": 6
+},
+{
+"text": "think",
+"start": 504.9,
+"end": 505.14,
+"part": 6
+},
+{
+"text": "that",
+"start": 505.14,
+"end": 505.38,
+"part": 6
+},
+{
+"text": "we",
+"start": 505.38,
+"end": 505.72,
+"part": 6
+},
+{
+"text": "kind",
+"start": 505.72,
+"end": 506.0,
+"part": 6
+},
+{
+"text": "of",
+"start": 506.0,
+"end": 506.16,
+"part": 6
+},
+{
+"text": "lost",
+"start": 506.16,
+"end": 506.38,
+"part": 6
+},
+{
+"text": "our",
+"start": 506.38,
+"end": 506.58,
+"part": 6
+},
+{
+"text": "way.",
+"start": 506.58,
+"end": 506.94,
+"part": 6
+},
+{
+"text": "And",
+"start": 508.12,
+"end": 508.24,
+"part": 6
+},
+{
+"text": "here's",
+"start": 508.24,
+"end": 508.54,
+"part": 6
+},
+{
+"text": "the",
+"start": 508.54,
+"end": 508.68,
+"part": 6
+},
+{
+"text": "kicker.",
+"start": 508.68,
+"end": 509.0,
+"part": 6
+},
+{
+"text": "Pizza",
+"start": 509.44,
+"end": 509.7,
+"part": 6
+},
+{
+"text": "Hut's",
+"start": 509.7,
+"end": 510.1,
+"part": 6
+},
+{
+"text": "own",
+"start": 510.1,
+"end": 510.36,
+"part": 6
+},
+{
+"text": "chief",
+"start": 510.36,
+"end": 510.66,
+"part": 6
+},
+{
+"text": "brand",
+"start": 510.66,
+"end": 511.04,
+"part": 6
+},
+{
+"text": "officer",
+"start": 511.04,
+"end": 511.44,
+"part": 6
+},
+{
+"text": "said",
+"start": 511.44,
+"end": 511.72,
+"part": 6
+},
+{
+"text": "almost",
+"start": 511.72,
+"end": 512.14,
+"part": 6
+},
+{
+"text": "the",
+"start": 512.14,
+"end": 512.46,
+"part": 6
+},
+{
+"text": "same",
+"start": 512.46,
+"end": 512.76,
+"part": 6
+},
+{
+"text": "thing",
+"start": 512.76,
+"end": 513.14,
+"part": 6
+},
+{
+"text": "back",
+"start": 513.14,
+"end": 513.38,
+"part": 6
+},
+{
+"text": "in",
+"start": 513.38,
+"end": 513.6,
+"part": 6
+},
+{
+"text": "2019",
+"start": 513.6,
+"end": 514.18,
+"part": 6
+},
+{
+"text": "when",
+"start": 514.18,
+"end": 514.66,
+"part": 6
+},
+{
+"text": "company",
+"start": 514.66,
+"end": 515.08,
+"part": 6
+},
+{
+"text": "brought",
+"start": 515.08,
+"end": 515.32,
+"part": 6
+},
+{
+"text": "the",
+"start": 515.32,
+"end": 515.54,
+"part": 6
+},
+{
+"text": "old",
+"start": 515.54,
+"end": 515.82,
+"part": 6
+},
+{
+"text": "red",
+"start": 515.82,
+"end": 516.1,
+"part": 6
+},
+{
+"text": "roof",
+"start": 516.1,
+"end": 516.32,
+"part": 6
+},
+{
+"text": "logo",
+"start": 516.32,
+"end": 516.6,
+"part": 6
+},
+{
+"text": "back.",
+"start": 516.6,
+"end": 517.02,
+"part": 6
+},
+{
+"text": "We",
+"start": 517.42,
+"end": 517.56,
+"part": 6
+},
+{
+"text": "should",
+"start": 517.56,
+"end": 517.78,
+"part": 6
+},
+{
+"text": "never",
+"start": 517.78,
+"end": 518.14,
+"part": 6
+},
+{
+"text": "have",
+"start": 518.14,
+"end": 518.38,
+"part": 6
+},
+{
+"text": "lost",
+"start": 518.38,
+"end": 518.6,
+"part": 6
+},
+{
+"text": "sight",
+"start": 518.6,
+"end": 518.9,
+"part": 6
+},
+{
+"text": "of",
+"start": 518.9,
+"end": 519.12,
+"part": 6
+},
+{
+"text": "where",
+"start": 519.12,
+"end": 519.34,
+"part": 6
+},
+{
+"text": "we",
+"start": 519.34,
+"end": 519.52,
+"part": 6
+},
+{
+"text": "came",
+"start": 519.52,
+"end": 519.76,
+"part": 6
+},
+{
+"text": "from.",
+"start": 519.76,
+"end": 520.2,
+"part": 6
+},
+{
+"text": "They",
+"start": 520.78,
+"end": 520.9,
+"part": 6
+},
+{
+"text": "put",
+"start": 520.9,
+"end": 521.12,
+"part": 6
+},
+{
+"text": "the",
+"start": 521.12,
+"end": 521.36,
+"part": 6
+},
+{
+"text": "roof",
+"start": 521.36,
+"end": 521.58,
+"part": 6
+},
+{
+"text": "back",
+"start": 521.58,
+"end": 521.98,
+"part": 6
+},
+{
+"text": "on",
+"start": 521.98,
+"end": 522.26,
+"part": 6
+},
+{
+"text": "the",
+"start": 522.26,
+"end": 522.44,
+"part": 6
+},
+{
+"text": "logo",
+"start": 522.44,
+"end": 522.76,
+"part": 6
+},
+{
+"text": "and",
+"start": 522.76,
+"end": 523.42,
+"part": 6
+},
+{
+"text": "kept",
+"start": 523.42,
+"end": 523.72,
+"part": 6
+},
+{
+"text": "taking",
+"start": 523.72,
+"end": 524.06,
+"part": 6
+},
+{
+"text": "it",
+"start": 524.06,
+"end": 524.34,
+"part": 6
+},
+{
+"text": "off",
+"start": 524.34,
+"end": 524.56,
+"part": 6
+},
+{
+"text": "the",
+"start": 524.56,
+"end": 524.84,
+"part": 6
+},
+{
+"text": "buildings.",
+"start": 524.84,
+"end": 525.24,
+"part": 6
+},
+{
+"text": "So",
+"start": 526.44,
+"end": 526.72,
+"part": 6
+},
+{
+"text": "until",
+"start": 526.72,
+"end": 527.12,
+"part": 6
+},
+{
+"text": "the",
+"start": 527.12,
+"end": 527.3,
+"part": 6
+},
+{
+"text": "rest",
+"start": 527.3,
+"end": 527.46,
+"part": 6
+},
+{
+"text": "of",
+"start": 527.46,
+"end": 527.64,
+"part": 6
+},
+{
+"text": "the",
+"start": 527.64,
+"end": 527.76,
+"part": 6
+},
+{
+"text": "chain",
+"start": 527.76,
+"end": 527.98,
+"part": 6
+},
+{
+"text": "finds",
+"start": 527.98,
+"end": 528.32,
+"part": 6
+},
+{
+"text": "its",
+"start": 528.32,
+"end": 528.48,
+"part": 6
+},
+{
+"text": "way",
+"start": 528.48,
+"end": 528.64,
+"part": 6
+},
+{
+"text": "back,",
+"start": 528.64,
+"end": 529.04,
+"part": 6
+},
+{
+"text": "here's",
+"start": 529.26,
+"end": 529.62,
+"part": 6
+},
+{
+"text": "how",
+"start": 529.62,
+"end": 529.76,
+"part": 6
+},
+{
+"text": "you",
+"start": 529.76,
+"end": 530.12,
+"part": 6
+},
+{
+"text": "don't",
+"start": 530.12,
+"end": 530.42,
+"part": 6
+},
+{
+"text": "get",
+"start": 530.42,
+"end": 530.58,
+"part": 6
+},
+{
+"text": "played.",
+"start": 530.58,
+"end": 531.04,
+"part": 6
+},
+{
+"text": "Pick",
+"start": 531.44,
+"end": 531.54,
+"part": 6
+},
+{
+"text": "it",
+"start": 531.54,
+"end": 531.68,
+"part": 6
+},
+{
+"text": "up",
+"start": 531.68,
+"end": 531.84,
+"part": 6
+},
+{
+"text": "yourself",
+"start": 531.84,
+"end": 532.28,
+"part": 6
+},
+{
+"text": "when",
+"start": 532.28,
+"end": 532.5,
+"part": 6
+},
+{
+"text": "you",
+"start": 532.5,
+"end": 532.62,
+"part": 6
+},
+{
+"text": "can.",
+"start": 532.62,
+"end": 533.02,
+"part": 6
+},
+{
+"text": "If",
+"start": 533.36,
+"end": 533.5,
+"part": 6
+},
+{
+"text": "you",
+"start": 533.5,
+"end": 533.68,
+"part": 6
+},
+{
+"text": "do",
+"start": 533.68,
+"end": 533.82,
+"part": 6
+},
+{
+"text": "get",
+"start": 533.82,
+"end": 534.04,
+"part": 6
+},
+{
+"text": "delivery,",
+"start": 534.04,
+"end": 534.52,
+"part": 6
+},
+{
+"text": "tip",
+"start": 534.9,
+"end": 534.98,
+"part": 6
+},
+{
+"text": "the",
+"start": 534.98,
+"end": 535.24,
+"part": 6
+},
+{
+"text": "driver",
+"start": 535.24,
+"end": 535.5,
+"part": 6
+},
+{
+"text": "separately.",
+"start": 535.5,
+"end": 536.16,
+"part": 6
+},
+{
+"text": "The",
+"start": 536.54,
+"end": 536.68,
+"part": 6
+},
+{
+"text": "fee",
+"start": 536.68,
+"end": 537.0,
+"part": 6
+},
+{
+"text": "is",
+"start": 537.0,
+"end": 537.3,
+"part": 6
+},
+{
+"text": "not",
+"start": 537.3,
+"end": 537.66,
+"part": 6
+},
+{
+"text": "the",
+"start": 537.66,
+"end": 537.92,
+"part": 6
+},
+{
+"text": "tip.",
+"start": 537.92,
+"end": 538.22,
+"part": 6
+},
+{
+"text": "And",
+"start": 538.56,
+"end": 538.72,
+"part": 6
+},
+{
+"text": "compare",
+"start": 538.72,
+"end": 539.06,
+"part": 6
+},
+{
+"text": "the",
+"start": 539.06,
+"end": 539.34,
+"part": 6
+},
+{
+"text": "total",
+"start": 539.34,
+"end": 539.58,
+"part": 6
+},
+{
+"text": "at",
+"start": 539.58,
+"end": 539.92,
+"part": 6
+},
+{
+"text": "checkout,",
+"start": 539.92,
+"end": 540.24,
+"part": 6
+},
+{
+"text": "not",
+"start": 540.5,
+"end": 540.78,
+"part": 6
+},
+{
+"text": "the",
+"start": 540.78,
+"end": 541.0,
+"part": 6
+},
+{
+"text": "price",
+"start": 541.0,
+"end": 541.18,
+"part": 6
+},
+{
+"text": "on",
+"start": 541.18,
+"end": 541.36,
+"part": 6
+},
+{
+"text": "the",
+"start": 541.36,
+"end": 541.5,
+"part": 6
+},
+{
+"text": "menu.",
+"start": 541.5,
+"end": 541.82,
+"part": 6
+},
+{
+"text": "Pizza",
+"start": 541.82,
+"end": 542.48,
+"part": 6
+},
+{
+"text": "Hut",
+"start": 542.48,
+"end": 542.68,
+"part": 6
+},
+{
+"text": "sold",
+"start": 542.68,
+"end": 543.02,
+"part": 6
+},
+{
+"text": "you",
+"start": 543.02,
+"end": 543.16,
+"part": 6
+},
+{
+"text": "that",
+"start": 543.16,
+"end": 543.36,
+"part": 6
+},
+{
+"text": "booth",
+"start": 543.36,
+"end": 543.62,
+"part": 6
+},
+{
+"text": "for",
+"start": 543.62,
+"end": 543.88,
+"part": 6
+},
+{
+"text": "40",
+"start": 543.88,
+"end": 544.36,
+"part": 6
+},
+{
+"text": "years.",
+"start": 544.36,
+"end": 544.94,
+"part": 6
+},
+{
+"text": "Then",
+"start": 545.38,
+"end": 545.56,
+"part": 6
+},
+{
+"text": "it",
+"start": 545.56,
+"end": 545.88,
+"part": 6
+},
+{
+"text": "decided",
+"start": 545.88,
+"end": 546.24,
+"part": 6
+},
+{
+"text": "you",
+"start": 546.24,
+"end": 546.44,
+"part": 6
+},
+{
+"text": "didn't",
+"start": 546.44,
+"end": 546.7,
+"part": 6
+},
+{
+"text": "need",
+"start": 546.7,
+"end": 546.86,
+"part": 6
+},
+{
+"text": "it.",
+"start": 546.86,
+"end": 547.1,
+"part": 6
+},
+{
+"text": "Tim",
+"start": 547.46,
+"end": 547.58,
+"part": 6
+},
+{
+"text": "Sparks",
+"start": 547.58,
+"end": 548.02,
+"part": 6
+},
+{
+"text": "is",
+"start": 548.02,
+"end": 548.26,
+"part": 6
+},
+{
+"text": "betting",
+"start": 548.26,
+"end": 548.56,
+"part": 6
+},
+{
+"text": "you",
+"start": 548.56,
+"end": 548.98,
+"part": 6
+},
+{
+"text": "still",
+"start": 548.98,
+"end": 549.4,
+"part": 6
+},
+{
+"text": "do.",
+"start": 549.4,
+"end": 549.82,
+"part": 6
+},
+{
+"text": "When",
+"start": 550.42,
+"end": 550.5,
+"part": 6
+},
+{
+"text": "was",
+"start": 550.5,
+"end": 550.62,
+"part": 6
+},
+{
+"text": "the",
+"start": 550.62,
+"end": 550.8,
+"part": 6
+},
+{
+"text": "last",
+"start": 550.8,
+"end": 550.98,
+"part": 6
+},
+{
+"text": "time",
+"start": 550.98,
+"end": 551.3,
+"part": 6
+},
+{
+"text": "you",
+"start": 551.3,
+"end": 551.56,
+"part": 6
+},
+{
+"text": "sat",
+"start": 551.56,
+"end": 551.84,
+"part": 6
+},
+{
+"text": "in",
+"start": 551.84,
+"end": 551.96,
+"part": 6
+},
+{
+"text": "a",
+"start": 551.96,
+"end": 552.1,
+"part": 6
+},
+{
+"text": "red",
+"start": 552.1,
+"end": 552.22,
+"part": 6
+},
+{
+"text": "booth?",
+"start": 552.22,
+"end": 552.54,
+"part": 6
+},
+{
+"text": "Tell",
+"start": 552.98,
+"end": 553.06,
+"part": 6
+},
+{
+"text": "me",
+"start": 553.06,
+"end": 553.2,
+"part": 6
+},
+{
+"text": "in",
+"start": 553.2,
+"end": 553.28,
+"part": 6
+},
+{
+"text": "the",
+"start": 553.28,
+"end": 553.42,
+"part": 6
+},
+{
+"text": "comments.",
+"start": 553.42,
+"end": 553.68,
+"part": 6
+}
+]
