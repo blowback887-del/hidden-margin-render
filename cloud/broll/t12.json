@@ -1,0 +1,418 @@
+{
+"out": "public/broll/t12",
+"sheet": "public/research/t12-sheet.jpg",
+"max_sec": 14,
+"clips": [
+{
+"name": "01-town-dusk",
+"id": 33845058,
+"url": "https://videos.pexels.com/video-files/33845058/14362902_1920_1080_60fps.mp4"
+},
+{
+"name": "02-highway-night",
+"id": 28928755,
+"url": "https://videos.pexels.com/video-files/28928755/12519832_1920_1080_30fps.mp4"
+},
+{
+"name": "03-closed-sign",
+"id": 13633619,
+"url": "https://videos.pexels.com/video-files/13633619/13633619-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "04-door-sign-turn",
+"id": 6229611,
+"url": "https://videos.pexels.com/video-files/6229611/6229611-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "05-pepperoni-oven",
+"id": 36595903,
+"url": "https://videos.pexels.com/video-files/36595903/15516295_1920_1080_30fps.mp4"
+},
+{
+"name": "06-pizza-cutting",
+"id": 8546305,
+"url": "https://videos.pexels.com/video-files/8546305/8546305-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "07-pepperoni-takeout-box",
+"id": 35762426,
+"url": "https://videos.pexels.com/video-files/35762426/15161554_1920_1080_24fps.mp4"
+},
+{
+"name": "08-pizza-box",
+"id": 8164102,
+"url": "https://videos.pexels.com/video-files/8164102/8164102-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "09-pizza-box2",
+"id": 7448475,
+"url": "https://videos.pexels.com/video-files/7448475/7448475-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "10-slice-pull",
+"id": 5898643,
+"url": "https://videos.pexels.com/video-files/5898643/5898643-hd_2048_1080_30fps.mp4"
+},
+{
+"name": "11-boxes-front-door",
+"id": 4169883,
+"url": "https://videos.pexels.com/video-files/4169883/4169883-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "12-driver-doorbell",
+"id": 6406114,
+"url": "https://videos.pexels.com/video-files/6406114/6406114-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "13-driver-delivering",
+"id": 6406120,
+"url": "https://videos.pexels.com/video-files/6406120/6406120-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "14-man-pickup-porch",
+"id": 4169878,
+"url": "https://videos.pexels.com/video-files/4169878/4169878-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "15-driver-driving",
+"id": 6868102,
+"url": "https://videos.pexels.com/video-files/6868102/6868102-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "16-driver-phone",
+"id": 6868699,
+"url": "https://videos.pexels.com/video-files/6868699/6868699-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "17-empty-restaurant",
+"id": 7320541,
+"url": "https://videos.pexels.com/video-files/7320541/7320541-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "18-empty-tables",
+"id": 12153352,
+"url": "https://videos.pexels.com/video-files/12153352/12153352-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "19-empty-table-high",
+"id": 7426384,
+"url": "https://videos.pexels.com/video-files/7426384/7426384-hd_2048_864_25fps.mp4"
+},
+{
+"name": "20-veg-display",
+"id": 35763225,
+"url": "https://videos.pexels.com/video-files/35763225/15162349_1920_1080_50fps.mp4"
+},
+{
+"name": "21-buffet-trays",
+"id": 27787194,
+"url": "https://videos.pexels.com/video-files/27787194/12224621_1920_1080_25fps.mp4"
+},
+{
+"name": "22-vintage-arcade",
+"id": 3842250,
+"url": "https://videos.pexels.com/video-files/3842250/3842250-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "23-boy-arcade",
+"id": 4978051,
+"url": "https://videos.pexels.com/video-files/4978051/4978051-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "24-vintage-family-70s",
+"id": 31966106,
+"url": "https://videos.pexels.com/video-files/31966106/13621210_1920_1080_30fps.mp4"
+},
+{
+"name": "25-vintage-family-garden",
+"id": 32299854,
+"url": "https://videos.pexels.com/video-files/32299854/13774731_1920_1080_30fps.mp4"
+},
+{
+"name": "26-people-salad-pizza",
+"id": 8045120,
+"url": "https://videos.pexels.com/video-files/8045120/8045120-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "27-friends-pizza-bar",
+"id": 6174386,
+"url": "https://videos.pexels.com/video-files/6174386/6174386-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "28-kids-reading",
+"id": 8471666,
+"url": "https://videos.pexels.com/video-files/8471666/8471666-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "29-girl-reading",
+"id": 8363236,
+"url": "https://videos.pexels.com/video-files/8363236/8363236-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "30-jukebox-dusk",
+"id": 35611172,
+"url": "https://videos.pexels.com/video-files/35611172/15091418_1920_1080_30fps.mp4"
+},
+{
+"name": "31-soda-pour",
+"id": 9021799,
+"url": "https://videos.pexels.com/video-files/9021799/9021799-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "32-calculator",
+"id": 7688068,
+"url": "https://videos.pexels.com/video-files/7688068/7688068-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "33-graphs-paper",
+"id": 7947401,
+"url": "https://videos.pexels.com/video-files/7947401/7947401-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "34-documents",
+"id": 8298004,
+"url": "https://videos.pexels.com/video-files/8298004/8298004-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "35-couple-pizza-to-go",
+"id": 6604356,
+"url": "https://videos.pexels.com/video-files/6604356/6604356-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "36-pizza-counter",
+"id": 29667561,
+"url": "https://videos.pexels.com/video-files/29667561/12762001_1920_1080_60fps.mp4"
+},
+{
+"name": "37-counting-money",
+"id": 6326929,
+"url": "https://videos.pexels.com/video-files/6326929/6326929-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "38-stacking-bills",
+"id": 6146720,
+"url": "https://videos.pexels.com/video-files/6146720/6146720-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "39-dollar-bills",
+"id": 8134702,
+"url": "https://videos.pexels.com/video-files/8134702/8134702-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "40-stock-market",
+"id": 8480244,
+"url": "https://videos.pexels.com/video-files/8480244/8480244-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "41-elderly-pizza",
+"id": 7320139,
+"url": "https://videos.pexels.com/video-files/7320139/7320139-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "42-calendar",
+"id": 4378032,
+"url": "https://videos.pexels.com/video-files/4378032/4378032-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "43-terminal-receipt",
+"id": 28827282,
+"url": "https://videos.pexels.com/video-files/28827282/12487432_1920_1080_60fps.mp4"
+},
+{
+"name": "44-man-pizza-kitchen",
+"id": 4170171,
+"url": "https://videos.pexels.com/video-files/4170171/4170171-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "45-remote-pizza-couch",
+"id": 4929488,
+"url": "https://videos.pexels.com/video-files/4929488/4929488-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "46-phone-app",
+"id": 5700371,
+"url": "https://videos.pexels.com/video-files/5700371/5700371-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "47-kansas-hills",
+"id": 30829608,
+"url": "https://videos.pexels.com/video-files/30829608/13184672_1920_1080_30fps.mp4"
+},
+{
+"name": "48-country-road",
+"id": 5899523,
+"url": "https://videos.pexels.com/video-files/5899523/5899523-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "49-pizza-dough",
+"id": 6603329,
+"url": "https://videos.pexels.com/video-files/6603329/6603329-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "50-vintage-super8",
+"id": 31966139,
+"url": "https://videos.pexels.com/video-files/31966139/13621222_1920_1080_30fps.mp4"
+},
+{
+"name": "51-vintage-60s",
+"id": 32372417,
+"url": "https://videos.pexels.com/video-files/32372417/13809450_1920_1080_30fps.mp4"
+},
+{
+"name": "52-wm-closed-elkhart",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Closed_Old_Style_Pizza_Hut_-_Elkhart_Indiana.jpg/1920px-Closed_Old_Style_Pizza_Hut_-_Elkhart_Indiana.jpg",
+"credit": "Closed Old Style Pizza Hut - Elkhart Indiana.jpg — Bugsfromsafeway — CC0 (Wikimedia Commons)"
+},
+{
+"name": "53-wm-former-fortvalley",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Former_Pizza_Hut%2C_Fort_Valley.jpg/1920px-Former_Pizza_Hut%2C_Fort_Valley.jpg",
+"credit": "Former Pizza Hut, Fort Valley.jpg — Michael Rivera — CC0 (Wikimedia Commons)"
+},
+{
+"name": "54-wm-former-dawson",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Former_Pizza_Hut%2C_Dawson.jpg/1920px-Former_Pizza_Hut%2C_Dawson.jpg",
+"credit": "Former Pizza Hut, Dawson.jpg — Michael Rivera — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "55-wm-former-monticello",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Former_Pizza_Hut%2C_Monticello.jpg/1920px-Former_Pizza_Hut%2C_Monticello.jpg",
+"credit": "Former Pizza Hut, Monticello.jpg — Michael Rivera — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "56-wm-former-adel",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Former_Pizza_Hut%2C_Adel.JPG/1920px-Former_Pizza_Hut%2C_Adel.JPG",
+"credit": "Former Pizza Hut, Adel.JPG — Michael Rivera — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "57-wm-former-coyle",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Former_Pizza_Hut_-_panoramio.jpg/1920px-Former_Pizza_Hut_-_panoramio.jpg",
+"credit": "Former Pizza Hut - panoramio.jpg — Corey Coyle — CC BY 3.0 (Wikimedia Commons)"
+},
+{
+"name": "58-wm-former-lakeland",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Former_Pizza_Hut%2C_Lakeland%2C_Florida.jpg/1920px-Former_Pizza_Hut%2C_Lakeland%2C_Florida.jpg",
+"credit": "Former Pizza Hut, Lakeland, Florida.jpg — Pokemonprime — CC BY 4.0 (Wikimedia Commons)"
+},
+{
+"name": "59-wm-church-boynton",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Church_of_Our_Savior_MCC%2C_Boynton_Beach%2C_Florida.jpg/1920px-Church_of_Our_Savior_MCC%2C_Boynton_Beach%2C_Florida.jpg",
+"credit": "Church of Our Savior MCC, Boynton Beach, Florida.jpg — Deisenbe — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "60-wm-titlemax",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TitleMax_Title_Pawn%2C_3204_N_Ashley_St.%2C_Valdosta.jpg/1920px-TitleMax_Title_Pawn%2C_3204_N_Ashley_St.%2C_Valdosta.jpg",
+"credit": "TitleMax Title Pawn, 3204 N Ashley St., Valdosta.jpg — Mjrmtg — CC0 (Wikimedia Commons)"
+},
+{
+"name": "61-wm-former-tworivers",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Former_Pizza_Hut-_Two_Rivers%2C_WI_-_Flickr_-_MichaelSteeber_%281%29.jpg/1920px-Former_Pizza_Hut-_Two_Rivers%2C_WI_-_Flickr_-_MichaelSteeber_%281%29.jpg",
+"credit": "Former Pizza Hut- Two Rivers, WI - Flickr - MichaelSteeber (1).jpg — Michael Steeber — CC BY-SA 2.0 (Wikimedia Commons)"
+},
+{
+"name": "62-wm-classic-kilmarnock",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pizza_Hut_Classic_-_Kilmarnock%2C_Virginia.jpg/1920px-Pizza_Hut_Classic_-_Kilmarnock%2C_Virginia.jpg",
+"credit": "Pizza Hut Classic - Kilmarnock, Virginia.jpg — Aaron F. Stone — CC BY-SA 2.0 (Wikimedia Commons)"
+},
+{
+"name": "63-wm-first-wichita",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/FirstPizzaHut.jpg",
+"credit": "FirstPizzaHut.jpg — Sanjay Acharya — CC BY-SA 3.0 (Wikimedia Commons)"
+},
+{
+"name": "64-wm-kalamazoo",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Pizza_Hut_-_5625_Gull_Road%2C_Kalamazoo_%2851123964537%29.jpg/1920px-Pizza_Hut_-_5625_Gull_Road%2C_Kalamazoo_%2851123964537%29.jpg",
+"credit": "Pizza Hut - 5625 Gull Road, Kalamazoo (51123964537).jpg — Kzoo Cowboy — CC BY 2.0 (Wikimedia Commons)"
+},
+{
+"name": "65-wm-randomretail",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Pizza_Hut_%289359015664%29.jpg/1920px-Pizza_Hut_%289359015664%29.jpg",
+"credit": "Pizza Hut (9359015664).jpg — Random Retail — CC BY 2.0 (Wikimedia Commons)"
+},
+{
+"name": "66-wm-valdosta-2013",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Pizza_Hut%2C_N_Ashley_St.%2C_Valdosta.JPG/1920px-Pizza_Hut%2C_N_Ashley_St.%2C_Valdosta.JPG",
+"credit": "Pizza Hut, N Ashley St., Valdosta.JPG — Michael Rivera — CC BY-SA 3.0 (Wikimedia Commons)"
+},
+{
+"name": "67-wm-hillsboro",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Pizza_Hut_-_Hillsboro%2C_Oregon.JPG/1920px-Pizza_Hut_-_Hillsboro%2C_Oregon.JPG",
+"credit": "Pizza Hut - Hillsboro, Oregon.JPG — M.O. Stevens — CC BY-SA 3.0 (Wikimedia Commons)"
+},
+{
+"name": "68-wm-dominos-ewing",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/2023-08-02_17_53_07_Domino%27s_Pizza_store_and_delivery_vehicle_at_the_Ewing_Square_Shopping_Center_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/1920px-2023-08-02_17_53_07_Domino%27s_Pizza_store_and_delivery_vehicle_at_the_Ewing_Square_Shopping_Center_in_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+"credit": "2023-08-02 17 53 07 Domino's Pizza store and delivery vehicle at the Ewing Square Shopping Center in Ewing Township, Mercer County, New Jersey.jpg — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "69-wm-littlecaesars",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Circle_K-Little_Caesars%2C_Inglis%2C_Florida.jpg/1920px-Circle_K-Little_Caesars%2C_Inglis%2C_Florida.jpg",
+"credit": "Circle K-Little Caesars, Inglis, Florida.jpg — The Bushranger — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "70-wm-delivery-sunnyvale",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Pizza_hut_delivery_%283300210330%29.jpg/1920px-Pizza_hut_delivery_%283300210330%29.jpg",
+"credit": "Pizza hut delivery (3300210330).jpg — Windell Oskay — CC BY 2.0 (Wikimedia Commons)"
+},
+{
+"name": "71-wm-budhut",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Bud_Hut.JPG/1920px-Bud_Hut.JPG",
+"credit": "Bud Hut.JPG — Jeffrey Beall — CC BY 4.0 (Wikimedia Commons)"
+},
+{
+"name": "72-wm-stuffed-crust",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/2018-05-01_22_37_20_A_Pizza_Hut_stuffed_crust_pizza_with_mushrooms_and_pineapple_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/1920px-2018-05-01_22_37_20_A_Pizza_Hut_stuffed_crust_pizza_with_mushrooms_and_pineapple_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+"credit": "2018-05-01 22 37 20 A Pizza Hut stuffed crust pizza with mushrooms and pineapple in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "73-wm-stuffed-box",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/2019-02-26_22_49_25_A_box_containing_a_Pizza_Hut_stuffed_crust_pizza_with_mushrooms_and_pineapple_in_Herndon%2C_Fairfax_County%2C_Virginia.jpg/1920px-2019-02-26_22_49_25_A_box_containing_a_Pizza_Hut_stuffed_crust_pizza_with_mushrooms_and_pineapple_in_Herndon%2C_Fairfax_County%2C_Virginia.jpg",
+"credit": "2019-02-26 22 49 25 A box containing a Pizza Hut stuffed crust pizza with mushrooms and pineapple in Herndon, Fairfax County, Virginia.jpg — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "74-wm-interior-westampton",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/2023-08-03_20_52_45_Interior_of_the_Pizza_Hut_along_Burlington_County_Route_630_%28Woodlane_Road%29_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg/1920px-2023-08-03_20_52_45_Interior_of_the_Pizza_Hut_along_Burlington_County_Route_630_%28Woodlane_Road%29_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg",
+"credit": "2023-08-03 20 52 45 Interior of the Pizza Hut along Burlington County Route 630 (Woodlane Road) in Westampton Township, Burlington County, New Jersey.jpg — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "75-wm-night-westampton",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/2023-08-03_20_52_34_Exterior_of_the_Pizza_Hut_at_night_along_Burlington_County_Route_630_%28Woodlane_Road%29_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg/1920px-2023-08-03_20_52_34_Exterior_of_the_Pizza_Hut_at_night_along_Burlington_County_Route_630_%28Woodlane_Road%29_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg",
+"credit": "2023-08-03 20 52 34 Exterior of the Pizza Hut at night along Burlington County Route 630 (Woodlane Road) in Westampton Township, Burlington County, New Jersey.jpg — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "76-wm-elko",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/2015-03-16_15_20_53_Pizza_Hut_restaurant_in_Elko%2C_Nevada.JPG/1920px-2015-03-16_15_20_53_Pizza_Hut_restaurant_in_Elko%2C_Nevada.JPG",
+"credit": "2015-03-16 15 20 53 Pizza Hut restaurant in Elko, Nevada.JPG — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "77-wm-elko-night",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2015-04-17_23_54_26_Pizza_Hut_restaurant_at_night_along_Idaho_Street_%28Interstate_80_Business%29_in_Elko%2C_Nevada.jpg/1920px-2015-04-17_23_54_26_Pizza_Hut_restaurant_at_night_along_Idaho_Street_%28Interstate_80_Business%29_in_Elko%2C_Nevada.jpg",
+"credit": "2015-04-17 23 54 26 Pizza Hut restaurant at night along Idaho Street (Interstate 80 Business) in Elko, Nevada.jpg — Famartin — CC BY-SA 4.0 (Wikimedia Commons)"
+}
+]
+}
