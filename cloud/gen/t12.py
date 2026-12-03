@@ -245,7 +245,7 @@ dict(start="So the closures came", stock=K("live-usat-closed"), clean=True, sfx=
 dict(start="Three hundred and seventy-five U.S. Pizza Huts", stock=None if has("qsr-250", "closing 375 U.S. restaurants") else K("closed-sign"), sfx=[('t02-paper:0.3', '0.05'), ('ep06-stamp:0.3', '@{two hundred and fifty more}')],
      el=doc("qsr-250", [("closing 375 U.S. restaurants", "Three hundred and seventy-five")], source="QSR MAGAZINE · 2026", focus="closing 375 U.S. restaurants", zoom=1.5,
             fb=plate("375 U.S. PIZZA HUTS CLOSED IN 2025", "0.1", y=880, size=42, color="C6.accent", out="@{two hundred and fifty more}")) +
-        plate("+ ~250 MORE · FIRST HALF OF 2026", "@{two hundred and fifty more}", y=990, size=36, color="C6.accent")),
+        plate("+ ~250 MORE · FIRST HALF OF 2026", "@{two hundred and fifty more}", y=540, size=36, color="C6.accent")),
 dict(start="By the end of 2025, Pizza Hut was down", dim=0.0, sfx=[('ep06-fall:0.35', '@{six thousand three hundred}')],
      el='<Center y={480}><StoreDots at={0.05} from={75} to={63} goneAt={0.15} aAt={@{close to seventy-five hundred}} cols={15} cell={70} /></Center>' + src("QSR Magazine · PMQ", "0.4")),
 dict(start="If you want to see which chain gets the bill next", stock=K("door-sign-turn"), alt=(K("closed-sign"), "Every week"), sfx=[('ding:0.25', '@{subscribe}')],

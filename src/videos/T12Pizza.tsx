@@ -205,7 +205,7 @@ const BEATS: Beat[] = [
 <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 270, background: "linear-gradient(180deg, rgba(4,30,38,0) 0%, rgba(4,30,38,.96) 28%, #04202a 100%)" }} /><Center x={960} y={960}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={44} color={C6.accent}>SO THE CLOSURES CAME</Label6></Plate6></In></Center><Source6 at={0.3}>Footage: USA TODAY</Source6>
 </>) },
   { from: 340.44, to: 348.2, back: null, el: (<>
-<Evidence src="evidence/t12/qsr-250.png" size={[2880, 1800]} dur={7.76} frame="screen" marks={[{ x: 554, y: 659, w: 442, h: 44, at: 0.05 }]} focus={{ x: 554, y: 659, w: 442, h: 44 }} zoom={1.5} source="QSR MAGAZINE · 2026" url="qsrmagazine.com" /><Center x={960} y={990}><In at={4.14} from="fade"><Plate6 at={4.14}><Label6 at={4.14} size={36} color={C6.accent}>+ ~250 MORE · FIRST HALF OF 2026</Label6></Plate6></In></Center>
+<Evidence src="evidence/t12/qsr-250.png" size={[2880, 1800]} dur={7.76} frame="screen" marks={[{ x: 554, y: 659, w: 442, h: 44, at: 0.05 }]} focus={{ x: 554, y: 659, w: 442, h: 44 }} zoom={1.5} source="QSR MAGAZINE · 2026" url="qsrmagazine.com" /><Center x={960} y={540}><In at={4.14} from="fade"><Plate6 at={4.14}><Label6 at={4.14} size={36} color={C6.accent}>+ ~250 MORE · FIRST HALF OF 2026</Label6></Plate6></In></Center>
 </>) },
   { from: 348.2, to: 358.8, back: null, el: (<>
 <Drift><Center y={480}><StoreDots at={0.05} from={75} to={63} goneAt={0.15} aAt={8.16} cols={15} cell={70} /></Center><Source6 at={0.4}>QSR Magazine · PMQ</Source6></Drift>
