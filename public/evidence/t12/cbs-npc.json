@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cbsnews.com/news/pizza-hut-close-300-restaurants/",
+ "host": "cbsnews.com",
+ "frame": "screen",
+ "finds": {
+  "Up to 300 Pizza Hut restaurants will be closed": [
+   347,
+   598,
+   854,
+   52
+  ],
+  "most of them dine-in": [
+   1221,
+   598,
+   396,
+   52
+  ]
+ }
+}

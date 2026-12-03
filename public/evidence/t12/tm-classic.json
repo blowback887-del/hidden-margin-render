@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.texasmonthly.com/food/pizza-hut-classic/",
+ "host": "texasmonthly.com",
+ "frame": "screen",
+ "finds": {
+  "cardboard boxes": [
+   1062,
+   1776,
+   258,
+   42
+  ],
+  "five bucks": [
+   1208,
+   1104,
+   152,
+   42
+  ]
+ }
+}
