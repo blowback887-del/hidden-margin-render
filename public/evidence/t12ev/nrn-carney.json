@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.nrn.com/quick-service/pizza-hut-co-founder-dan-carney-has-died",
+ "host": "nrn.com",
+ "frame": "screen",
+ "finds": {
+  "$600 borrowed from his mother": [
+   694,
+   762,
+   536,
+   48
+  ],
+  "world\u2019s largest pizza chain": [
+   864,
+   1534,
+   442,
+   48
+  ]
+ }
+}

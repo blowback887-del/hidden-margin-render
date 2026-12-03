@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.financialcontent.com/article/bizwire-2026-11-3-yum-brands-reports-third-quarter-results",
+ "host": "financialcontent.com",
+ "frame": "screen",
+ "finds": {
+  "pre-tax gain of approximately $1.7 billion": [
+   1257,
+   600,
+   610,
+   38
+  ]
+ }
+}

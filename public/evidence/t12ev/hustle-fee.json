@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://thehustle.co/originals/is-dominos-pizza-inflation-proof",
+ "host": "thehustle.co",
+ "frame": "screen",
+ "finds": {
+  "between 50 cents and $1": [
+   1583,
+   700,
+   395,
+   48
+  ],
+  "closer to $5": [
+   1854,
+   752,
+   186,
+   48
+  ]
+ }
+}

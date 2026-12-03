@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.qsrmagazine.com/story/pizza-hut-to-shutter-250-u-s-restaurants/",
+ "host": "qsrmagazine.com",
+ "frame": "screen",
+ "finds": {
+  "fell 5 percent": [
+   272,
+   621,
+   214,
+   44
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cnbc.com/2018/03/01/no-point-1-pizza-chain-dominos-outperformed-amazon-google-and-apple-stocks.html",
+ "host": "cnbc.com",
+ "frame": "screen",
+ "finds": {
+  "Pizza Hut": [
+   1244,
+   604,
+   160,
+   36
+  ]
+ }
+}

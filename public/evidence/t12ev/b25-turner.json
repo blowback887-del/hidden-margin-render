@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.boston25news.com/news/trending/pizza-hut-closing-hundreds-locations-nationwide/PNRHGM3RUFA7TFOH74R5KYTDDA/",
+ "host": "boston25news.com",
+ "frame": "screen",
+ "finds": {
+  "better executed outside": [
+   1604,
+   651,
+   367,
+   46
+  ],
+  "ninth": [
+   409,
+   1265,
+   77,
+   46
+  ]
+ }
+}

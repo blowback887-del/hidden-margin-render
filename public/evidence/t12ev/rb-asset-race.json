@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://restaurantbusinessonline.com/financing/pizza-hut-works-fix-its-asset-problem",
+ "host": "restaurantbusinessonline.com",
+ "frame": "screen",
+ "finds": {
+  "$5.8 billion": [
+   236,
+   652,
+   1394,
+   115
+  ],
+  "system sales by 75%": [
+   236,
+   1272,
+   380,
+   56
+  ]
+ }
+}

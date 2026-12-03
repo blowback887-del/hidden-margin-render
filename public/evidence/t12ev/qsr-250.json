@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.qsrmagazine.com/story/pizza-hut-to-shutter-250-u-s-restaurants/",
+ "host": "qsrmagazine.com",
+ "frame": "screen",
+ "finds": {
+  "closing 375 U.S. restaurants": [
+   554,
+   659,
+   442,
+   44
+  ],
+  "6,307 domestic locations": [
+   272,
+   713,
+   404,
+   44
+  ]
+ }
+}

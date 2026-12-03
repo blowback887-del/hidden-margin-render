@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+ "host": "spokesman.com",
+ "frame": "screen",
+ "finds": {
+  "red-roof nostalgia": [
+   1032,
+   592,
+   612,
+   82
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://restaurantbusinessonline.com/financing/pizza-hut-works-fix-its-asset-problem",
+ "host": "restaurantbusinessonline.com",
+ "frame": "screen",
+ "finds": {
+  "3,000 restaurants": [
+   1170,
+   982,
+   322,
+   56
+  ],
+  "just 10% of Pizza Hut": [
+   544,
+   1425,
+   384,
+   56
+  ]
+ }
+}

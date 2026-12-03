@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.spokesman.com/stories/2026/jul/08/pizza-hut-is-struggling-can-red-roof-nostalgia-hel/",
+ "host": "spokesman.com",
+ "frame": "screen",
+ "finds": {
+  "rich heritage and a loyal customer base": [
+   195,
+   655,
+   562,
+   40
+  ],
+  "$90,000 to $95,000": [
+   1069,
+   745,
+   280,
+   40
+  ]
+ }
+}
