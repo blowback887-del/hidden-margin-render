@@ -1,0 +1,441 @@
+{
+ "out": "public/broll/t13ev",
+ "sheet": "public/research/t13ev-sheet.jpg",
+ "evidence_out": "public/evidence/t13",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "rb-profit-top",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "corporate profit has taken off"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rb-profit",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "$689 million in net income",
+    "$15.4 million in net income"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rb-rebates",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "$44.7 million in revenue from vendors",
+    "$136.5 million in revenue from vendors"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rb-debt",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "$5.7 billion in debt"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rb-royalty",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "either 8% or 10%"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rb-closures",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "net 631 locations",
+    "another 729 restaurants"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rbl-top",
+   "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisees-say-chains-new-loyalty-program-too-aggressive",
+   "find": [
+    "too aggressive"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rbl-suicide",
+   "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisees-say-chains-new-loyalty-program-too-aggressive",
+   "find": [
+    "financial suicide",
+    "too generous"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "rbp-top",
+   "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisee-group-asking-changes-its-latest-offer",
+   "find": [
+    "petition"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "ktvu-top",
+   "url": "https://www.ktvu.com/news/subway-scraps-its-free-sandwich-perk-just-months-after-relaunch",
+   "find": [
+    "scraps its free sandwich perk"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "ktvu-points",
+   "url": "https://www.ktvu.com/news/subway-scraps-its-free-sandwich-perk-just-months-after-relaunch",
+   "find": [
+    "$2 reward for every 400 points"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "ktvu-quotes",
+   "url": "https://www.ktvu.com/news/subway-scraps-its-free-sandwich-perk-just-months-after-relaunch",
+   "find": [
+    "quickest reversal",
+    "Loyalty works both ways"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "ktvu-bankrupt",
+   "url": "https://www.ktvu.com/news/subway-scraps-its-free-sandwich-perk-just-months-after-relaunch",
+   "find": [
+    "bankrupted Subway"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "entre-top",
+   "url": "https://www.entrepreneur.com/buying-a-franchise/subway-closes-729-more-stores-executives-finding-the-right-locations",
+   "find": [
+    "729 More Stores"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "entre",
+   "url": "https://www.entrepreneur.com/buying-a-franchise/subway-closes-729-more-stores-executives-finding-the-right-locations",
+   "find": [
+    "rightsizing",
+    "8,345"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "fox5-top",
+   "url": "https://www.fox5dc.com/news/subway-closes-locations-2025",
+   "find": [
+    "Subway closes 729"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "fox5-temp",
+   "url": "https://www.fox5dc.com/news/subway-closes-locations-2025",
+   "find": [
+    "temporarily closed",
+    "$500,000"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "fox5-499",
+   "url": "https://www.fox5dc.com/news/subway-closes-locations-2025",
+   "find": [
+    "opened 499 locations"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "nbc-38",
+   "url": "https://www.nbcnews.com/id/wbna33724962",
+   "find": [
+    "$3.8 billion"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "cbs-14",
+   "url": "https://www.cbsnews.com/news/subway-footlong-sandwich-deal/",
+   "find": [
+    "$14"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "hustle-top",
+   "url": "https://thehustle.co/originals/the-rise-and-demise-of-subways-5-footlong-promotion",
+   "find": [
+    "Jackson Memorial"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "hustle-ftc",
+   "url": "https://thehustle.co/originals/the-rise-and-demise-of-subways-5-footlong-promotion",
+   "find": [
+    "Federal Trade Commission"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "nrn-roark",
+   "url": "https://www.nrn.com/quick-service/roark-capital-completes-its-purchase-of-subway",
+   "find": [
+    "Roark Capital"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "sw-bogo",
+   "url": "https://newsroom.subway.com/2026-03-30-Subway-R-Offers-BOGO-Footlongs-to-Help-Fuel-Americans-Struggling-with-Rising-Gas-Prices",
+   "find": [
+    "FREE footlong",
+    "participating U.S. restaurants"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  },
+  {
+   "name": "yahoo-value",
+   "url": "https://finance.yahoo.com/economy/policy/articles/subway-launches-first-ever-value-154926906.html",
+   "find": [
+    "under $5"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit"
+   ]
+  }
+ ]
+}
