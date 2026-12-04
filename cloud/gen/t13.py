@@ -103,8 +103,8 @@ dict(start="Bigger than all of Domino's", dim=0.0, sfx=[('impact:0.3', '0.1')],
 dict(start="By 2024, Subway itself admitted", stock=K("live-koin-sign"), alt=(K("wm-footlongs"), "up to fourteen dollars"), sfx=[('ep06-kaching:0.3', '@{fourteen dollars}')],
      el='<Center x={1420} y={500}><PriceFlip13 at={@{up to fourteen dollars}} w={520} steps={[{ price: "$5", year: "2008", at: @{up to fourteen dollars} }, { price: "$14", year: "2024 · SOME CITIES", at: @{fourteen dollars}, hot: true }]} /></Center>' +
         src("Footage: KOIN 6 · CBS News, Aug 2024 (Subway statement)", "0.3")),
-dict(start="And the stores are disappearing", stock=K("live-koin-banner"), clean=True, sfx=[],
-     el=src("Footage: KOIN 6 News", "0.3")),
+dict(start="And the stores are disappearing", stock=K("live-aband-lease"), sfx=[],
+     el=src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
 dict(start="Last year Subway lost", stock=K("wm-closed-miami22"), alt=(K("live-aband-1"), "Ten years in a row"), sfx=[('ep06-stamp:0.3', '@{seven hundred twenty-nine}')],
      el=plate("−729 U.S. LOCATIONS · 2025", "@{seven hundred twenty-nine}", y=880, size=52, color="C6.loss", out="@{Ten years in a row}") +
         plate("10 YEARS IN A ROW", "@{Ten years in a row}", y=880, size=50, color="C6.accent") + PH("Phillip Pessar · CC BY 2.0 (a closed Subway, Miami)")),
@@ -119,16 +119,16 @@ dict(start="Fewer stores", stock=K("live-aband-2"), alt=(K("office-night"), "Way
         plate("WAY MORE MONEY", "@{Way more money}", y=880, size=52, color="C6.money", out="@{So who's paying}") +
         plate("SO WHO'S PAYING FOR IT?", "@{So who's paying}", y=880, size=50, color="C6.accent") + src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
 dict(start="And the most brazen move", dim=0.0, sfx=[('ep06-pop:0.2', '@{A free sandwich}'), ('ep06-stamp:0.4', '@{then took away}')],
-     el=card(stamps=["@{A free sandwich}", "@{A free sandwich}+0.25", "@{A free sandwich}+0.5"], free="@{handed back}", void="@{then took away}", y=500, w=1000)),
+     el=card(stamps=["@{A free sandwich}", "@{A free sandwich}+0.25", "@{A free sandwich}+0.5"], free="@{handed back}", void="@{then took away}", y=500, w=1300)),
 dict(start="We'll get there", stock=K("live-subclub-free"), clean=True, sfx=[],
      el=src("Footage: Subway ad · 2026", "0.2")),
 
 # ======================= PART 2 · ПЯТЬ БАКСОВ =======================
-dict(start="March 2008", tag=C2, hard=True, stock=K("stock-market"), alt=(K("counting-pennies"), "People are counting"), sfx=[('ep06-whoosh:0.2', '0.05')],
+dict(start="March 2008", tag=C2, hard=True, stock=K("counting-pennies"), alt=(K("counting-money"), "People are counting"), sfx=[('ep06-whoosh:0.2', '0.05')],
      el=plate("MARCH 2008 · A RECESSION", "0.2", y=880, size=46) + src(ILL, "0.3")),
 dict(start="Years earlier, in a Subway inside a Miami hospital", stock=K("wm-interior-miami"), alt=(K("wm-pessar-2014"), "had tried something simple"), sfx=[],
      el=plate("MIAMI · A SUBWAY INSIDE A HOSPITAL", "0.2", y=880, size=40, out="@{Stuart Frankel}") +
-        plate("STUART FRANKEL · FRANCHISE OWNER", "@{Stuart Frankel}", y=880, size=40, color="C6.accent") + PH("Phillip Pessar · CC BY 2.0 (a Subway in Miami)")),
+        plate("STUART FRANKEL · FRANCHISE OWNER", "@{Stuart Frankel}", y=880, size=40, color="C6.accent") + src("ILLUSTRATIVE · Photos: Phillip Pessar, CC BY 2.0 (Subways in Miami)", "0.3")),
 dict(start="Any footlong, five dollars", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{His sales jumped}')],
      el=doc("hustle-top", [("Jackson Memorial", "Any footlong, five dollars")], source="THE HUSTLE · HOW THE $5 FOOTLONG STARTED", inset=None, zoom=0.8,
             fb=big("$5", "ANY FOOTLONG", color="C6.accent"))),
@@ -152,12 +152,12 @@ dict(start="In 2017, with traffic slipping", stock=K("live-ad-2010-any"), clean=
 dict(start="A year later, corporate stopped", stock=K("live-koin-counter"), sfx=[],
      el=plate("2018 · NO LONGER REQUIRED", "0.2", y=880, size=42) + src("Footage: KOIN 6 News", "0.3")),
 dict(start="And when corporate pushed a ten-dollars-for-two-footlongs deal", sfx=[('t02-paper:0.3', '0.05'), ('ep06-stamp:0.3', '@{Federal Trade Commission}')],
-     el=doc("hustle-ftc", [("complaint with the FTC", "Federal Trade Commission")], source="THE HUSTLE · 2020", inset=None,
+     el=doc("hustle-ftc", [("complaint with the FTC", "Federal Trade Commission")], source="THE HUSTLE · 2020", inset=None, zoom=1.25,
             fb=plate("2020 · $10 FOR TWO → COMPLAINTS TO THE FTC", "0.2", y=880, size=40, color="C6.accent"))),
 dict(start="There was another problem", tag=C2, stock=K("wm-cross-city"), alt=(K("wm-dollargeneral"), "Strip malls"), sfx=[],
      el=plate("BY THEN, SUBWAY WAS EVERYWHERE", "@{Subway was everywhere}", y=880, size=42) + PH("The Bushranger · John Phelan · CC BY-SA / CC BY (Florida, Georgia)")),
-dict(start="Highway exits", stock=K("wm-hwy101"), alt=(K("wm-pizzahut-subway"), "Sometimes two"), sfx=[],
-     el=plate("SOMETIMES TWO ON THE SAME STREET", "@{Sometimes two}", y=880, size=40) + PH("Rick Obst · The Bushranger · CC BY / CC BY-SA")),
+dict(start="Highway exits", stock=K("wm-hwy101"), alt=(K("live-koin-front"), "Sometimes two"), sfx=[],
+     el=plate("SOMETIMES TWO ON THE SAME STREET", "@{Sometimes two}", y=880, size=40) + src("Photo: Rick Obst, CC BY 2.0 · Footage: KOIN 6", "0.3")),
 dict(start="It still has more restaurants in America than McDonald's", dim=0.0, sfx=[('impact:0.3', '@{than McDonald\'s}')],
      el='<Center y={430}><TwoBars at={0.1} h={330} a={{ label: "SUBWAY · U.S.", value: "18,773", v: 18773, color: C6.money }} b={{ label: "McDONALD\'S · U.S.", value: "~14,000", v: 14000, color: C6.blue, at: @{than McDonald\'s} }} /></Center>' +
         src("Subway FDD 2026 · Restaurant Dive; McDonald's", "0.4")),
@@ -165,30 +165,30 @@ dict(start="Every new store paid corporate", stock=K("wm-stripmall-nc"), alt=(K(
      el=plate("EVERY NEW STORE = A FEE + A ROYALTY", "@{a fee and a royalty}", y=880, size=40, color="C6.money", out="@{But every new store also split}") +
         plate("…AND THE SAME CUSTOMERS, SPLIT", "@{But every new store also split}", y=880, size=40, color="C6.loss") + PH("Harrison Keely · John Phelan · CC BY 4.0")),
 dict(start="So the price climbed", dim=0.0, sfx=[('ep06-kaching:0.2', '0.2'), ('ep06-kaching:0.2', '@{And kept climbing}'), ('ep06-kaching:0.3', '@{ten to fourteen dollars}')],
-     el='<Center y={500}><PriceFlip13 at={0.05} w={620} steps={[{ price: "$5", year: "2008", at: 0.05 }, { price: "$6", year: "2016", at: 0.6 }, { price: "$8", year: "", at: @{And kept climbing} }, { price: "$10", year: "", at: @{And kept climbing}+0.6 }, { price: "$10–14", year: "2024 · BY CITY", at: @{ten to fourteen dollars}, hot: true }]} /></Center>' +
+     el='<Center y={500}><PriceFlip13 at={0.05} w={720} steps={[{ price: "$5", year: "2008", at: 0.05 }, { price: "$10", year: "", at: @{And kept climbing} }, { price: "$10–14", year: "2024 · BY CITY", at: @{ten to fourteen dollars}, hot: true }]} /></Center>' +
         src("NBC Connecticut · Aug 2024", "0.4")),
-dict(start="Same sandwich", stock=K("live-pov-1"), alt=(K("live-pov-2"), "Same guy behind the glass"), sfx=[],
-     el=plate("SAME SANDWICH · SAME BREAD", "0.1", y=880, size=40, out="@{Same guy behind the glass}") + plate("“TOASTED?”", "@{asking}", y=880, size=52, color="C6.accent") + src("Footage: Milad POV (YouTube)", "0.3")),
+dict(start="Same sandwich", stock=K("live-pov-1"), alt=(K("live-cbsphl-make"), "Same guy behind the glass"), sfx=[],
+     el=plate("SAME SANDWICH · SAME BREAD", "0.1", y=880, size=40, out="@{Same guy behind the glass}") + plate("“TOASTED?”", "@{asking}", y=880, size=52, color="C6.accent") + src("Footage: Milad POV · CBS Philadelphia", "0.3")),
 dict(start="Maybe you were one of those regulars", stock=K("live-koin-front"), alt=(K("man-choosing"), "Half for lunch"), sfx=[],
      el=src("Footage: KOIN 6 · " + ILL, "0.3")),
 dict(start="Then one day the total on the screen", stock=K("card-payment"), alt=(K("terminal-receipt"), "didn't look like lunch"), sfx=[('ep06-kaching:0.25', "@{didn't look like lunch}")],
-     el=plate("$14.29", "@{didn't look like lunch}", y=880, size=64, color="C6.loss") + src(ILL, "0.3")),
+     el=plate("THAT'S NOT LUNCH MONEY ANYMORE", "@{didn't look like lunch}", y=880, size=44, color="C6.loss") + src(ILL, "0.3")),
 dict(start="And you did what anyone would do", stock=K("live-aband-1"), alt=(K("live-cbs19-empty"), "Or nowhere"), sfx=[],
      el=plate("SOMEWHERE ELSE", "@{You started going somewhere else}", y=880, size=44, out="@{Or nowhere}") + plate("…OR NOWHERE", "@{Or nowhere}", y=880, size=48, color="C6.accent") + src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
 
 # ======================= PART 3 · «RIGHTSIZING» =======================
 dict(start="Since 2016, Subway has lost", tag=C3, hard=True, dim=0.0, sfx=[('ep06-whoosh:0.2', '0.05'), ('ep06-stamp:0.3', '@{eight thousand three hundred}')],
-     el='<Center y={470}><StoreGrid at={0.1} from={54} to={38} goneAt={@{eight thousand three hundred}} cols={14} cell={62} aLabel="2015 · ~27,000" bLabel="NOW · 18,773" note="EACH SQUARE = ~500 U.S. RESTAURANTS" /></Center>' +
+     el='<Center y={470}><StoreGrid at={0.1} from={54} to={38} goneAt={@{eight thousand three hundred}} cols={14} cell={84} aLabel="2015 · ~27,000" bLabel="NOW · 18,773" note="EACH SQUARE = ~500 U.S. RESTAURANTS" /></Center>' +
         src("Entrepreneur · QSR · Subway FDD", "0.4")),
 dict(start="Ten straight years of shrinking", sfx=[('t02-paper:0.3', '0.05')],
      el=doc("entre", [("has closed 8,345", "Ten straight years")], source="ENTREPRENEUR · MAY 2026",
             fb=plate("10 STRAIGHT YEARS OF SHRINKING", "0.2", y=880, size=44))),
-dict(start="At the start of 2021", stock=K("live-aband-3"), alt=(K("wm-closed-miami23"), "Six hundred thirty-one"), sfx=[('ep06-counter:0.3', '@{under nineteen thousand}')],
+dict(start="At the start of 2021", stock=K("live-aband-3"), alt=(K("live-aband-3b"), "Six hundred thirty-one"), sfx=[('ep06-counter:0.3', '@{under nineteen thousand}')],
      el=plate("2021: ~22,000", "0.1", y=880, x=600, size=44, out="@{Six hundred thirty-one}") + plate("NOW: UNDER 19,000", "@{under nineteen thousand}", y=880, x=1320, size=44, color="C6.loss", out="@{Six hundred thirty-one}") +
-        plate("−631 IN 2024", "@{Six hundred thirty-one}", y=880, size=48, color="C6.loss") + src("Footage: Andy's Retail Exploration · Photo: Phillip Pessar", "0.3")),
-dict(start="Seven hundred twenty-nine in 2025", stock=K("live-koin-banner"), clean=True, sfx=[('t02-paper:0.3', '0.05')],
+        plate("−631 IN 2024", "@{Six hundred thirty-one}", y=880, size=48, color="C6.loss") + src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
+dict(start="Seven hundred twenty-nine in 2025", stock=K("wm-closed-miami23"), sfx=[('t02-paper:0.3', '0.05')],
      el=doc("rb-closures", [("another 729 restaurants", "Seven hundred twenty-nine")], source="RESTAURANT BUSINESS · MAY 2026",
-            fb=plate("−729 IN 2025", "0.1", y=150, size=52, color="C6.loss") + src("Footage: KOIN 6 · Subway FDD", "0.3"))),
+            fb=plate("−729 IN 2025", "0.1", y=150, size=52, color="C6.loss") + PH("Phillip Pessar · CC BY 2.0 (a closed Subway, Miami)"))),
 dict(start="And at the end of last year", stock=K("live-aband-1b"), alt=(K("live-aband-lease"), "temporarily closed"), sfx=[],
      el=plate("~800 MORE · «TEMPORARILY CLOSED»", "@{temporarily closed}", y=880, size=42, color="C6.accent") + src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
 dict(start="Subway calls this", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{rightsizing}')],
@@ -208,23 +208,23 @@ dict(start="Except more than half", stock=K("door-sign-turn"), alt=(K("live-koin
 dict(start="The average Subway now brings in", stock=K("live-koin-worker"), alt=(K("live-cbs19-empty"), "Before rent"), sfx=[('ep06-coin:0.3', '@{half a million dollars}')],
      el=plate("AVERAGE STORE: ~$500,000 A YEAR", "@{half a million dollars}", y=880, size=44, color="C6.money", out="@{Before rent}") +
         plate("BEFORE RENT · WAGES · BREAD", "@{Before rent}", y=880, size=42) + src("Circana 2026 via Fox Business", "0.3")),
-dict(start="And off the top of that", sfx=[('t02-paper:0.3', '0.05'), ('ep06-coin:0.25', '@{Eight to ten percent}')],
+dict(start="And off the top of that", stock=K("live-cbs19-stack"), sfx=[('t02-paper:0.3', '0.05'), ('ep06-coin:0.25', '@{Eight to ten percent}')],
      el=doc("rb-royalty", [("either 8% or 10%", "Eight to ten percent")], source="RESTAURANT BUSINESS · MAY 2026",
-            fb=big("8–10%", "ROYALTY · OFF THE TOP OF EVERY SALE", at="0.1"))),
+            fb=BAND + plate("8–10% ROYALTY · OFF THE TOP OF EVERY SALE", "@{Eight to ten percent}", y=900, size=48, color="C6.accent") + src("Restaurant Business · Footage: CBS19", "0.3"))),
 dict(start="Every sandwich. Every cookie", stock=K("live-news24-artist"), sfx=[('ep06-coin:0.2', '0.1'), ('ep06-coin:0.2', '@{Every cookie}')],
      el=plate("EVERY SANDWICH · EVERY COOKIE → CORPORATE", "0.1", y=880, size=38, color="C6.accent") + src("Footage: News24", "0.3")),
-dict(start="Quick thing", stock=K("live-aband-3b"), alt=(K("wm-street-sign-pa"), "If you're tired"), sfx=[('ding:0.3', '@{hit subscribe}')],
+dict(start="Quick thing", stock=K("live-aband-3b"), alt=(K("wm-freehome"), "If you're tired"), sfx=[('ding:0.3', '@{hit subscribe}')],
      el='<Subscribe6 at={@{hit subscribe}} />' + plate("A NEW GREEDY CHAIN EVERY WEEK", "@{Every week}", y=880, size=40, color="C6.accent") + src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
 
 # ======================= PART 4 · ПО СЛЕДУ ДЕНЕГ =======================
 dict(start="So in 2024, the family that had owned Subway", tag=C4, hard=True, stock=K("live-cbs-signs"), clean=True, alt=(K("wm-valdosta"), "sold it"), sfx=[('ep06-whoosh:0.2', '0.05')],
      el=src("Footage: CBS Evening News", "0.3") + plate("1965 → 2024 · THE FAMILY SELLS", "0.4", y=150, size=36, color="C6.accent")),
-dict(start="The buyer was a private equity firm", stock=K("live-news24-banner"), clean=True, alt=(K("live-cbs-signs2"), "The price"), sfx=[('ep06-counter:0.3', '@{nine point six billion}')],
+dict(start="The buyer was a private equity firm", stock=K("live-news24-banner"), clean=True, alt=(K("stock-market"), "The price"), sfx=[('ep06-counter:0.3', '@{nine point six billion}')],
      el=src("Footage: News24 · CBS Evening News", "0.3") + plate("ROARK CAPITAL · ~$9.6 BILLION (REPORTED)", "@{nine point six billion}", y=150, size=36, color="C6.accent")),
 dict(start="Roark already backs", dim=0.0, sfx=[('ep06-pop:0.2', "@{Arby's}"), ('ep06-pop:0.2', '@{Buffalo Wild Wings}'), ('ep06-pop:0.2', "@{Dunkin'}"), ('ep06-pop:0.2', "@{Jimmy John's}"), ('ep06-pop:0.2', '@{Sonic}')],
-     el=plate("ROARK CAPITAL ALREADY BACKS", "0.05", y=250, size=36, color="C6.mint") +
-        plate("ARBY'S", "@{Arby's}", y=420, x=560, size=52) + plate("BUFFALO WILD WINGS", "@{Buffalo Wild Wings}", y=420, x=1300, size=52) +
-        plate("DUNKIN'", "@{Dunkin'}", y=600, x=480, size=52) + plate("JIMMY JOHN'S", "@{Jimmy John's}", y=600, x=960, size=52) + plate("SONIC", "@{Sonic}", y=600, x=1440, size=52) +
+     el=plate("ROARK CAPITAL ALREADY BACKS", "0.05", y=250, size=40, color="C6.mint") +
+        plate("ARBY'S", "@{Arby's}", y=420, x=560, size=64) + plate("BUFFALO WILD WINGS", "@{Buffalo Wild Wings}", y=420, x=1300, size=64) +
+        plate("DUNKIN'", "@{Dunkin'}", y=600, x=420, size=64) + plate("JIMMY JOHN'S", "@{Jimmy John's}", y=600, x=960, size=64) + plate("SONIC", "@{Sonic}", y=600, x=1500, size=64) +
         plate("NOT THEIR FIRST SANDWICH", "@{not their first sandwich}", y=820, size=46, color="C6.accent") + src("Nation's Restaurant News", "0.4")),
 dict(start="Now look at how Roark paid for it", stock=K("documents"), alt=(K("stacking-bills"), "And the loans were backed"), sfx=[],
      el=plate("PART OF THE PRICE: BORROWED", "@{borrowed money}", y=880, size=42, out="@{And the loans were backed}") +
@@ -244,21 +244,21 @@ dict(start="In 2025, revenue was actually lower", dim=0.0, sfx=[('impact:0.35', 
 dict(start="Less money coming in", stock=K("counting-money"), sfx=[('t02-paper:0.3', '0.05')],
      el=doc("rb-profit", [("$689 million in net income", "Forty-five times more kept"), ("$15.4 million in net income", "How?")], source="RESTAURANT BUSINESS · MAY 2026",
             fb=plate("LESS IN · 45× MORE KEPT · HOW?", "0.1", y=880, size=44, color="C6.accent"))),
-dict(start="Look at one line in Subway's own filings", stock=K("calculator"), alt=(K("truck-loading"), "Money that suppliers pay"), sfx=[('ep06-pop:0.25', '@{Vendor rebates}')],
+dict(start="Look at one line in Subway's own filings", stock=K("truck-loading"), alt=(K("live-cbs19-toppings"), "Money that suppliers pay"), sfx=[('ep06-pop:0.25', '@{Vendor rebates}')],
      el=plate("VENDOR REBATES", "@{Vendor rebates}", y=880, size=56, color="C6.accent", out="@{Money that suppliers pay}") +
         plate("SUPPLIERS PAY SUBWAY · TO SELL TO THE STORES", "@{Money that suppliers pay}", y=880, size=36) + src(ILL, "0.3")),
 dict(start="In 2021, those rebates", dim=0.0, sfx=[('ep06-coin:0.3', '@{forty-four point seven}'), ('impact:0.35', '@{one hundred thirty-six}'), ('ding:0.3', '@{Tripled}')],
      el='<Center y={470}><MoneyStacks at={@{forty-four point seven}} H={470} a={{ label: "2021", value: "$44.7M", h: 0.33 }} b={{ label: "2025", value: "$136.5M", h: 1, at: @{one hundred thirty-six}, sub: "TRIPLED" }} /></Center>' +
         src("Subway FDD via Restaurant Business", "0.4")),
-dict(start="Now think about where that money comes from", stock=K("live-news24-bread"), alt=(K("live-cbs19-toppings"), "The bigger the rebate"), sfx=[],
+dict(start="Now think about where that money comes from", stock=K("live-news24-bread"), alt=(K("live-koin-counter"), "The bigger the rebate"), sfx=[],
      el=plate("THE STORES BUY THE BREAD, THE MEAT, THE CHEESE", "0.3", y=880, size=36, out="@{The bigger the rebate}") +
         plate("BIGGER REBATE → THE STORE PAYS IT?", "@{The bigger the rebate}", y=880, size=40, color="C6.accent") + src("Footage: News24 · CBS19 · our view", "0.3")),
 dict(start="And the store gets that money from one place", stock=K("live-pov-3"), sfx=[('ep06-stamp:0.35', '@{Your sandwich}')],
      el=plate("YOUR SANDWICH", "@{Your sandwich}", y=880, size=60, color="C6.accent") + src("Footage: Milad POV (YouTube)", "0.3")),
-dict(start="Oh, and one more thing", stock=K("live-cbs-signs2"), clean=True, alt=(K("stacking-bills"), "Debt it didn't have"), sfx=[('impact:0.35', '@{five point seven billion}')],
+dict(start="Oh, and one more thing", dim=0.0, sfx=[('impact:0.35', '@{five point seven billion}')],
      el=doc("rb-debt", [("$5.7 billion in debt", "five point seven billion")], source="RESTAURANT BUSINESS · MAY 2026",
-            fb=BAND + plate("$5.7 BILLION OF DEBT · END OF 2025", "@{five point seven billion}", y=900, size=52, color="C6.loss", out="@{Debt it didn't have}") +
-               plate("DEBT IT DIDN'T HAVE BEFORE THE SALE", "@{Debt it didn't have}", y=900, size=42, color="C6.accent") + src("Subway FDD via Restaurant Business · Footage: CBS Evening News", "0.3"))),
+            fb=plate("ONE MORE THING", "0.05", y=200, size=36, color="C6.mint") + big("$5.7B", "DEBT · END OF 2025", at="@{five point seven billion}", color="C6.loss", size=260) +
+               plate("DEBT IT DIDN'T HAVE BEFORE THE SALE", "@{Debt it didn't have}", y=880, size=42, color="C6.accent") + src("Subway FDD via Restaurant Business", "0.3"))),
 dict(start="Put it together", dim=0.0, sfx=[('ep06-pop:0.25', '@{Corporate profit}'), ('ep06-pop:0.25', '@{Stores, way down}'), ('ep06-pop:0.25', '@{Your footlong}')],
      el=plate("PUT IT TOGETHER", "0.05", y=150, size=36, color="C6.mint") + '<Center y={500}><ThreeArrows items={[{ label: "CORPORATE PROFIT", up: true, at: @{Corporate profit} }, { label: "STORES", up: false, at: @{Stores, way down} }, { label: "YOUR FOOTLONG", up: true, at: @{Your footlong}, color: C6.loss }]} /></Center>'),
 dict(start="Somebody's winning", stock=K("office-night"), alt=(K("live-koin-worker"), "It's not the guy"), sfx=[],
@@ -266,21 +266,20 @@ dict(start="Somebody's winning", stock=K("office-night"), alt=(K("live-koin-work
         plate("AND NOT YOU", "@{And it's not you}", y=880, size=56, color="C6.accent") + src("Footage: KOIN 6", "@{It's not the guy}")),
 
 # ======================= PART 5 · БЕСПЛАТНЫЙ СЭНДВИЧ =======================
-dict(start="And now the most brazen part", tag=C5, hard=True, stock=K("wm-street-sign-pa"), alt=(K("live-subclub-app"), "brought back the Sub Club"), sfx=[('ep06-whoosh:0.2', '0.05')],
-     el=src("Footage: Subway ad · 2026", "0.3") + plate("DECEMBER 2025 · SUB CLUB IS BACK", "@{brought back the Sub Club}", y=150, size=38, color="C6.accent")),
+dict(start="And now the most brazen part", tag=C5, hard=True, stock=K("live-koin-front"), alt=(K("live-subclub-app"), "brought back the Sub Club"), sfx=[('ep06-whoosh:0.2', '0.05')],
+     el=src("Footage: KOIN 6 · Subway ad 2026", "0.3") + plate("DECEMBER 2025 · SUB CLUB IS BACK", "@{brought back the Sub Club}", y=150, size=38, color="C6.accent")),
 dict(start="A loyalty program it hadn't run", stock=K("wm-margolies-sign"), sfx=[],
      el=plate("GONE FOR ~20 YEARS", "0.3", y=880, size=44) + PH("John Margolies · Library of Congress · 2004")),
 dict(start="The deal was simple", dim=0.0, sfx=[('ep06-pop:0.2', '@{Buy three footlongs}'), ('ep06-pop:0.2', '@{Buy three footlongs}+0.3'), ('ep06-pop:0.2', '@{Buy three footlongs}+0.6'), ('ding:0.3', "@{the fourth one's free}")],
-     el=card(stamps=["@{Buy three footlongs}", "@{Buy three footlongs}+0.3", "@{Buy three footlongs}+0.6"], free="@{the fourth one's free}", y=480, w=1050) +
+     el=card(stamps=["@{Buy three footlongs}", "@{Buy three footlongs}+0.3", "@{Buy three footlongs}+0.6"], free="@{the fourth one's free}", y=480, w=1300) +
         plate("FOR ONCE, SUBWAY GAVE SOMETHING BACK", "@{For once}", y=930, size=36, color="C6.accent")),
 dict(start="People noticed", stock=K("live-subclub-free"), clean=True, sfx=[],
      el=src("Footage: Subway ad · 2026", "0.2")),
-dict(start="One customer on Reddit worked it out", stock=K("phone-app"), alt=(K("live-ad-2010-any"), "Not five"), sfx=[('ep06-pop:0.25', '0.2'), ('ep06-kaching:0.3', '@{a little over seven dollars}')],
-     el=plate("A SUB CLUB MEMBER ON REDDIT DID THE MATH", "0.1", y=880, size=38, out="@{a little over seven dollars}") +
-        plate("~$7 PER FOOTLONG", "@{a little over seven dollars}", y=880, size=56, color="C6.money", out="@{Not five}") +
-        plate("NOT $5 · BUT CLOSE", "@{Not five}", y=880, size=48, color="C6.accent") + src("r/subway (paraphrased) · Footage: Subway TV ad 2010", "0.3")),
+dict(start="One customer on Reddit worked it out", dim=0.0, sfx=[('ep06-pop:0.25', '0.2'), ('ep06-kaching:0.3', '@{a little over seven dollars}')],
+     el=plate("A SUB CLUB MEMBER ON REDDIT DID THE MATH", "0.1", y=200, size=36, color="C6.mint") + big("~$7", "PER FOOTLONG · FREE SUB + POINTS", at="@{a little over seven dollars}", color="C6.money", size=260, y=470) +
+        plate("NOT $5 · BUT CLOSE", "@{Not five}", y=880, size=48, color="C6.accent") + src("r/subway (paraphrased)", "0.3")),
 dict(start="And that's exactly the feeling", stock=K("live-aband-sticker"), sfx=[],
-     el=plate("AN OLD $5 FOOTLONG STICKER · A CLOSED SUBWAY", "0.3", y=880, size=36) + src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
+     el=src("Footage: Andy's Retail Exploration (YouTube)", "0.3")),
 dict(start="And the owners hated it", sfx=[('t02-paper:0.3', '0.05')],
      el=doc("rbp-top", [("petition", "signed a petition")], source="RESTAURANT BUSINESS · JAN 2026", inset=None, zoom=0.75,
             fb="") + plate("FRANCHISEES OF 5,000+ RESTAURANTS · A PETITION", "@{more than five thousand}", y=960, size=38, color="C6.accent")),
@@ -290,15 +289,15 @@ dict(start="Their complaint?", sfx=[('t02-paper:0.3', '0.05'), ('ep06-stamp:0.3'
 dict(start="One franchisee summed it up", sfx=[('t02-paper:0.3', '0.05'), ('impact:0.35', '@{Financial suicide}')],
      el=doc("rbl-suicide", [("financial suicide", "Financial suicide")], source="RESTAURANT BUSINESS · A FRANCHISEE", inset=None, zoom=1.0,
             fb=quote("“Buy 3 get 1 free is financial suicide.”", "A SUBWAY FRANCHISEE", at="@{Financial suicide}", size=84))),
-dict(start="Subway never said the petition was the reason", stock=K("live-subclub-bogo"), clean=True, alt=(K("calendar"), "about two months after"), sfx=[],
-     el=src("Footage: Subway ad · 2026", "0.3") + plate("~2 MONTHS AFTER THE RELAUNCH", "@{about two months after}", y=880, size=42)),
+dict(start="Subway never said the petition was the reason", stock=K("live-cbs19-empty"), alt=(K("live-koin-worker"), "Subway announced"), sfx=[],
+     el=src("Footage: CBS19 · KOIN 6", "0.3") + plate("~2 MONTHS AFTER THE RELAUNCH", "@{about two months after}", y=880, size=42)),
 dict(start="On April first, it was gone", dim=0.0, sfx=[('ep06-stamp:0.4', '@{it was gone}')],
-     el=card(stamps=["0.05", "0.05", "0.05"], free="0.05", void="@{it was gone}", y=470, w=1050) + plate("APRIL 1, 2026", "0.1", y=930, size=44, color="C6.loss")),
+     el=card(stamps=["0.05", "0.05", "0.05"], free="0.05", void="@{it was gone}", y=470, w=1300) + plate("APRIL 1, 2026", "0.1", y=930, size=44, color="C6.loss")),
 dict(start="What did members get instead", sfx=[('t02-paper:0.3', '0.05'), ('ep06-coin:0.3', '@{two dollars in Subway Cash}')],
      el=doc("ktvu-points", [("$2 reward for every 400 points", "Four hundred points")], source="KTVU FOX 2 · FEB 2026",
             fb=plate("10 POINTS PER $1 · 400 POINTS = $2", "@{Ten points}", y=880, size=44, color="C6.accent"))),
 dict(start="Let's do the math", dim=0.0, sfx=[('ep06-kaching:0.25', '@{Now you spend forty}'), ('impact:0.35', '@{five cents on the dollar}')],
-     el=plate("LET'S DO THE MATH", "0.05", y=120, size=34, color="C6.mint") + '<Center y={500}><RewardMath at={0.4} bAt={@{Now you spend forty}} noteAt={@{five cents on the dollar}} /></Center>'),
+     el=plate("LET'S DO THE MATH", "0.05", y=120, size=34, color="C6.mint") + '<Center y={520}><div style={{ scale: "1.45" }}><RewardMath at={0.4} bAt={@{Now you spend forty}} noteAt={@{five cents on the dollar}} /></div></Center>'),
 dict(start="Customers did not take it well", sfx=[('t02-paper:0.3', '0.05'), ('ep06-pop:0.25', '@{Loyalty works both ways}')],
      el=doc("ktvu-quotes", [("quickest reversal", "This might be the quickest"), ("Loyalty works both ways", "Loyalty works both ways")], source="KTVU FOX 2 · POSTS ON X",
             fb=quote("“This might be the quickest reversal of a rewards program that I've ever seen.”", "A CUSTOMER ON X", at="0.3", size=64))),
@@ -336,7 +335,7 @@ dict(start="They're counting on the jingle", stock=K("live-ad-hand"), clean=True
 dict(start="Subway isn't the only one", stock=K("wm-lowndes"), alt=(K("wm-spicy-italian"), "Hit subscribe"), sfx=[('ding:0.3', '@{Hit subscribe}')],
      el='<Subscribe6 at={@{Hit subscribe}} />' + plate("A NEW GREEDY CHAIN EVERY WEEK", "@{Another chain is next}", y=880, size=40, color="C6.accent") + PH("Michael Rivera · CC BY-SA 4.0")),
 dict(start="Five dollar footlong. The song", dim=0.0, sfx=[('ep06-stamp:0.35', '@{never coming back}')],
-     el='<Center y={470}><PriceFlip13 at={0.05} w={620} steps={[{ price: "$5", year: "2008", at: 0.05 }, { price: "$14", year: "SOME CITIES · NOW", at: @{The price is never}, hot: true }]} /></Center>' +
+     el='<Center y={470}><PriceFlip13 at={0.05} w={760} steps={[{ price: "$5", year: "2008", at: 0.05 }, { price: "$14", year: "SOME CITIES · NOW", at: @{The song is still}+0.8, hot: true }]} /></Center>' +
         plate("NOW YOU KNOW THE TRICK", "@{But now you know the trick}", y=930, size=42, color="C6.accent")),
 dict(start="What's the most you've ever paid", dim=0.0, end_pad=5.0, sfx=[('ding:0.3', '@{Tell me in the comments}')],
      el='<Center y={440}><Words text="What\'s the most you\'ve ever paid for a Subway sandwich?" at={0.1} size={88} maxW={1500} hl={["most", "Subway"]} /></Center>' +

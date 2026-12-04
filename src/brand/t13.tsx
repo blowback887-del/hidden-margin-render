@@ -109,11 +109,11 @@ export const RevProfit: React.FC<{ at?: number; bAt: number; h?: number }> = ({ 
     const k = p(t0, t0 + 0.9, Easing.out(Easing.cubic));
     const bar = (v: number, c: string, s: string, lab: string) => (
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", width: 200 }}>
-        <div style={{ fontFamily: SERIF, fontSize: 54, color: c, opacity: p(t0 + 0.5, t0 + 0.8), marginBottom: 10 }}>{s}</div>
+        <div style={{ fontFamily: SERIF, fontSize: 66, color: c, opacity: p(t0 + 0.5, t0 + 0.8), marginBottom: 10 }}>{s}</div>
         <div style={{ width: 150, height: h, display: "flex", alignItems: "flex-end" }}>
           <div style={{ width: "100%", height: Math.max(6, (h * v) / max), background: c, borderRadius: "12px 12px 0 0", transform: `scaleY(${k})`, transformOrigin: "bottom" }} />
         </div>
-        <div style={{ fontFamily: SANS, fontWeight: 800, letterSpacing: "0.14em", fontSize: 24, color: C6.mint, marginTop: 14 }}>{lab}</div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, letterSpacing: "0.14em", fontSize: 30, color: C6.mint, marginTop: 14 }}>{lab}</div>
       </div>
     );
     return (
@@ -123,7 +123,7 @@ export const RevProfit: React.FC<{ at?: number; bAt: number; h?: number }> = ({ 
       </div>
     );
   };
-  return <div style={{ display: "flex", gap: 180 }}>{col("2023", 972, "$972M", 15.4, "$15M", at)}{col("2025", 925, "$925M", 689, "$689M", bAt)}</div>;
+  return <div style={{ display: "flex", gap: 180 }}>{col("2023", 972, "$972M", 15.4, "$15M", at)}{bAt < 900 && col("2025", 925, "$925M", 689, "$689M", bAt)}</div>;
 };
 
 /** Три колонки-итог: подпись + стрелка вверх/вниз, каждая появляется в свой момент. */
