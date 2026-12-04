@@ -1,0 +1,226 @@
+{
+ "out": "public/broll/t13",
+ "sheet": "public/research/t13-sheet.jpg",
+ "max_sec": 14,
+ "clips": [
+  {
+   "name": "01-empty-restaurant",
+   "id": 7320541,
+   "url": "https://videos.pexels.com/video-files/7320541/7320541-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "02-empty-tables",
+   "id": 12153352,
+   "url": "https://videos.pexels.com/video-files/12153352/12153352-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "03-office-night",
+   "id": 40806780,
+   "url": "https://videos.pexels.com/video-files/40806780/17435826_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "04-truck-loading",
+   "id": 6170605,
+   "url": "https://videos.pexels.com/video-files/6170605/6170605-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "05-card-payment",
+   "id": 8830802,
+   "url": "https://videos.pexels.com/video-files/8830802/8830802-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "06-phone-closeup",
+   "id": 5802035,
+   "url": "https://videos.pexels.com/video-files/5802035/5802035-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "07-man-choosing",
+   "id": 8935797,
+   "url": "https://videos.pexels.com/video-files/8935797/8935797-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "08-counting-pennies",
+   "id": 7062994,
+   "url": "https://videos.pexels.com/video-files/7062994/7062994-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "09-people-ordering",
+   "id": 3970144,
+   "url": "https://videos.pexels.com/video-files/3970144/3970144-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "10-calculator",
+   "id": 7688068,
+   "url": "https://videos.pexels.com/video-files/7688068/7688068-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "11-documents",
+   "id": 8298004,
+   "url": "https://videos.pexels.com/video-files/8298004/8298004-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "12-counting-money",
+   "id": 6326929,
+   "url": "https://videos.pexels.com/video-files/6326929/6326929-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "name": "13-stacking-bills",
+   "id": 6146720,
+   "url": "https://videos.pexels.com/video-files/6146720/6146720-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "14-stock-market",
+   "id": 8480244,
+   "url": "https://videos.pexels.com/video-files/8480244/8480244-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "15-calendar",
+   "id": 4378032,
+   "url": "https://videos.pexels.com/video-files/4378032/4378032-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "16-terminal-receipt",
+   "id": 28827282,
+   "url": "https://videos.pexels.com/video-files/28827282/12487432_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "17-phone-app",
+   "id": 5700371,
+   "url": "https://videos.pexels.com/video-files/5700371/5700371-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "18-highway-night",
+   "id": 28928755,
+   "url": "https://videos.pexels.com/video-files/28928755/12519832_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "19-closed-sign",
+   "id": 13633619,
+   "url": "https://videos.pexels.com/video-files/13633619/13633619-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "20-door-sign-turn",
+   "id": 6229611,
+   "url": "https://videos.pexels.com/video-files/6229611/6229611-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "21-vintage-super8",
+   "id": 31966139,
+   "url": "https://videos.pexels.com/video-files/31966139/13621222_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "22-wm-closed-miami22",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Closed_Subway_Downtown_Miami_FL_Sept_2022.jpg/1920px-Closed_Subway_Downtown_Miami_FL_Sept_2022.jpg",
+   "credit": "Closed Subway Downtown Miami FL Sept 2022.jpg \u2014 Phillip Pessar \u2014 CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "23-wm-closed-miami23",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Closed_Subway_Downtown_Miami_FL_July_2023.jpg/1920px-Closed_Subway_Downtown_Miami_FL_July_2023.jpg",
+   "credit": "Closed Subway Downtown Miami FL July 2023.jpg \u2014 Phillip Pessar \u2014 CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "24-wm-interior-miami",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Subway_restaurant_interior%2C_Miami_FL_Sept_2022.jpg/1920px-Subway_restaurant_interior%2C_Miami_FL_Sept_2022.jpg",
+   "credit": "Subway restaurant interior, Miami FL Sept 2022.jpg \u2014 Phillip Pessar \u2014 CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "25-wm-lowndes",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Subway_Restaurant%2C_Bemiss_Rd%2C_Lowndes_County.jpg/1920px-Subway_Restaurant%2C_Bemiss_Rd%2C_Lowndes_County.jpg",
+   "credit": "Subway Restaurant, Bemiss Rd, Lowndes County.jpg \u2014 Michael Rivera \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "26-wm-stripmall-nc",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/A_Subway_restaurant_in_a_strip_mall_in_Franklin%2C_North_Carolina%2C_United_States.jpg/1920px-A_Subway_restaurant_in_a_strip_mall_in_Franklin%2C_North_Carolina%2C_United_States.jpg",
+   "credit": "A Subway restaurant in a strip mall in Franklin, NC.jpg \u2014 Harrison Keely \u2014 CC BY 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "27-wm-hwy101",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Subway_restaurant_on_Highway_101_in_Lincoln_City%2C_Oregon.jpg/1920px-Subway_restaurant_on_Highway_101_in_Lincoln_City%2C_Oregon.jpg",
+   "credit": "Subway restaurant on Highway 101 in Lincoln City, Oregon.jpg \u2014 Rick Obst \u2014 CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "28-wm-valdosta",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Subway%2C_Baytree_Rd%2C_Valdosta.jpg/1920px-Subway%2C_Baytree_Rd%2C_Valdosta.jpg",
+   "credit": "Subway, Baytree Rd, Valdosta.jpg \u2014 Michael Rivera \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "29-wm-margolies-sign",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Subway_Restaurant_sign%2C_Meridian%2C_Idaho_LCCN2017703609.tif/lossy-page1-1920px-Subway_Restaurant_sign%2C_Meridian%2C_Idaho_LCCN2017703609.tif.jpg",
+   "credit": "Subway Restaurant sign, Meridian, Idaho (2004) \u2014 John Margolies, Library of Congress \u2014 Public domain (Wikimedia Commons)"
+  },
+  {
+   "name": "30-wm-shell-lloyd",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Shell_and_Subway%2C_Lloyd%2C_Florida.jpg/1920px-Shell_and_Subway%2C_Lloyd%2C_Florida.jpg",
+   "credit": "Shell and Subway, Lloyd, Florida.jpg \u2014 The Bushranger \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "31-wm-dollargeneral",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Dollar_General_and_Subway%2C_Sand_Hill_GA.jpg/1920px-Dollar_General_and_Subway%2C_Sand_Hill_GA.jpg",
+   "credit": "Dollar General and Subway, Sand Hill GA.jpg \u2014 John Phelan \u2014 CC BY 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "32-wm-pizzahut-subway",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Pizza_Hut-Subway%2C_Monticello%2C_Florida.jpg/1920px-Pizza_Hut-Subway%2C_Monticello%2C_Florida.jpg",
+   "credit": "Pizza Hut-Subway, Monticello, Florida.jpg \u2014 The Bushranger \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "33-wm-freehome",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Subway%2C_Free_Home_GA.jpg/1920px-Subway%2C_Free_Home_GA.jpg",
+   "credit": "Subway, Free Home GA.jpg \u2014 John Phelan \u2014 CC BY 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "34-wm-rockville",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Loehmanns_Plaza_Subway_Rockville_MD_2024-05-25_16-33-26.jpg/1920px-Loehmanns_Plaza_Subway_Rockville_MD_2024-05-25_16-33-26.jpg",
+   "credit": "Loehmanns Plaza Subway Rockville MD 2024.jpg \u2014 G. Edward Johnson \u2014 CC BY 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "35-wm-foggybottom",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Entrance_to_a_Subway_restaurant_in_Foggy_Bottom.jpg/1920px-Entrance_to_a_Subway_restaurant_in_Foggy_Bottom.jpg",
+   "credit": "Entrance to a Subway restaurant in Foggy Bottom.jpg \u2014 Ser Amantio di Nicolao \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "36-wm-footlongs",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Subway_Footlong_Signature_Sandwiches.jpg/1920px-Subway_Footlong_Signature_Sandwiches.jpg",
+   "credit": "Subway Footlong Signature Sandwiches.jpg \u2014 Provided by Subway \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "37-wm-spicy-italian",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Subway_Spicy_Italian.jpg/1920px-Subway_Spicy_Italian.jpg",
+   "credit": "Subway Spicy Italian.jpg \u2014 Arkke \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "38-wm-pessar-2014",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Subway_%2815364182535%29.jpg/1920px-Subway_%2815364182535%29.jpg",
+   "credit": "Subway (15364182535).jpg \u2014 Phillip Pessar \u2014 CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "39-wm-cross-city",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Subway%2C_Cross_City%2C_Florida.jpg/1920px-Subway%2C_Cross_City%2C_Florida.jpg",
+   "credit": "Subway, Cross City, Florida.jpg \u2014 The Bushranger \u2014 CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "name": "40-wm-street-sign-pa",
+   "photo": true,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Subway_street_sign_in_Pennsylvania.jpg/1920px-Subway_street_sign_in_Pennsylvania.jpg",
+   "credit": "Subway street sign in Pennsylvania.jpg \u2014 Quintin Soloviev \u2014 CC BY 4.0 (Wikimedia Commons)"
+  }
+ ]
+}
