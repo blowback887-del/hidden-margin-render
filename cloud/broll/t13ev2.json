@@ -1,0 +1,172 @@
+{
+ "out": "public/broll/t13ev2",
+ "sheet": "public/research/t13ev2-sheet.jpg",
+ "evidence_out": "public/evidence/t13",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "rb-profit-top",
+   "url": "https://www.restaurantbusinessonline.com/financing/subways-corporate-profit-has-taken-under-roark-capital",
+   "find": [
+    "corporate profit has taken off"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  },
+  {
+   "name": "rbl-top",
+   "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisees-say-chains-new-loyalty-program-too-aggressive",
+   "find": [
+    "too aggressive"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  },
+  {
+   "name": "rbl-suicide",
+   "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisees-say-chains-new-loyalty-program-too-aggressive",
+   "find": [
+    "financial suicide",
+    "too generous"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  },
+  {
+   "name": "rbp-top",
+   "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisee-group-asking-changes-its-latest-offer",
+   "find": [
+    "petition",
+    "more than 5,000 restaurants"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  },
+  {
+   "name": "entre",
+   "url": "https://www.entrepreneur.com/buying-a-franchise/subway-closes-729-more-stores-executives-finding-the-right-locations",
+   "find": [
+    "rightsizing",
+    "has closed 8,345"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  },
+  {
+   "name": "hustle-ftc",
+   "url": "https://thehustle.co/originals/the-rise-and-demise-of-subways-5-footlong-promotion",
+   "find": [
+    "complaint with the FTC"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  },
+  {
+   "name": "sw-bogo",
+   "url": "https://newsroom.subway.com/2026-03-30-Subway-R-Offers-BOGO-Footlongs-to-Help-Fuel-Americans-Struggling-with-Rising-Gas-Prices",
+   "find": [
+    "Redeemable at participating"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "#usercentrics-root",
+    "#usercentrics-cmp-ui",
+    "[id*=usercentrics]",
+    "#faded",
+    "[class*=modal]",
+    "[class*=Modal]"
+   ]
+  }
+ ]
+}
