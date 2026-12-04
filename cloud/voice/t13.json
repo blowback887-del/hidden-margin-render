@@ -1,0 +1,33 @@
+{
+ "episode": "t13",
+ "lang": "en",
+ "words_out": "src/videos/t13-subway-words.json",
+ "audio_out": "public/audio/t13-voiceover.mp3",
+ "pause_sec": 1.2,
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/NZrJaErv1MxX8zH83smP/yXDbWZ58DCGVrNvLkYzf/content.mp3?Expires=1796382000&KeyName=assets-cdn-key-1&Signature=nqcXi04TnotxSBSKVy7LXuqCF9U="
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/Xd3x4EQlh90amriErCWp/M9qPpD5Z4qOMndKp8kuH/content.mp3?Expires=1796385600&KeyName=assets-cdn-key-1&Signature=qruk5rDrlWwEaHJLkhjjX1KC00w="
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/jfqjorWqvPuTo6edW12K/KxAht0AaamJmSHGxAzdB/content.mp3?Expires=1796385600&KeyName=assets-cdn-key-1&Signature=DvmkKQHWEzs2d6BH_O5YYBsbJ0w="
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/xymRanETBISTtLWVUk3S/1IZByIK9Bwl47z0OYa68/content.mp3?Expires=1796385600&KeyName=assets-cdn-key-1&Signature=SLSsNv5gOeRO9A9V2kJaD-StiKQ="
+  },
+  {
+   "part": 5,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/26tG1X0qVq8YpQFBoQhe/Cw4r7mbL2YtYW66P1RrB/content.mp3?Expires=1796385600&KeyName=assets-cdn-key-1&Signature=nnNiDdfCz2IsAVmRC8dNWAs03Z8="
+  },
+  {
+   "part": 6,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/kJ9u6SqU5XS3bgzPqdgH/f7VI0NXM60JHeO08al40/content.mp3?Expires=1796385600&KeyName=assets-cdn-key-1&Signature=L--ZO3cTA-y2GMFIMckQeildK-4="
+  }
+ ]
+}
