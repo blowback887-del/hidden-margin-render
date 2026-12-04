@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.ktvu.com/news/subway-scraps-its-free-sandwich-perk-just-months-after-relaunch",
+ "host": "ktvu.com",
+ "frame": "screen",
+ "finds": {
+  "quickest reversal": [
+   772,
+   638,
+   294,
+   48
+  ],
+  "Loyalty works both ways": [
+   1134,
+   1366,
+   430,
+   48
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.entrepreneur.com/buying-a-franchise/subway-closes-729-more-stores-executives-finding-the-right-locations",
+ "host": "entrepreneur.com",
+ "frame": "screen",
+ "finds": {
+  "729 More Stores": [
+   260,
+   496,
+   1344,
+   224
+  ]
+ }
+}

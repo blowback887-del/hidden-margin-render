@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.fox5dc.com/news/subway-closes-locations-2025",
+ "host": "fox5dc.com",
+ "frame": "screen",
+ "finds": {
+  "opened 499 locations": [
+   592,
+   638,
+   364,
+   48
+  ]
+ }
+}

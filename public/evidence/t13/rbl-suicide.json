@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.restaurantbusinessonline.com/financing/subway-franchisees-say-chains-new-loyalty-program-too-aggressive",
+ "host": "restaurantbusinessonline.com",
+ "frame": "screen",
+ "finds": {
+  "financial suicide": [
+   1490,
+   551,
+   274,
+   42
+  ],
+  "too generous": [
+   1396,
+   1491,
+   120,
+   24
+  ]
+ }
+}

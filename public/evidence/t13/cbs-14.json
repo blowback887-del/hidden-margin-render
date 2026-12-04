@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cbsnews.com/news/subway-footlong-sandwich-deal/",
+ "host": "cbsnews.com",
+ "frame": "screen",
+ "finds": {
+  "$14": [
+   1199,
+   658,
+   64,
+   52
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.ktvu.com/news/subway-scraps-its-free-sandwich-perk-just-months-after-relaunch",
+ "host": "ktvu.com",
+ "frame": "screen",
+ "finds": {
+  "$2 reward for every 400 points": [
+   976,
+   598,
+   530,
+   48
+  ]
+ }
+}

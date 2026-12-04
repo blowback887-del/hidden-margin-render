@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.nrn.com/quick-service/roark-capital-completes-its-purchase-of-subway",
+ "host": "nrn.com",
+ "frame": "screen",
+ "finds": {
+  "Roark Capital": [
+   404,
+   598,
+   437,
+   88
+  ]
+ }
+}

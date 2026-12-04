@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://finance.yahoo.com/economy/policy/articles/subway-launches-first-ever-value-154926906.html",
+ "host": "finance.yahoo.com",
+ "frame": "screen",
+ "finds": {
+  "under $5": [
+   860,
+   666,
+   272,
+   76
+  ]
+ }
+}
