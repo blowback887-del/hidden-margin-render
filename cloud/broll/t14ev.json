@@ -1,0 +1,458 @@
+{
+ "out": "public/broll/t14ev",
+ "sheet": "public/research/t14ev-sheet.jpg",
+ "evidence_out": "public/evidence/t14",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "tibus-cover",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmb.1377891/gov.uscourts.flmb.1377891.6.0.pdf",
+   "page": 1,
+   "find": [
+    "DECLARATION OF JONATHAN TIBUS"
+   ]
+  },
+  {
+   "name": "tibus-leases",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmb.1377891/gov.uscourts.flmb.1377891.6.0.pdf",
+   "page": 15,
+   "find": [
+    "priced above market rates"
+   ]
+  },
+  {
+   "name": "tibus-ues",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmb.1377891/gov.uscourts.flmb.1377891.6.0.pdf",
+   "page": 16,
+   "find": [
+    "significant pushback"
+   ]
+  },
+  {
+   "name": "tibus-quality",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.flmb.1377891/gov.uscourts.flmb.1377891.6.0.pdf",
+   "page": 17,
+   "find": [
+    "quality review"
+   ]
+  },
+  {
+   "name": "nbc-top",
+   "url": "https://www.nbcnews.com/business/consumer/private-equity-rolled-red-lobster-rcna153397",
+   "find": [
+    "Red Lobster"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "nbc-land",
+   "url": "https://www.nbcnews.com/business/consumer/private-equity-rolled-red-lobster-rcna153397",
+   "find": [
+    "$1.5 billion"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "nbc-brand",
+   "url": "https://www.nbcnews.com/business/consumer/private-equity-rolled-red-lobster-rcna153397",
+   "find": [
+    "exceptionally strong brand"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "nbc-rent",
+   "url": "https://www.nbcnews.com/business/consumer/private-equity-rolled-red-lobster-rcna153397",
+   "find": [
+    "$200 million"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-top",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "Endless Shrimp"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-guests",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "4,000 people"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-magic",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "magic number"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-price",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "$4.83 per pound"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-32m",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "$32 million"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-33m",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "under $33 million"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-wages",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "$16.7 million"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-gaston",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "Pete Gaston"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f26-2499",
+   "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+   "find": [
+    "$24.99"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "f24-cfo",
+   "url": "https://fortune.com/2024/05/21/red-lobster-unlimited-shrimp-fiasco-bankruptcy/",
+   "find": [
+    "don't earn a lot of money"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "co-winner",
+   "url": "https://www.clickorlando.com/news/local/2024/05/13/winner-takes-all-company-auctioning-off-entire-contents-of-closed-red-lobster-restaurants/",
+   "find": [
+    "WINNER TAKES ALL"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "npr-thousand",
+   "url": "https://www.npr.org/transcripts/1252426352",
+   "find": [
+    "several thousand dollars"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "wt-chance",
+   "url": "https://www.washingtontimes.com/news/2026/may/19/red-lobsters-longest-running-location-shut-doors-sunday-56-years/",
+   "find": [
+    "give us a chance"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "abc7-timessq",
+   "url": "https://abc7ny.com/post/red-lobster-times-square-close-june-14-due-significant-building-construction-impacts/19196258/",
+   "find": [
+    "Times Square"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "nrn-484",
+   "url": "https://www.nrn.com/casual-dining/red-lobster-closes-more-restaurants-in-right-sizing-effort",
+   "find": [
+    "484"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "fox5-damaged",
+   "url": "https://www.fox5dc.com/news/red-lobster-considering-more-restaurant-closures-ceo-says",
+   "find": [
+    "damaged brand"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "sd-sign",
+   "url": "https://www.yahoo.com/finance/news/san-diego-red-lobster-location-145305469.html",
+   "find": [
+    "This location is closed"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  },
+  {
+   "name": "bi-auction",
+   "url": "https://www.businessinsider.nl/red-lobster-superfans-desperately-want-a-piece-of-the-bankrupt-chain/",
+   "find": [
+    "winner takes all"
+   ],
+   "hide": [
+    "#onetrust-banner-sdk",
+    "#onetrust-consent-sdk",
+    "body [class*=cookie]",
+    "[id*=google_ads]",
+    "[class*=ad-slot]",
+    "[class*=AdSlot]",
+    ".ad-container",
+    ".vendor-unit",
+    "[class*=newsletter]",
+    "[class*=Newsletter]"
+   ]
+  }
+ ]
+}
