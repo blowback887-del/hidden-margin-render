@@ -1,0 +1,72 @@
+{
+ "out": "public/broll/t14",
+ "sheet": "public/research/t14-sheet.jpg",
+ "max_sec": 14,
+ "clips": [
+  {
+   "name": "01-s-sold-sign",
+   "id": 8471103,
+   "url": "https://videos.pexels.com/video-files/8471103/8471103-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "02-s-grandma-porch",
+   "id": 40725171,
+   "url": "https://videos.pexels.com/video-files/40725171/17396264_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "03-s-keys",
+   "id": 8482325,
+   "url": "https://videos.pexels.com/video-files/8482325/8482325-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "04-s-signing",
+   "id": 8814718,
+   "url": "https://videos.pexels.com/video-files/8814718/8814718-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "05-s-nyse",
+   "id": 4319342,
+   "url": "https://videos.pexels.com/video-files/4319342/4319342-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "06-s-wallst",
+   "id": 37558975,
+   "url": "https://videos.pexels.com/video-files/37558975/15915251_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "07-s-fryer",
+   "id": 2076483,
+   "url": "https://videos.pexels.com/video-files/2076483/2076483-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "08-s-lobster-tank",
+   "id": 3765075,
+   "url": "https://videos.pexels.com/video-files/3765075/3765075-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "09-s-surf-turf",
+   "id": 19049694,
+   "url": "https://videos.pexels.com/video-files/19049694/19049694-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "10-s-waiter",
+   "id": 5820011,
+   "url": "https://videos.pexels.com/video-files/5820011/5820011-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "11-s-birthday",
+   "id": 6305187,
+   "url": "https://videos.pexels.com/video-files/6305187/6305187-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "12-s-counting-money",
+   "id": 6326929,
+   "url": "https://videos.pexels.com/video-files/6326929/6326929-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "name": "13-s-office-night",
+   "id": 40806780,
+   "url": "https://videos.pexels.com/video-files/40806780/17435826_1920_1080_30fps.mp4"
+  }
+ ]
+}

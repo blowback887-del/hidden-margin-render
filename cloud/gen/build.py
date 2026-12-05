@@ -59,14 +59,35 @@ def find(ph, frm=0):
         if N[i:i + len(q)] == q: return i
     raise SystemExit(f"phrase not found: {ph!r} from token {frm} ({' '.join(N[frm:frm+8])} …)")
 
+# ---------- вставки живых кусков со звуком (T14): голос раздвигается, в паузу ставится сцена live ----------
+#   EP["inserts"] = [dict(before="фраза, перед которой пауза", dur=секунды)]; сцена dict(live=номер вставки с 0, el=...)
+INS = []
+for q in EP.get("inserts", []):
+    i = find(q["before"])
+    c = round((TOK[i - 1]["e"] + TOK[i]["s"]) / 2, 2) if i else 0.0
+    INS.append(dict(cut=c, dur=q["dur"]))
+INS.sort(key=lambda x: x["cut"])
+shift = 0.0
+for q in INS:
+    q["at"] = round(q["cut"] + shift, 2); shift += q["dur"]
+def vshift(v):
+    return v + sum(q["dur"] for q in INS if v >= q["cut"])
+for t in TOK: t["s"] = round(vshift(t["s"]), 2); t["e"] = round(vshift(t["e"]), 2)
+VSEG = []  # (voice_from, voice_to, video_from)
+prev = 0.0
+for q in INS:
+    VSEG.append((prev, q["cut"], round(vshift(prev), 2))); prev = q["cut"]
+VSEG.append((prev, None, round(vshift(prev), 2)))
+
 # ---------- build ----------
 cfg = json.load(open(f"{R}/{EP['broll']}"))
 clips = {i + 1: c["name"] for i, c in enumerate(cfg["clips"])}
 lens = EP.get("lens", {})
 starts = []; idx_ = 0
 for sc in S:
+    if "live" in sc: starts.append(idx_); continue  # live-сцена: слов нет, фразы ищутся с того же места
     i = find(sc["start"], idx_); starts.append(i); idx_ = i + 1
-times = [0.0] + [round(TOK[i]["s"] - 0.1 - S[k + 1].get("lead", 0), 2) for k, i in enumerate(starts[1:])]  # lead: сцена начинается раньше слова (карточка главы в паузе)
+times = [0.0] + [(INS[S[k + 1]["live"]]["at"] if "live" in S[k + 1] else round(TOK[i]["s"] - 0.1 - S[k + 1].get("lead", 0), 2)) for k, i in enumerate(starts[1:])]  # lead: сцена начинается раньше слова (карточка главы в паузе)
 END = TOK[-1]["e"]
 ends = times[1:] + [round(END + S[-1].get("end_pad", 6.0), 2)]
 if pilot:
@@ -77,7 +98,7 @@ for k, sc in enumerate(S):
     t0, t1 = times[k], ends[k]; dur = round(t1 - t0, 2)
     def rep(m):
         i = find(m.group(1), starts[k])
-        if k + 1 < len(starts) and i >= starts[k + 1]: raise SystemExit(f"phrase {m.group(1)!r} beyond scene {k+1} ({sc['start']})")
+        if k + 1 < len(starts) and i >= starts[k + 1] and "live" not in S[k + 1] and "live" not in sc: raise SystemExit(f"phrase {m.group(1)!r} beyond scene {k+1} ({sc['start']})")
         return str(max(0.05, round(TOK[i]["s"] - t0 - 0.08, 2)))
     el = re.sub(r"@\{([^}]+)\}", rep, sc.get("el", "")).replace("{DUR}", "{%s}" % dur)
     for name, expr in sc.get("sfx", []):
@@ -123,8 +144,12 @@ setClips(CLIP_FN);
 type Beat = {{ from: number; to: number; tag?: [number, string, boolean]; hard?: boolean; cut?: boolean; back: React.ReactNode; el: React.ReactNode }};
 const BEATS: Beat[] = [
 '''
+vaud = "\n".join(
+    f'      <Sequence from={{{round(v0f*30)}}}><Audio src={{staticFile("{EP["audio"]}")}} startFrom={{{round(a*30)}}}' + (f' endAt={{{round(b*30)}}}' if b is not None else '') + f' volume={{{EP.get("voice_vol", 1)}}} /></Sequence>'
+    for a, b, v0f in VSEG)
+duck = " * ".join(f'(1 - 0.85 * interpolate(f + {{F}}, [{round(q["at"]*30)-10}, {round(q["at"]*30)+5}, {round((q["at"]+q["dur"])*30)-5}, {round((q["at"]+q["dur"])*30)+10}], [0, 1, 1, 0], {{ extrapolateLeft: "clamp", extrapolateRight: "clamp" }}))' for q in INS) or "1"
 mus = "\n".join(
-    f'      <Sequence from={{{round(m["from"]*30)}}} durationInFrames={{{round((min(m["to"], dur_total)-m["from"])*30)}}}><Audio src={{staticFile("{m["file"]}")}} volume={{(f) => {m.get("vol", 0.12)} * interpolate(f, [0, 30, {round((min(m["to"], dur_total)-m["from"])*30)-30}, {round((min(m["to"], dur_total)-m["from"])*30)}], [0, 1, 1, 0], {{ extrapolateLeft: "clamp", extrapolateRight: "clamp" }})}} /></Sequence>'
+    f'      <Sequence from={{{round(m["from"]*30)}}} durationInFrames={{{round((min(m["to"], dur_total)-m["from"])*30)}}}><Audio src={{staticFile("{m["file"]}")}} volume={{(f) => {duck.replace("{F}", str(round(m["from"]*30)))} * {m.get("vol", 0.12)} * interpolate(f, [0, 30, {round((min(m["to"], dur_total)-m["from"])*30)-30}, {round((min(m["to"], dur_total)-m["from"])*30)}], [0, 1, 1, 0], {{ extrapolateLeft: "clamp", extrapolateRight: "clamp" }})}} /></Sequence>'
     for m in music if m["from"] < dur_total)
 body = hdr + "\n".join(beats) + f'''
 ];
@@ -138,7 +163,7 @@ export const {comp}: React.FC = () => {{
   return (
     <AbsoluteFill translate="no" className="notranslate" style={{{{ backgroundColor: C6.bgDeep }}}}>
       <Bg6 />
-      <Audio src={{staticFile("{EP["audio"]}")}} volume={{{EP.get("voice_vol", 1)}}} />
+{vaud}
 {mus}
       {{SFX.map(([t, n, v], i) => (
         <Sequence key={{"s" + i}} from={{Math.round(t * fps)}} durationInFrames={{120}}><Audio src={{staticFile(`sfx/${{n}}.wav`)}} volume={{v}} /></Sequence>
@@ -168,6 +193,7 @@ for mod in EP.get("brand", []):
     use = [n for n in exp if re.search(r"<" + n + r"[\s/>]", rest)]
     if use: body = body.replace(' } from "../brand/hm6";', ' } from "../brand/hm6";\nimport { ' + ", ".join(use) + f' }} from "../brand/{mod}";', 1)
 if not mus: body = body.replace("useVideoConfig, interpolate }", "useVideoConfig }")
+if INS: print("inserts:", [(q["at"], q["dur"]) for q in INS])
 out = f"{R}/src/videos/{comp}.tsx"
 open(out, "w").write(body)
 durs = [round(ends[k] - times[k], 1) for k in range(len(S))]
