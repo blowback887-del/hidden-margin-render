@@ -1,0 +1,40 @@
+{
+ "episode": "t14",
+ "lang": "en",
+ "words_out": "src/videos/t14-redlobster-words.json",
+ "audio_out": "public/audio/t14-voiceover.mp3",
+ "pause_sec": 1.2,
+ "note": "parts are split at live clips (with sound): part1 | LIVE Garcia | part2 | LIVE Naomi | part3 | LIVE endless shrimp TikTok | part4 | LIVE Boguski | part5 | LIVE Southerland | part6",
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/iDwPFYBxzbwSqcyEfKak/dBMmvSIy8a55oiUZ3dVl/content.mp3?Expires=1796468400&KeyName=assets-cdn-key-1&Signature=M9D5lM9HnuRCLGJ_-nKlmk2iHGA=",
+   "tempo": 0.97
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/yLMs08JHNMcC5pqsYULu/jrubTToecgiA3tbb54mO/content.mp3?Expires=1796468400&KeyName=assets-cdn-key-1&Signature=91oCUYLIrAkgAR9AI6tfVq0iMmo=",
+   "tempo": 0.9
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/G2MMJp6OP4CPi4xEv4rP/QdcsCWiJdK2LrlmxHXZr/content.mp3?Expires=1796468400&KeyName=assets-cdn-key-1&Signature=IyqoWVnb1IyDIo5Aio3_hQJu0Rw=",
+   "tempo": 0.92
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/hrchr9tWk1XyOiKQ9kYy/SoopKDWOhC8Xy4G0jGl4/content.mp3?Expires=1796468400&KeyName=assets-cdn-key-1&Signature=UPnr9T2yGbNUgELzlgdDiISBQ48=",
+   "tempo": 0.88
+  },
+  {
+   "part": 5,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/rSt93YEpVH1aYEhrQ2mS/53TTcjZEvwLnMdad0dB3/content.mp3?Expires=1796468400&KeyName=assets-cdn-key-1&Signature=FuITiok2nUN7dQKbnqY-g3q4f_0=",
+   "tempo": 0.88
+  },
+  {
+   "part": 6,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/rGZlEkJAxmnX6X43LQh8/AohcsO3YTDpA23c5tLYl/content.mp3?Expires=1796468400&KeyName=assets-cdn-key-1&Signature=sEUB5FueMsXIy9Sd55XhwFsqFtI=",
+   "tempo": 0.9
+  }
+ ]
+}

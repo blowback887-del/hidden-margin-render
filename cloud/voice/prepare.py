@@ -18,9 +18,11 @@ for p in cfg["parts"]:
     run(["curl", "-sSfL", "-o", raw, p["url"]])
     wav = f"work/p{p['part']}.wav"
     # trim leading/trailing silence of each take so pauses are exactly pause_sec
+    # optional per-part "tempo" (e.g. 0.9): slows speech without changing pitch (atempo)
+    tempo = f",atempo={p['tempo']}" if p.get("tempo") else ""
     run(["ffmpeg", "-y", "-i", raw, "-af",
          "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,"
-         "areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse",
+         "areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse" + tempo,
          "-ar", "48000", "-ac", "1", wav])
     parts.append(wav)
 
