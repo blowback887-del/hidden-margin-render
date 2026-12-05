@@ -45,7 +45,7 @@ export const LiveClip: React.FC<{ file: string; from: number; dur: number; vol?:
           {role && <div style={{ background: "rgba(4,32,42,.88)", color: C6.ink, fontFamily: SANS, fontWeight: 600, fontSize: 26, letterSpacing: "0.06em", padding: "8px 22px", borderRadius: 8, alignSelf: "flex-start" }}>{role}</div>}
         </div>
       )}
-      {src && <div style={{ position: "absolute", right: 80, bottom: 46, opacity: 0.85 * k, fontFamily: SANS, fontWeight: 600, fontSize: 19, letterSpacing: "0.18em", color: "rgba(247,244,236,.7)", textTransform: "uppercase", textShadow: "0 2px 8px rgba(0,0,0,.8)" }}>{src}</div>}
+      {src && <div style={{ position: "absolute", right: 80, top: 50, opacity: 0.85 * k, fontFamily: SANS, fontWeight: 600, fontSize: 19, letterSpacing: "0.18em", color: "rgba(247,244,236,.7)", textTransform: "uppercase", textShadow: "0 2px 8px rgba(0,0,0,.8)" }}>{src}</div>}
     </AbsoluteFill>
   );
 };

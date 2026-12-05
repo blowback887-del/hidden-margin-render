@@ -67,6 +67,426 @@
    "name": "13-s-office-night",
    "id": 40806780,
    "url": "https://videos.pexels.com/video-files/40806780/17435826_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "14-live-sign-pole",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 18.2+2.8s"
+  },
+  {
+   "name": "15-live-door-closed",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 23.85+5.13s"
+  },
+  {
+   "name": "16-live-sign-close",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 54.2+2.8s"
+  },
+  {
+   "name": "17-live-lockbox",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 58.0+3.4s"
+  },
+  {
+   "name": "18-live-maps-closed",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 66.6+4.6s"
+  },
+  {
+   "name": "19-live-dennys",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 73.2+4.2s"
+  },
+  {
+   "name": "20-live-roof-sign",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 90.2+3.5s"
+  },
+  {
+   "name": "21-live-dumpster-ny",
+   "local": true,
+   "credit": "WKBW 7 News Buffalo, YouTube t14-01-wkbw-garcia 47.9+2.5s"
+  },
+  {
+   "name": "22-live-wisn-dumpster",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 0.25+1.37s"
+  },
+  {
+   "name": "23-live-wisn-ext",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 27.2+2.8s"
+  },
+  {
+   "name": "24-live-wisn-sign",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 30.25+1.93s"
+  },
+  {
+   "name": "25-live-wisn-doors",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 33.25+1.53s"
+  },
+  {
+   "name": "26-live-wisn-letters",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 37.15+1.9s"
+  },
+  {
+   "name": "27-live-wisn-laptop",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 40.05+4.2s"
+  },
+  {
+   "name": "28-live-wisn-lots",
+   "local": true,
+   "credit": "WISN 12 News, YouTube t14-04-wisn-auction 54.25+5.23s"
+  },
+  {
+   "name": "29-live-wgrz-ext",
+   "local": true,
+   "credit": "WGRZ-TV, YouTube t14-07-wgrz-buffalo 0.25+2.1s"
+  },
+  {
+   "name": "30-live-wgrz-sign",
+   "local": true,
+   "credit": "WGRZ-TV, YouTube t14-07-wgrz-buffalo 6.25+1.91s"
+  },
+  {
+   "name": "31-live-wgrz-truck",
+   "local": true,
+   "credit": "WGRZ-TV, YouTube t14-07-wgrz-buffalo 12.2+2.0s"
+  },
+  {
+   "name": "32-live-wgrz-decor",
+   "local": true,
+   "credit": "WGRZ-TV, YouTube t14-07-wgrz-buffalo 18.2+4.5s"
+  },
+  {
+   "name": "33-live-kwwl-ext",
+   "local": true,
+   "credit": "KWWL 7, YouTube t14-09-kwwl-auction 15.2+2.8s"
+  },
+  {
+   "name": "34-live-kwwl-logo",
+   "local": true,
+   "credit": "KWWL 7, YouTube t14-09-kwwl-auction 22.0+2.0s"
+  },
+  {
+   "name": "35-live-kwwl-doors",
+   "local": true,
+   "credit": "KWWL 7, YouTube t14-09-kwwl-auction 24.6+3.0s"
+  },
+  {
+   "name": "36-live-ad77-ext",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-10-ad-1977 0.2+2.6s"
+  },
+  {
+   "name": "37-live-ad77-inside",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-10-ad-1977 3.2+2.6s"
+  },
+  {
+   "name": "38-live-ad77-family",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-10-ad-1977 6.2+2.6s"
+  },
+  {
+   "name": "39-live-ad77-kid",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-10-ad-1977 9.2+2.6s"
+  },
+  {
+   "name": "40-live-ad77-food",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-10-ad-1977 12.2+2.0s"
+  },
+  {
+   "name": "41-live-ad77-end",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-10-ad-1977 21.5+4.5s"
+  },
+  {
+   "name": "42-live-ad77b-oldman",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-11-ad-1977b 0.3+2.6s"
+  },
+  {
+   "name": "43-live-ad77b-family",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-11-ad-1977b 3.2+2.6s"
+  },
+  {
+   "name": "44-live-ad77b-kid",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-11-ad-1977b 6.25+1.54s"
+  },
+  {
+   "name": "45-live-ad77b-man",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-11-ad-1977b 15.2+2.6s"
+  },
+  {
+   "name": "46-live-ad77b-woman",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-11-ad-1977b 18.2+2.6s"
+  },
+  {
+   "name": "47-live-ad77b-logo",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1977, YouTube t14-11-ad-1977b 21.5+4.5s"
+  },
+  {
+   "name": "48-live-ad79-food",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1979, YouTube t14-12-ad-1979 6.2+4.6s"
+  },
+  {
+   "name": "49-live-ad79-plate",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1979, YouTube t14-12-ad-1979 15.25+2.98s"
+  },
+  {
+   "name": "50-live-ad79-end",
+   "local": true,
+   "credit": "Red Lobster TV ad, 1979, YouTube t14-12-ad-1979 26.3+4.0s"
+  },
+  {
+   "name": "51-live-lk-arch1",
+   "local": true,
+   "credit": "10 Tampa Bay News, YouTube t14-13-lakeland-1968 32.0+2.0s"
+  },
+  {
+   "name": "52-live-lk-founders",
+   "local": true,
+   "credit": "10 Tampa Bay News, YouTube t14-13-lakeland-1968 45.0+2.6s"
+  },
+  {
+   "name": "53-live-lk-arch2",
+   "local": true,
+   "credit": "10 Tampa Bay News, YouTube t14-13-lakeland-1968 60.2+3.4s"
+  },
+  {
+   "name": "54-live-lk-sign",
+   "local": true,
+   "credit": "10 Tampa Bay News, YouTube t14-13-lakeland-1968 56.25+1.89s"
+  },
+  {
+   "name": "55-live-tk-aerial",
+   "local": true,
+   "credit": "10 Tampa Bay News, YouTube t14-14-lakeland-tackle 112.25+1.95s"
+  },
+  {
+   "name": "56-live-ad23-20",
+   "local": true,
+   "credit": "Red Lobster TV ad, 2023, YouTube t14-15-ad-endless-2023 10.4+1.8s"
+  },
+  {
+   "name": "57-live-ad23-end",
+   "local": true,
+   "credit": "Red Lobster TV ad, 2023, YouTube t14-15-ad-endless-2023 12.0+2.8s"
+  },
+  {
+   "name": "58-live-adbd-title",
+   "local": true,
+   "credit": "Red Lobster TV ad, YouTube t14-16-ad-endless-bigdeal 2.49+1.46s"
+  },
+  {
+   "name": "59-live-adbd-shrimp",
+   "local": true,
+   "credit": "Red Lobster TV ad, YouTube t14-16-ad-endless-bigdeal 4.0+5.0s"
+  },
+  {
+   "name": "60-live-ad26-title",
+   "local": true,
+   "credit": "Red Lobster TV ad, 2026, YouTube t14-17-ad-endless-2026 0.0+2.0s"
+  },
+  {
+   "name": "61-live-ad26-gimme",
+   "local": true,
+   "credit": "Red Lobster TV ad, 2026, YouTube t14-17-ad-endless-2026 3.8+1.4s"
+  },
+  {
+   "name": "62-live-adsf-back",
+   "local": true,
+   "credit": "Red Lobster ad, 2026, YouTube t14-18-ad-shrimpfinite 6.0+3.5s"
+  },
+  {
+   "name": "63-live-adsf-fried",
+   "local": true,
+   "credit": "Red Lobster ad, 2026, YouTube t14-18-ad-shrimpfinite 10.0+2.0s"
+  },
+  {
+   "name": "64-live-wsj-ext",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 130.55+3.78s"
+  },
+  {
+   "name": "65-live-wsj-hiring",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 177.0+3.0s"
+  },
+  {
+   "name": "66-live-wsj-timessq",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 212.05+2.41s"
+  },
+  {
+   "name": "67-live-wsj-thaiceo",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 248.25+4.74s"
+  },
+  {
+   "name": "68-live-wsj-factory",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 322.25+3.15s"
+  },
+  {
+   "name": "69-live-wsj-fryer",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 354.5+3.5s"
+  },
+  {
+   "name": "70-live-wsj-ues",
+   "local": true,
+   "credit": "The Wall Street Journal, YouTube t14-19-wsj-hemorrhaging 104.25+4.98s"
+  },
+  {
+   "name": "71-live-cnn-ext",
+   "local": true,
+   "credit": "CNN, YouTube t14-20-cnn-ceo 0.25+3.04s"
+  },
+  {
+   "name": "72-live-cnn-ceo-walk",
+   "local": true,
+   "credit": "CNN, YouTube t14-20-cnn-ceo 22.66+3.49s"
+  },
+  {
+   "name": "73-live-cnn-kitchen",
+   "local": true,
+   "credit": "CNN, YouTube t14-20-cnn-ceo 30.66+2.69s"
+  },
+  {
+   "name": "74-live-cnn-surfturf",
+   "local": true,
+   "credit": "CNN, YouTube t14-20-cnn-ceo 45.01+1.94s"
+  },
+  {
+   "name": "75-live-cnn-seafood",
+   "local": true,
+   "credit": "CNN, YouTube t14-20-cnn-ceo 52.6+3.55s"
+  },
+  {
+   "name": "76-live-cnn-ceo",
+   "local": true,
+   "credit": "CNN, YouTube t14-20-cnn-ceo 80.51+3.45s"
+  },
+  {
+   "name": "77-live-fox31-ext",
+   "local": true,
+   "credit": "FOX31 Denver, YouTube t14-03-fox31-boguski 32.5+3.0s"
+  },
+  {
+   "name": "78-live-fox31-ext2",
+   "local": true,
+   "credit": "FOX31 Denver, YouTube t14-03-fox31-boguski 50.25+3.79s"
+  },
+  {
+   "name": "79-live-fox31-hours",
+   "local": true,
+   "credit": "FOX31 Denver, YouTube t14-03-fox31-boguski 80.25+2.95s"
+  },
+  {
+   "name": "80-live-fox31-sign",
+   "local": true,
+   "credit": "FOX31 Denver, YouTube t14-03-fox31-boguski 90.74+3.41s"
+  },
+  {
+   "name": "81-live-ie-plates",
+   "local": true,
+   "credit": "Inside Edition, YouTube t14-21-inside-edition 21.5+6.0s"
+  },
+  {
+   "name": "82-live-ie-tsq",
+   "local": true,
+   "credit": "Inside Edition, YouTube t14-21-inside-edition 66.2+6.0s"
+  },
+  {
+   "name": "83-live-ie-reporter",
+   "local": true,
+   "credit": "Inside Edition, YouTube t14-21-inside-edition 72.2+6.0s"
+  },
+  {
+   "name": "84-live-yacht-ext",
+   "local": true,
+   "credit": "sir yacht (YouTube), YouTube t14-22-siryacht 36.25+1.74s"
+  },
+  {
+   "name": "85-live-yacht-menu",
+   "local": true,
+   "credit": "sir yacht (YouTube), YouTube t14-22-siryacht 54.2+3.5s"
+  },
+  {
+   "name": "86-live-yacht-eat",
+   "local": true,
+   "credit": "sir yacht (YouTube), YouTube t14-22-siryacht 90.25+1.89s"
+  },
+  {
+   "name": "87-live-yacht-shrimp",
+   "local": true,
+   "credit": "sir yacht (YouTube), YouTube t14-22-siryacht 108.25+2.54s"
+  },
+  {
+   "name": "88-live-stonie-eat",
+   "local": true,
+   "credit": "Matt Stonie (YouTube), YouTube t14-23-stonie 126.2+3.0s"
+  },
+  {
+   "name": "89-live-tsq-cbs-door",
+   "local": true,
+   "credit": "CBS New York, YouTube t14-24-cbs-timessq 6.2+2.6s"
+  },
+  {
+   "name": "90-live-tsq-cbs-sign",
+   "local": true,
+   "credit": "CBS New York, YouTube t14-24-cbs-timessq 12.2+2.8s"
+  },
+  {
+   "name": "91-live-tsq-cbs-sign2",
+   "local": true,
+   "credit": "CBS New York, YouTube t14-24-cbs-timessq 18.2+2.8s"
+  },
+  {
+   "name": "92-live-tsq-cbs-ext",
+   "local": true,
+   "credit": "CBS New York, YouTube t14-24-cbs-timessq 22.07+3.08s"
+  },
+  {
+   "name": "93-live-tsq-abc-ext",
+   "local": true,
+   "credit": "ABC7 New York, YouTube t14-25-abc7-timessq 6.49+5.66s"
+  },
+  {
+   "name": "94-live-tsq-abc-close",
+   "local": true,
+   "credit": "ABC7 New York, YouTube t14-25-abc7-timessq 15.2+4.0s"
+  },
+  {
+   "name": "95-live-col-notice",
+   "local": true,
+   "credit": "WTVM News Leader 9, YouTube t14-26-wtvm-columbus 3.2+3.0s"
+  },
+  {
+   "name": "96-live-col-doors",
+   "local": true,
+   "credit": "WTVM News Leader 9, YouTube t14-26-wtvm-columbus 9.73+2.42s"
+  },
+  {
+   "name": "97-live-col-ext",
+   "local": true,
+   "credit": "WTVM News Leader 9, YouTube t14-26-wtvm-columbus 18.2+4.0s"
   }
  ]
 }

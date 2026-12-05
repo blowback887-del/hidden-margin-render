@@ -88,6 +88,8 @@ for sc in S:
     if "live" in sc: starts.append(idx_); continue  # live-сцена: слов нет, фразы ищутся с того же места
     i = find(sc["start"], idx_); starts.append(i); idx_ = i + 1
 times = [0.0] + [(INS[S[k + 1]["live"]]["at"] if "live" in S[k + 1] else round(TOK[i]["s"] - 0.1 - S[k + 1].get("lead", 0), 2)) for k, i in enumerate(starts[1:])]  # lead: сцена начинается раньше слова (карточка главы в паузе)
+for k in range(1, len(S)):  # сцена после live начинается сразу, как кончился живой кусок (без чёрной щели)
+    if "live" in S[k - 1] and "live" not in S[k]: times[k] = round(INS[S[k - 1]["live"]]["at"] + INS[S[k - 1]["live"]]["dur"], 2)
 END = TOK[-1]["e"]
 ends = times[1:] + [round(END + S[-1].get("end_pad", 6.0), 2)]
 if pilot:
@@ -109,8 +111,10 @@ for k, sc in enumerate(S):
         used.append(sc["stock"])
         cutp = " cut" if EP.get("hard_cuts") else ""
         back = f'<Stock6{cutp} n={{{sc["stock"]}}} dur={{{dur}}} dim={{{sc.get("dim", 0)}}} graphics={{{"false" if sc.get("clean") else "true"}}}{" sepia" if (sc.get("sepia") or sc.get("archive")) else ""} />'
-        if sc.get("alt"):
-            n2, ph = sc["alt"]; used.append(n2)
+        alts = sc.get("alt") or []
+        if alts and not isinstance(alts, list): alts = [alts]  # alt=(N, "фраза") или список таких пар — несколько смен кадра в сцене
+        for n2, ph in alts:
+            used.append(n2)
             t2 = float(rep(re.match(r"(.*)", ph))) if not isinstance(ph, (int, float)) else ph
             back += f'\n<Stock6{cutp} n={{{n2}}} from={{{t2}}} dur={{{dur}}} dim={{{sc.get("dim", 0)}}} graphics={{{"false" if sc.get("clean") else "true"}}}{" sepia" if (sc.get("sepia") or sc.get("archive")) else ""} />'
         if sc.get("sepia") or sc.get("archive"): back += "\n<ArchiveFx />"
@@ -122,7 +126,7 @@ for k, sc in enumerate(S):
 
 dur_total = ends[-1]
 if EP.get("music_at"):  # музыка по главам: трек начинается с первой сцены главы, соседние перекрываются на 0.6 с
-    st_ = [times[[k for k in range(len(S)) if S[k]["start"] == ph][0]] for ph, _, _ in EP["music_at"] if any(sc["start"] == ph for sc in S)]
+    st_ = [times[[k for k in range(len(S)) if S[k].get("start") == ph][0]] for ph, _, _ in EP["music_at"] if any(sc.get("start") == ph for sc in S)]
     EP["music"] = [dict(**{"from": max(0, round(st_[i] - (0.6 if i else 0), 2))}, to=round(st_[i + 1] + 0.6, 2) if i + 1 < len(st_) else dur_total, file=f, vol=v)
                    for i, (_, f, v) in enumerate(EP["music_at"][:len(st_)])]
 comp = EP["comp"] + ("Pilot" if pilot else "")
