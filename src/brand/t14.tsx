@@ -51,14 +51,14 @@ export const LiveClip: React.FC<{ file: string; from: number; dur: number; vol?:
 };
 
 /** Лот аукциона: шапка «LOT», опись (строки проявляются по времени), строка ставки, штамп WINNER TAKES ALL. */
-export const LotCard: React.FC<{ at?: number; lot?: string; place?: string; items: { text: string; at: number }[]; bid?: string; bidAt?: number; stampAt?: number; stamp?: string; winner?: string; winnerAt?: number; w?: number }> = ({ at = 0.05, lot = "LOT 0417", place = "RED LOBSTER · ENTIRE CONTENTS", items, bid, bidAt, stampAt, stamp = "WINNER TAKES ALL", winner, winnerAt, w = 1000 }) => {
+export const LotCard: React.FC<{ at?: number; lot?: string; place?: string; items: { text: string; at: number }[]; bid?: string; bidAt?: number; stampAt?: number; stamp?: string; winner?: string; winnerAt?: number; w?: number; sc?: number }> = ({ at = 0.05, lot = "LOT 0417", place = "RED LOBSTER · ENTIRE CONTENTS", items, bid, bidAt, stampAt, stamp = "WINNER TAKES ALL", winner, winnerAt, w = 1000, sc = 1.35 }) => {
   const { p } = useT();
   const k = p(at, at + 0.4, easeBack);
   const sk = stampAt !== undefined ? p(stampAt, stampAt + 0.22, easeBack) : 0;
   const bk = bidAt !== undefined ? p(bidAt, bidAt + 0.3) : 0;
   const wk = winnerAt !== undefined ? p(winnerAt, winnerAt + 0.3, easeBack) : 0;
   return (
-    <div style={{ opacity: Math.min(1, k * 1.4), translate: `0 ${(1 - k) * 40}px`, width: w, position: "relative", rotate: "1deg", filter: "drop-shadow(0 30px 40px rgba(0,0,0,.55))" }}>
+    <div style={{ opacity: Math.min(1, k * 1.4), translate: `0 ${(1 - k) * 40}px`, scale: String(sc), width: w, position: "relative", rotate: "1deg", filter: "drop-shadow(0 30px 40px rgba(0,0,0,.55))" }}>
       <div style={{ background: PAPER, borderRadius: 14, padding: "34px 48px 30px", color: INK, fontFamily: MONO, boxShadow: "inset 0 0 0 3px #d8d2bd" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: `3px dashed ${INK}55`, paddingBottom: 14 }}>
           <span style={{ fontFamily: SERIF, fontSize: 58, color: RED }}>{lot}</span>

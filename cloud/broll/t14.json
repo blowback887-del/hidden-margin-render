@@ -296,7 +296,7 @@
   {
    "name": "59-live-adbd-shrimp",
    "local": true,
-   "credit": "Red Lobster TV ad, YouTube t14-16-ad-endless-bigdeal 4.0+5.0s"
+   "credit": "Red Lobster TV ad, YouTube t14-16-ad-endless-bigdeal 4.05+1.37s"
   },
   {
    "name": "60-live-ad26-title",
@@ -487,6 +487,76 @@
    "name": "97-live-col-ext",
    "local": true,
    "credit": "WTVM News Leader 9, YouTube t14-26-wtvm-columbus 18.2+4.0s"
+  },
+  {
+   "name": "98-live-tal-sign",
+   "local": true,
+   "credit": "Trendy Darling (YouTube), YouTube t14-33-tallahassee-walk 0.2+3.0s"
+  },
+  {
+   "name": "99-live-tal-ext",
+   "local": true,
+   "credit": "Trendy Darling (YouTube), YouTube t14-33-tallahassee-walk 36.2+3.0s"
+  },
+  {
+   "name": "100-live-tal-sign2",
+   "local": true,
+   "credit": "Trendy Darling (YouTube), YouTube t14-33-tallahassee-walk 55.05+2.1s"
+  },
+  {
+   "name": "101-live-tal-door",
+   "local": true,
+   "credit": "Trendy Darling (YouTube), YouTube t14-33-tallahassee-walk 72.25+2.7s"
+  },
+  {
+   "name": "102-live-ab-sign",
+   "local": true,
+   "credit": "lyd wetzel (YouTube), YouTube t14-27-abandoned-lakewood 18.2+3.0s"
+  },
+  {
+   "name": "103-live-ab-building",
+   "local": true,
+   "credit": "lyd wetzel (YouTube), YouTube t14-27-abandoned-lakewood 36.2+3.0s"
+  },
+  {
+   "name": "104-live-ab-door",
+   "local": true,
+   "credit": "lyd wetzel (YouTube), YouTube t14-27-abandoned-lakewood 90.2+3.0s"
+  },
+  {
+   "name": "105-live-ab-roof",
+   "local": true,
+   "credit": "lyd wetzel (YouTube), YouTube t14-27-abandoned-lakewood 108.2+3.0s"
+  },
+  {
+   "name": "106-live-ab2-notice",
+   "local": true,
+   "credit": "GRM Adventures (YouTube), YouTube t14-28-abandoned-crestwood 54.2+3.0s"
+  },
+  {
+   "name": "107-live-ab2-inside",
+   "local": true,
+   "credit": "GRM Adventures (YouTube), YouTube t14-28-abandoned-crestwood 108.2+3.0s"
+  },
+  {
+   "name": "108-live-gma-endless",
+   "local": true,
+   "credit": "Good Morning America, YouTube t14-31-gma-endless-back 6.2+3.0s"
+  },
+  {
+   "name": "109-live-gma-sign",
+   "local": true,
+   "credit": "Good Morning America, YouTube t14-31-gma-endless-back 18.2+3.0s"
+  },
+  {
+   "name": "110-live-abc-diners",
+   "local": true,
+   "credit": "ABC News, YouTube t14-30-abc-bankruptcy 24.2+3.0s"
+  },
+  {
+   "name": "111-live-abc-closed",
+   "local": true,
+   "credit": "ABC News, YouTube t14-30-abc-bankruptcy 42.2+3.0s"
   }
  ]
 }
