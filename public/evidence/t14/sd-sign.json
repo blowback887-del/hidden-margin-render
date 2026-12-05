@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.yahoo.com/finance/news/san-diego-red-lobster-location-145305469.html",
+ "host": "yahoo.com",
+ "frame": "screen",
+ "finds": {
+  "This location is closed": [
+   746,
+   598,
+   362,
+   46
+  ]
+ }
+}

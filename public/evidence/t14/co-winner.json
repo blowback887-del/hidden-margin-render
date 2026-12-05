@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.clickorlando.com/news/local/2024/05/13/winner-takes-all-company-auctioning-off-entire-contents-of-closed-red-lobster-restaurants/",
+ "host": "clickorlando.com",
+ "frame": "screen",
+ "finds": {
+  "WINNER TAKES ALL": [
+   1094,
+   594,
+   888,
+   96
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.fox5dc.com/news/red-lobster-considering-more-restaurant-closures-ceo-says",
+ "host": "fox5dc.com",
+ "frame": "screen",
+ "finds": {
+  "damaged brand": [
+   1394,
+   1290,
+   270,
+   48
+  ]
+ }
+}

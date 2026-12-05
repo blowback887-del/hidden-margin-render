@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.npr.org/transcripts/1252426352",
+ "host": "npr.org",
+ "frame": "screen",
+ "finds": {
+  "several thousand dollars": [
+   527,
+   599,
+   415,
+   44
+  ]
+ }
+}

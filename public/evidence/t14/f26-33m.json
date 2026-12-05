@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://fortune.com/2026/10/01/red-lobster-endless-shrimp-bankruptcy-thai-union-private-equity-lawsuit/",
+ "host": "fortune.com",
+ "frame": "screen",
+ "finds": {
+  "under $33 million": [
+   1557,
+   743,
+   262,
+   40
+  ]
+ }
+}
