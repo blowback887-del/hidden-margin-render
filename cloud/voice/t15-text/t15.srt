@@ -1,0 +1,709 @@
+1
+00:00:00,000 --> 00:00:02,530
+A bottle of water. $6.49.
+
+2
+00:00:02,880 --> 00:00:04,690
+And a machine wants a tip.
+
+3
+00:00:05,220 --> 00:00:07,310
+This October, Newark Airport.
+
+4
+00:00:07,580 --> 00:00:10,990
+A doctor named Clay Moss pays
+at a self-service screen.
+
+5
+00:00:11,040 --> 00:00:12,720
+No cashier at the register.
+
+6
+00:00:12,740 --> 00:00:14,690
+And the screen adds a tip.
+
+7
+00:00:14,920 --> 00:00:17,230
+18%. On its own.
+
+8
+00:00:17,620 --> 00:00:21,110
+$1.17. For who, exactly?
+
+9
+00:00:21,480 --> 00:00:24,290
+Two months earlier,
+Salt Lake City airport.
+
+10
+00:00:24,400 --> 00:00:29,390
+A man's wife swears a Shake Shack kiosk
+charged her more for skipping the tip.
+
+11
+00:00:29,420 --> 00:00:31,600
+So he films himself trying it.
+
+12
+00:00:31,620 --> 00:00:36,010
+He taps "no tip." The screen says
+there's been a "pricing update."
+
+13
+00:00:36,180 --> 00:00:38,570
+Every shake goes up 50 cents.
+
+14
+00:00:42,800 --> 00:00:47,770
+Shake Shack says its airport operator
+found a kiosk error, unrelated to tipping.
+
+15
+00:00:48,180 --> 00:00:50,630
+Fine. But here's what got me.
+
+16
+00:00:50,680 --> 00:00:53,280
+Over 4 million people watched it.
+
+17
+00:00:53,300 --> 00:00:56,930
+And honestly? It's easy to
+see why people believed it.
+
+18
+00:00:57,100 --> 00:01:01,130
+So how did a thank-you turn into
+something a machine demands?
+
+19
+00:01:01,300 --> 00:01:05,750
+And why are more and more Americans
+pressing one button: No Tip?
+
+20
+00:01:06,080 --> 00:01:09,830
+And the strangest part? Someone
+saw this backfire coming.
+
+21
+00:01:09,860 --> 00:01:12,790
+Back in 2009. We'll get there.
+
+22
+00:01:13,160 --> 00:01:17,550
+Picture a diner in 1978.
+Her name tag says Doris.
+
+23
+00:01:17,620 --> 00:01:19,510
+She knows you take your coffee black.
+
+24
+00:01:19,580 --> 00:01:21,490
+She refills it before you ask.
+
+25
+00:01:21,600 --> 00:01:24,720
+When you leave, you slide a
+couple of bills under the saucer.
+
+26
+00:01:24,740 --> 00:01:27,630
+15%. Nobody tells you the number.
+
+27
+00:01:27,650 --> 00:01:33,850
+Your dad taught you. Back in 1922,
+Emily Post, the etiquette lady, said 10%
+
+28
+00:01:33,940 --> 00:01:35,930
+for a meal at a fine hotel.
+
+29
+00:01:36,280 --> 00:01:38,750
+Over the decades it drifted up to fifteen.
+
+30
+00:01:39,200 --> 00:01:41,390
+That tip had a face on it.
+
+31
+00:01:41,440 --> 00:01:45,270
+Doris's face. If the coffee
+was cold, the tip was smaller.
+
+32
+00:01:45,340 --> 00:01:47,790
+If she remembered your
+birthday, it was bigger.
+
+33
+00:01:48,040 --> 00:01:51,070
+You decided. Every single time.
+
+34
+00:01:51,420 --> 00:01:54,990
+Now, a part of this story
+almost nobody learns in school.
+
+35
+00:01:55,360 --> 00:01:57,510
+Americans used to hate tipping.
+
+36
+00:01:57,940 --> 00:02:03,070
+Really hate it. In 1909, the state
+of Washington made tipping illegal.
+
+37
+00:02:03,320 --> 00:02:06,110
+Giving one. Taking one. A misdemeanor.
+
+38
+00:02:06,600 --> 00:02:10,170
+Six more states followed. People
+thought it was un-American.
+
+39
+00:02:10,340 --> 00:02:16,230
+Like lords and servants. And by 1926,
+every one of those laws was gone.
+
+40
+00:02:16,420 --> 00:02:19,380
+Nobody could police it. Remember that.
+
+41
+00:02:19,400 --> 00:02:22,290
+Americans already tried
+to kill tipping once.
+
+42
+00:02:22,440 --> 00:02:26,310
+They lost. Because back
+then, the tip was personal.
+
+43
+00:02:26,580 --> 00:02:30,430
+You looked a person in the eye and paid
+them for something they did for you.
+
+44
+00:02:30,700 --> 00:02:32,270
+Keep that word in your pocket.
+
+45
+00:02:32,580 --> 00:02:37,240
+Personal. Because a few decades later,
+somebody figured out how to take the person
+
+46
+00:02:37,260 --> 00:02:40,110
+out of it. Then came the tablet.
+
+47
+00:02:40,380 --> 00:02:45,250
+A card reader from a startup called Square
+turned a tablet into a cash register.
+
+48
+00:02:45,520 --> 00:02:47,290
+The cashier spins it around.
+
+49
+00:02:47,360 --> 00:02:49,600
+Big buttons. One tap, and you're done.
+
+50
+00:02:49,620 --> 00:02:54,430
+No math. No eye contact. And the
+screen didn't care where it was.
+
+51
+00:02:54,680 --> 00:02:59,410
+The guy who hands you a muffin through a
+window now has the same buttons as Doris.
+
+52
+00:02:59,920 --> 00:03:04,320
+Then 2020. Restaurants closing,
+workers showing up anyway.
+
+53
+00:03:04,340 --> 00:03:07,130
+So we tipped on everything, even takeout.
+
+54
+00:03:07,300 --> 00:03:11,010
+Before the pandemic, about half
+of remote orders got a tip.
+
+55
+00:03:11,080 --> 00:03:14,370
+By early 2022, about nine out of ten.
+
+56
+00:03:14,520 --> 00:03:19,520
+It was kindness. And somebody in an office
+looked at that chart and thought: why
+
+57
+00:03:19,540 --> 00:03:21,450
+would we ever turn this off?
+
+58
+00:03:21,680 --> 00:03:25,470
+So the screens stayed.
+Then the buttons moved.
+
+59
+00:03:26,100 --> 00:03:30,510
+15%, 18%, 20% became 20%, 25%, 30%.
+
+60
+00:03:30,720 --> 00:03:32,970
+The tip didn't go to Doris anymore.
+
+61
+00:03:33,000 --> 00:03:37,410
+It went to a screen. And
+the screen wanted more.
+
+62
+00:03:37,840 --> 00:03:39,650
+What nobody told the restaurants?
+
+63
+00:03:39,880 --> 00:03:42,380
+That screen had already been tested.
+
+64
+00:03:42,400 --> 00:03:46,790
+And it had a flaw. Everyone
+thinks the big buttons worked.
+
+65
+00:03:47,000 --> 00:03:48,830
+Bigger buttons, bigger tips.
+
+66
+00:03:49,020 --> 00:03:54,230
+Simple. New York, 2009. You're
+in the back of a yellow cab.
+
+67
+00:03:54,440 --> 00:03:56,550
+The meter reads $14.90.
+
+68
+00:03:56,820 --> 00:03:59,510
+The little screen in
+the seat asks for a tip.
+
+69
+00:03:59,760 --> 00:04:04,250
+$2. $3. $4. Now ride one more block.
+
+70
+00:04:04,420 --> 00:04:06,330
+The meter clicks to fifteen.
+
+71
+00:04:06,460 --> 00:04:09,970
+And the same screen suddenly asks for 20%.
+
+72
+00:04:10,240 --> 00:04:15,800
+25%. 30%. Economists looked
+at over 13 million of these
+
+73
+00:04:15,820 --> 00:04:19,430
+rides. When the buttons
+jumped, tips went up a little.
+
+74
+00:04:19,480 --> 00:04:23,210
+About two points. But
+something else went up too.
+
+75
+00:04:23,420 --> 00:04:26,710
+The share of riders who
+left nothing on the card.
+
+76
+00:04:27,160 --> 00:04:32,870
+Zero. More than 50% more likely, the
+moment the big buttons showed up.
+
+77
+00:04:33,040 --> 00:04:36,450
+Push people too hard, and
+some of them don't push back.
+
+78
+00:04:36,540 --> 00:04:41,080
+They just walk out. The industry
+had this warning for over a decade.
+
+79
+00:04:41,100 --> 00:04:45,680
+And then it put those buttons
+on every counter in America.
+
+80
+00:04:45,700 --> 00:04:49,660
+Quick thing. Most people
+watching this aren't subscribed.
+
+81
+00:04:49,680 --> 00:04:53,040
+If you're tired of paying
+more for less, hit subscribe.
+
+82
+00:04:53,060 --> 00:04:58,370
+Every week, we go after another way
+they squeeze a little more out of you.
+
+83
+00:04:58,700 --> 00:05:02,240
+This July, a Popeyes in a Michigan mall.
+
+84
+00:05:02,260 --> 00:05:05,310
+A customer orders at a self-service kiosk.
+
+85
+00:05:06,180 --> 00:05:08,910
+$14.92. Nobody took the order.
+
+86
+00:05:09,200 --> 00:05:11,970
+And the screen asks, quote, "Add a tip?
+
+87
+00:05:12,100 --> 00:05:16,050
+A small way to thank the folks
+behind your crispy, juicy meal."
+
+88
+00:05:16,360 --> 00:05:20,690
+The screenshot hit a Facebook group,
+and hundreds of people piled on.
+
+89
+00:05:20,760 --> 00:05:23,670
+So let's do the math people
+are doing in their heads.
+
+90
+00:05:23,980 --> 00:05:26,110
+Saturday breakfast for two at a diner.
+
+91
+00:05:26,180 --> 00:05:28,747
+$60. The old 15%?
+
+92
+00:05:28,767 --> 00:05:31,990
+$9. Now the screen spins around.
+
+93
+00:05:32,100 --> 00:05:34,630
+20%, 25%, 30%.
+
+94
+00:05:34,920 --> 00:05:38,090
+You hit the middle one, because
+that's what the middle one is for.
+
+95
+00:05:38,360 --> 00:05:42,550
+$15. $6 extra.
+
+96
+00:05:42,880 --> 00:05:46,070
+Same eggs. Same coffee. Same waitress.
+
+97
+00:05:46,500 --> 00:05:49,150
+So people stopped hitting
+the middle button.
+
+98
+00:05:49,380 --> 00:05:53,040
+About a third say they've cut back
+on restaurant tips this year.
+
+99
+00:05:53,060 --> 00:05:58,860
+On purpose. And in another survey, four
+in ten said they skip certain places just
+
+100
+00:05:58,880 --> 00:06:01,690
+to dodge the tip screen. They don't argue.
+
+101
+00:06:01,880 --> 00:06:03,410
+They just don't come back.
+
+102
+00:06:03,680 --> 00:06:05,490
+And guess who that hits first.
+
+103
+00:06:05,800 --> 00:06:08,210
+Not the company that
+set the buttons to 30%.
+
+104
+00:06:09,180 --> 00:06:12,990
+Doris. The server who
+actually refills your coffee.
+
+105
+00:06:13,320 --> 00:06:18,360
+Federal law lets a restaurant
+pay her as little as $2.13 an
+
+106
+00:06:18,380 --> 00:06:21,690
+hour. The tips are most of her paycheck.
+
+107
+00:06:21,960 --> 00:06:26,720
+At sit-down restaurants, the average tip
+has slipped back down to its seven-year
+
+108
+00:06:26,740 --> 00:06:31,040
+low. The screen asked for
+more at the coffee counter.
+
+109
+00:06:31,060 --> 00:06:34,090
+And it sure looks like the
+waitress is feeling it.
+
+110
+00:06:34,300 --> 00:06:36,350
+Remember that word? Personal.
+
+111
+00:06:36,740 --> 00:06:39,870
+The old tip worked because
+there was a person in it.
+
+112
+00:06:39,940 --> 00:06:42,210
+Somebody earned it. You saw it.
+
+113
+00:06:42,320 --> 00:06:44,550
+The screen took the person out.
+
+114
+00:06:44,760 --> 00:06:48,530
+And once there's no person, a
+tip stops being a thank-you.
+
+115
+00:06:48,600 --> 00:06:53,820
+It becomes a toll. And Americans have
+never liked paying a toll they didn't agree
+
+116
+00:06:53,840 --> 00:06:56,670
+to. So let's go back to that airport.
+
+117
+00:06:57,000 --> 00:06:59,230
+A bottle of water. $6.49.
+
+118
+00:06:59,400 --> 00:07:01,480
+An automatic 18%.
+
+119
+00:07:01,500 --> 00:07:06,270
+Nobody there. And think about
+where that $1.17 even goes.
+
+120
+00:07:06,520 --> 00:07:10,070
+By federal law, a boss
+can't keep a worker's tips.
+
+121
+00:07:10,300 --> 00:07:13,630
+But at a counter with no
+worker, whose tip is it?
+
+122
+00:07:13,820 --> 00:07:16,850
+Clay Moss posted a video. It took off.
+
+123
+00:07:21,460 --> 00:07:25,240
+And then the Port Authority, which
+runs the airport, stepped in.
+
+124
+00:07:25,260 --> 00:07:31,160
+It told reporters, quote, "Tipping prompts
+have no place at self-checkout kiosks."
+
+125
+00:07:31,180 --> 00:07:34,230
+And said it expected that tip option gone.
+
+126
+00:07:34,360 --> 00:07:40,000
+Immediately. It took a viral video
+and a government agency to say what
+
+127
+00:07:40,020 --> 00:07:42,510
+Doris could have told them in 1978.
+
+128
+00:07:43,040 --> 00:07:45,390
+Americans didn't stop tipping people.
+
+129
+00:07:45,520 --> 00:07:47,730
+They stopped tipping screens.
+
+130
+00:07:48,340 --> 00:07:51,360
+So what happens next? Nobody knows.
+
+131
+00:07:51,380 --> 00:07:56,250
+But there are three roads,
+and all three already exist.
+
+132
+00:07:56,840 --> 00:08:02,170
+Road one. The tip button disappears,
+and a "service charge" takes its place.
+
+133
+00:08:02,420 --> 00:08:04,070
+Already printed on the bill.
+
+134
+00:08:04,160 --> 00:08:09,540
+No button to say no. In Portland, some
+restaurants already add eighteen or twenty
+
+135
+00:08:09,560 --> 00:08:12,890
+percent to every check. Road two.
+
+136
+00:08:13,140 --> 00:08:15,790
+The tip goes back into the menu price.
+
+137
+00:08:15,860 --> 00:08:21,580
+And here's a twist. The man who started
+Shake Shack, Danny Meyer, tried exactly that
+
+138
+00:08:21,600 --> 00:08:26,970
+in 2015. He banned tipping at his New
+York restaurants and raised prices.
+
+139
+00:08:27,300 --> 00:08:30,770
+Up to 40% of his experienced servers left.
+
+140
+00:08:31,180 --> 00:08:33,690
+In 2020, he brought tipping back.
+
+141
+00:08:34,060 --> 00:08:36,630
+So maybe the old way wins again.
+
+142
+00:08:37,060 --> 00:08:39,990
+Road three. There's no person at all.
+
+143
+00:08:40,160 --> 00:08:43,400
+A kiosk takes the order.
+A robot carries the tray.
+
+144
+00:08:43,420 --> 00:08:48,810
+And when that robot's screen asks for
+20%, who exactly are you thanking?
+
+145
+00:08:49,260 --> 00:08:54,420
+In one survey this summer, nearly half of
+diners said they'd tip less if AI helped
+
+146
+00:08:54,440 --> 00:08:57,170
+serve them. Which road are we on?
+
+147
+00:08:57,400 --> 00:09:01,630
+Maybe all three at once. Here's
+the part we still control.
+
+148
+00:09:01,940 --> 00:09:04,750
+A tip is a thank-you you give a person.
+
+149
+00:09:04,820 --> 00:09:10,090
+Not a fee a screen takes. Somebody refilled
+your coffee and remembered your order?
+
+150
+00:09:10,160 --> 00:09:14,150
+That person earned it. A
+kiosk with nobody behind it?
+
+151
+00:09:14,360 --> 00:09:16,970
+"No Tip" is a perfectly fine answer.
+
+152
+00:09:17,240 --> 00:09:20,410
+And check the bill for a service
+charge, so you don't tip twice.
+
+153
+00:09:21,140 --> 00:09:22,690
+So tell me in the comments.
+
+154
+00:09:22,920 --> 00:09:27,660
+If it were up to you: keep tipping, or
+put the real price on the menu and be done
+
+155
+00:09:27,680 --> 00:09:30,750
+with it? They're counting
+on you not noticing.
+
+156
+00:09:31,120 --> 00:09:34,350
+Hit subscribe, and next
+time, you'll see them coming.
+
+157
+00:09:34,640 --> 00:09:38,130
+Watching on a TV? Just use your
+remote to select Subscribe.
