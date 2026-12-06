@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.foxnews.com/food-drink/shake-shack-customer-hits-no-tip-kiosk-watches-prices-jump-viral-video",
+ "host": "foxnews.com",
+ "frame": "screen",
+ "finds": {
+  "no tip": [
+   1424,
+   595,
+   238,
+   114
+  ]
+ }
+}

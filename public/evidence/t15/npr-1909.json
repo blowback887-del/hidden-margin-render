@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.npr.org/sections/thesalt/2015/11/30/457125740/when-tipping-was-considered-deeply-un-american",
+ "host": "npr.org",
+ "frame": "screen",
+ "finds": {
+  "Un-American": [
+   455,
+   771,
+   1286,
+   160
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.nbcnewyork.com/news/national-international/passenger-airport-self-service-kiosk-tip/6563332/",
+ "host": "nbcnewyork.com",
+ "frame": "screen",
+ "finds": {
+  "Tipping prompts have no place at self-checkout kiosks": [
+   268,
+   600,
+   828,
+   40
+  ]
+ }
+}

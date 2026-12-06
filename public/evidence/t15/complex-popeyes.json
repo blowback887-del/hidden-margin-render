@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.complex.com/life/a/bernadette-giacomazzo/popeyes-self-service-kiosk-tip-controversy",
+ "host": "complex.com",
+ "frame": "screen",
+ "finds": {
+  "crispy, juicy meal": [
+   1466,
+   714,
+   260,
+   40
+  ]
+ }
+}

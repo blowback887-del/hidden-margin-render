@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.aeaweb.org/articles?id=10.1257/app.6.3.1",
+ "host": "aeaweb.org",
+ "frame": "screen",
+ "finds": {
+  "Default Tips": [
+   1148,
+   278,
+   142,
+   46
+  ]
+ }
+}

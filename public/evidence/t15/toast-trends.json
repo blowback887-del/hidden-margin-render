@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://pos.toasttab.com/blog/data/restaurant-tipping-trends",
+ "host": "pos.toasttab.com",
+ "frame": "screen",
+ "finds": {
+  "19.1%": [
+   1970,
+   594,
+   99,
+   40
+  ]
+ }
+}
