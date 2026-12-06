@@ -1,0 +1,118 @@
+{
+"out": "public/broll/t15ev",
+"sheet": "public/research/t15-evidence-sheet.jpg",
+"clips": [],
+"evidence_out": "public/evidence/t15",
+"evidence": [
+{
+"name": "nbc-water",
+"url": "https://www.nbcnewyork.com/news/national-international/passenger-airport-self-service-kiosk-tip/6563332/",
+"find": [
+"18% tip"
+]
+},
+{
+"name": "nbc-port",
+"url": "https://www.nbcnewyork.com/news/national-international/passenger-airport-self-service-kiosk-tip/6563332/",
+"find": [
+"Tipping prompts have no place at self-checkout kiosks"
+]
+},
+{
+"name": "fox-shack",
+"url": "https://www.foxnews.com/food-drink/shake-shack-customer-hits-no-tip-kiosk-watches-prices-jump-viral-video",
+"find": [
+"no tip"
+]
+},
+{
+"name": "dexerto-shack",
+"url": "https://www.dexerto.com/food/shake-shack-responds-as-viral-video-claims-prices-increase-if-you-dont-tip-3396529/",
+"find": [
+"error"
+]
+},
+{
+"name": "complex-popeyes",
+"url": "https://www.complex.com/life/a/bernadette-giacomazzo/popeyes-self-service-kiosk-tip-controversy",
+"find": [
+"crispy, juicy meal"
+]
+},
+{
+"name": "npr-1909",
+"url": "https://www.npr.org/sections/thesalt/2015/11/30/457125740/when-tipping-was-considered-deeply-un-american",
+"find": [
+"Un-American"
+]
+},
+{
+"name": "pew-post",
+"url": "https://www.pewresearch.org/2023/11/09/services-americans-do-and-dont-tip-for-and-how-much/",
+"find": [
+"Emily Post"
+]
+},
+{
+"name": "dol-213",
+"url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa",
+"find": [
+"$2.13"
+]
+},
+{
+"name": "axios-pandemic",
+"url": "https://www.axios.com/2022/01/29/pandemic-tips-restaurants-uber",
+"find": []
+},
+{
+"name": "aea-default",
+"url": "https://www.aeaweb.org/articles?id=10.1257/app.6.3.1",
+"find": [
+"Default Tips"
+]
+},
+{
+"name": "rdive-popmenu",
+"url": "https://www.restaurantdive.com/news/tipping-fatigue-popmenu-consumers-pullback-on-tips/817089/",
+"find": [
+"35%"
+]
+},
+{
+"name": "csa-omni",
+"url": "https://chainstoreage.com/survey-consumers-tipping-habits-include",
+"find": [
+"40%"
+]
+},
+{
+"name": "toast-trends",
+"url": "https://pos.toasttab.com/blog/data/restaurant-tipping-trends",
+"find": [
+"19.1%"
+]
+},
+{
+"name": "axios-portland",
+"url": "https://www.axios.com/local/portland/2023/08/24/portland-restaurants-service-charge-tipping",
+"find": [
+"service charge"
+]
+},
+{
+"name": "rh-meyer",
+"url": "https://restaurant-hospitality.com/restaurants-ready/danny-meyer-s-union-square-hospitality-group-bring-back-tipping",
+"find": [
+"tipping"
+]
+},
+{
+"name": "toast-ai",
+"url": "https://pos.toasttab.com/blog/data/do-restaurant-guests-trust-ai",
+"find": [
+"46%"
+]
+}
+]
+}
