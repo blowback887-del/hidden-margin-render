@@ -1,0 +1,489 @@
+{
+"out": "public/broll/t15",
+"sheet": "public/research/t15-sheet.jpg",
+"max_sec": 12,
+"clips": [
+{
+"name": "01-s-selfcheck",
+"id": 39240101,
+"url": "https://videos.pexels.com/video-files/39240101/16698834_1920_1080_60fps.mp4"
+},
+{
+"name": "02-s-selfcheck2",
+"id": 7457422,
+"url": "https://videos.pexels.com/video-files/7457422/7457422-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "03-s-airport-kiosk",
+"id": 4684103,
+"url": "https://videos.pexels.com/video-files/4684103/4684103-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "04-s-airport-walk",
+"id": 19959357,
+"url": "https://videos.pexels.com/video-files/19959357/19959357-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "05-s-airport-shop",
+"id": 28894402,
+"url": "https://videos.pexels.com/video-files/28894402/12507250_1920_1080_60fps.mp4"
+},
+{
+"name": "06-s-airport-shops2",
+"id": 28894408,
+"url": "https://videos.pexels.com/video-files/28894408/12507226_1920_1080_60fps.mp4"
+},
+{
+"name": "07-s-shakes",
+"id": 3031969,
+"url": "https://videos.pexels.com/video-files/3031969/3031969-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "08-s-tablet-pay",
+"id": 4872896,
+"url": "https://videos.pexels.com/video-files/4872896/4872896-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "09-s-stand-reader",
+"id": 37133173,
+"url": "https://videos.pexels.com/video-files/37133173/15730983_1920_1080_30fps.mp4"
+},
+{
+"name": "10-s-cafe-ipad-mask",
+"id": 6601982,
+"url": "https://videos.pexels.com/video-files/6601982/6601982-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "11-s-terminal-counter",
+"id": 8657613,
+"url": "https://videos.pexels.com/video-files/8657613/8657613-hd_1366_720_25fps.mp4"
+},
+{
+"name": "12-s-terminal-hand",
+"id": 8830512,
+"url": "https://videos.pexels.com/video-files/8830512/8830512-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "13-s-terminal-hand2",
+"id": 7362621,
+"url": "https://videos.pexels.com/video-files/7362621/7362621-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "14-s-waitress-bakery",
+"id": 8430967,
+"url": "https://videos.pexels.com/video-files/8430967/8430967-hd_1366_720_25fps.mp4"
+},
+{
+"name": "15-s-bw-cups",
+"id": 38058001,
+"url": "https://videos.pexels.com/video-files/38058001/16155880_1702_1080_24fps.mp4"
+},
+{
+"name": "16-s-coffee-pot",
+"id": 5101693,
+"url": "https://videos.pexels.com/video-files/5101693/5101693-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "17-s-coffee-cup",
+"id": 6531808,
+"url": "https://videos.pexels.com/video-files/6531808/6531808-hd_1366_720_25fps.mp4"
+},
+{
+"name": "18-s-coffee-drip",
+"id": 5101686,
+"url": "https://videos.pexels.com/video-files/5101686/5101686-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "19-s-cash-receipt",
+"id": 7735915,
+"url": "https://videos.pexels.com/video-files/7735915/7735915-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "20-s-cash-hands",
+"id": 5466774,
+"url": "https://videos.pexels.com/video-files/5466774/5466774-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "21-s-retro-diner",
+"id": 35611172,
+"url": "https://videos.pexels.com/video-files/35611172/15091418_1920_1080_30fps.mp4"
+},
+{
+"name": "22-s-cadillac",
+"id": 16520483,
+"url": "https://videos.pexels.com/video-files/16520483/16520483-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "23-s-diner-booth",
+"id": 6531897,
+"url": "https://videos.pexels.com/video-files/6531897/6531897-hd_1366_720_25fps.mp4"
+},
+{
+"name": "24-s-diner-booth2",
+"id": 7654105,
+"url": "https://videos.pexels.com/video-files/7654105/7654105-hd_1366_720_25fps.mp4"
+},
+{
+"name": "25-s-cafe-pos",
+"id": 6601984,
+"url": "https://videos.pexels.com/video-files/6601984/6601984-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "26-s-counter-card",
+"id": 6683942,
+"url": "https://videos.pexels.com/video-files/6683942/6683942-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "27-s-cafe-pos2",
+"id": 6683939,
+"url": "https://videos.pexels.com/video-files/6683939/6683939-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "28-s-bakery",
+"id": 28988753,
+"url": "https://videos.pexels.com/video-files/28988753/12538537_1920_1080_30fps.mp4"
+},
+{
+"name": "29-s-baker-hand",
+"id": 5261362,
+"url": "https://videos.pexels.com/video-files/5261362/5261362-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "30-s-tip-window",
+"id": 5780176,
+"url": "https://videos.pexels.com/video-files/5780176/5780176-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "31-s-foodtruck",
+"id": 5920141,
+"url": "https://videos.pexels.com/video-files/5920141/5920141-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "32-s-foodtruck2",
+"id": 5920445,
+"url": "https://videos.pexels.com/video-files/5920445/5920445-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "33-s-foodtruck-window",
+"id": 5920137,
+"url": "https://videos.pexels.com/video-files/5920137/5920137-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "34-s-empty-street",
+"id": 13633622,
+"url": "https://videos.pexels.com/video-files/13633622/13633622-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "35-s-empty-street2",
+"id": 6581019,
+"url": "https://videos.pexels.com/video-files/6581019/6581019-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "36-s-takeout",
+"id": 8164288,
+"url": "https://videos.pexels.com/video-files/8164288/8164288-hd_1366_720_25fps.mp4"
+},
+{
+"name": "37-s-takeout2",
+"id": 6613749,
+"url": "https://videos.pexels.com/video-files/6613749/6613749-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "38-s-mask-worker",
+"id": 6895603,
+"url": "https://videos.pexels.com/video-files/6895603/6895603-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "39-s-mask-delivery",
+"id": 6406086,
+"url": "https://videos.pexels.com/video-files/6406086/6406086-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "40-s-office-chart",
+"id": 7580430,
+"url": "https://videos.pexels.com/video-files/7580430/7580430-hd_1366_720_25fps.mp4"
+},
+{
+"name": "41-s-chart-draw",
+"id": 5743032,
+"url": "https://videos.pexels.com/video-files/5743032/5743032-hd_1366_720_25fps.mp4"
+},
+{
+"name": "42-s-taxi-nyc",
+"id": 854614,
+"url": "https://videos.pexels.com/video-files/854614/854614-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "43-s-taxi-night",
+"id": 5834617,
+"url": "https://videos.pexels.com/video-files/5834617/5834617-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "44-s-taxi-street",
+"id": 3656906,
+"url": "https://videos.pexels.com/video-files/3656906/3656906-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "45-s-taxi-back",
+"id": 39929380,
+"url": "https://videos.pexels.com/video-files/39929380/17037699_1920_1440_24fps.mp4"
+},
+{
+"name": "46-s-taxi-meter",
+"id": 5834308,
+"url": "https://videos.pexels.com/video-files/5834308/5834308-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "47-s-cab-driver",
+"id": 4612660,
+"url": "https://videos.pexels.com/video-files/4612660/4612660-hd_1366_720_50fps.mp4"
+},
+{
+"name": "48-s-chicken",
+"id": 4253714,
+"url": "https://videos.pexels.com/video-files/4253714/4253714-hd_1366_720_50fps.mp4"
+},
+{
+"name": "49-s-chicken2",
+"id": 6645706,
+"url": "https://videos.pexels.com/video-files/6645706/6645706-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "50-s-breakfast",
+"id": 4753270,
+"url": "https://videos.pexels.com/video-files/4753270/4753270-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "51-s-eggs",
+"id": 8060390,
+"url": "https://videos.pexels.com/video-files/8060390/8060390-hd_1366_720_25fps.mp4"
+},
+{
+"name": "52-s-breakfast-men",
+"id": 4753175,
+"url": "https://videos.pexels.com/video-files/4753175/4753175-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "53-s-couple-bill",
+"id": 6963493,
+"url": "https://videos.pexels.com/video-files/6963493/6963493-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "54-s-couple-bill2",
+"id": 6963478,
+"url": "https://videos.pexels.com/video-files/6963478/6963478-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "55-s-walk-past",
+"id": 36519386,
+"url": "https://videos.pexels.com/video-files/36519386/15485232_1920_1080_50fps.mp4"
+},
+{
+"name": "56-s-walk-past-rain",
+"id": 39567655,
+"url": "https://videos.pexels.com/video-files/39567655/16863763_1920_1080_30fps.mp4"
+},
+{
+"name": "57-s-waitress-bar",
+"id": 8441757,
+"url": "https://videos.pexels.com/video-files/8441757/8441757-hd_1366_720_25fps.mp4"
+},
+{
+"name": "58-s-waitress-rest",
+"id": 9198380,
+"url": "https://videos.pexels.com/video-files/9198380/9198380-hd_1366_720_25fps.mp4"
+},
+{
+"name": "59-s-waitress-order",
+"id": 3970140,
+"url": "https://videos.pexels.com/video-files/3970140/3970140-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "60-s-apron-tired",
+"id": 6222196,
+"url": "https://videos.pexels.com/video-files/6222196/6222196-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "61-s-robot-arm",
+"id": 8328094,
+"url": "https://videos.pexels.com/video-files/8328094/8328094-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "62-s-robot",
+"id": 8084494,
+"url": "https://videos.pexels.com/video-files/8084494/8084494-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "63-s-robot-small",
+"id": 8084620,
+"url": "https://videos.pexels.com/video-files/8084620/8084620-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "64-s-kiosk-mall",
+"id": 7233640,
+"url": "https://videos.pexels.com/video-files/7233640/7233640-hd_1366_576_25fps.mp4"
+},
+{
+"name": "65-s-counter-tablet",
+"id": 8261835,
+"url": "https://videos.pexels.com/video-files/8261835/8261835-hd_1366_720_25fps.mp4"
+},
+{
+"name": "66-s-handheld",
+"id": 28827282,
+"url": "https://videos.pexels.com/video-files/28827282/12487432_1920_1080_60fps.mp4"
+},
+{
+"name": "67-s-check",
+"id": 6117602,
+"url": "https://videos.pexels.com/video-files/6117602/6117602-hd_1366_720_25fps.mp4"
+},
+{
+"name": "68-s-portland",
+"id": 8314227,
+"url": "https://videos.pexels.com/video-files/8314227/8314227-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "69-s-counter",
+"id": 35545660,
+"url": "https://videos.pexels.com/video-files/35545660/15059169_1920_1080_30fps.mp4"
+},
+{
+"name": "70-s-barista",
+"id": 6683747,
+"url": "https://videos.pexels.com/video-files/6683747/6683747-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "71-s-coin-jar",
+"id": 13107027,
+"url": "https://videos.pexels.com/video-files/13107027/13107027-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "72-s-money-coins",
+"id": 3752548,
+"url": "https://videos.pexels.com/video-files/3752548/3752548-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "73-s-tap-terminal",
+"id": 6755016,
+"url": "https://videos.pexels.com/video-files/6755016/6755016-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "74-s-hand-terminal",
+"id": 8421360,
+"url": "https://videos.pexels.com/video-files/8421360/8421360-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "75-s-taxi-reader",
+"id": 7600407,
+"url": "https://videos.pexels.com/video-files/7600407/7600407-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "76-s-mcd-night",
+"id": 34527267,
+"url": "https://videos.pexels.com/video-files/34527267/14628730_1366_720_24fps.mp4"
+},
+{
+"name": "77-s-waitress-phone",
+"id": 3970142,
+"url": "https://videos.pexels.com/video-files/3970142/3970142-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "78-s-elderly-dine",
+"id": 7244277,
+"url": "https://videos.pexels.com/video-files/7244277/7244277-hd_1366_720_25fps.mp4"
+},
+{
+"name": "79-s-elderly-booth",
+"id": 8870221,
+"url": "https://videos.pexels.com/video-files/8870221/8870221-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "80-s-elderly-cafe",
+"id": 5798603,
+"url": "https://videos.pexels.com/video-files/5798603/5798603-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "81-s-elderly-bill",
+"id": 8870222,
+"url": "https://videos.pexels.com/video-files/8870222/8870222-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "82-s-calc",
+"id": 6962695,
+"url": "https://videos.pexels.com/video-files/6962695/6962695-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "83-p-emily-post",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Emily_Post_cph.3b09855.jpg",
+"credit": "Emily Post — Library of Congress, public domain (Wikimedia Commons)"
+},
+{
+"name": "84-p-meyer",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Danny_Meyer_FT_Charity_Wine_Dinner_2010.jpg",
+"credit": "Danny Meyer, FT Charity Wine Dinner 2010 — CC BY 2.0 (Wikimedia Commons)"
+},
+{
+"name": "85-p-shack-nyc",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Shake_Shack_NYC_1700_Broadway.jpg",
+"credit": "Shake Shack NYC 1700 Broadway — CC BY 4.0 (Wikimedia Commons)"
+},
+{
+"name": "86-p-shack-int",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Interior_of_a_Shake_Shack_restaurant_chain_location_in_Union_Station%2C_Washington%2C_D.C.jpg",
+"credit": "Interior of a Shake Shack, Union Station DC — CC BY 4.0 (Wikimedia Commons)"
+},
+{
+"name": "87-p-popeyes",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Popeyes_Louisiana_Kitchen_%2851195358373%29.jpg",
+"credit": "Popeyes Louisiana Kitchen (51195358373) — CC BY 2.0 (Wikimedia Commons)"
+},
+{
+"name": "88-p-gramercy",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Gramercy_Tavern.jpg",
+"credit": "Gramercy Tavern — CC BY 2.0 (Wikimedia Commons)"
+},
+{
+"name": "89-p-newark-c",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Terminal-c-newark.JPG",
+"credit": "Terminal C, Newark — public domain (Wikimedia Commons)"
+},
+{
+"name": "90-p-square",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Square_Stand_POS.jpg",
+"credit": "Square Stand POS — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "91-p-mcd-kiosk",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/08/McDonaldsKiosk67.jpg",
+"credit": "McDonaldsKiosk67 — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "92-p-robots",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/be/HK_SKD_TSO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%94%90%E4%BF%8A%E8%A1%97_Tong_Chun_Street_%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%BB%A3%E5%A0%B4_TKO_Plaza_mall_shop_Oliver%27s_Super_Sandwiches_Restaurant_October_2022_Px3_robo_machine_waiters.jpg",
+"credit": "Robot waiters, TKO Plaza, Hong Kong — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "93-p-portland-diner",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kelly%E2%80%99s_Olympian_Bar_%26_Diner%2C_Portland_%282024%29-L1006267.jpg",
+"credit": "Kelly's Olympian Bar & Diner, Portland — CC BY-SA 4.0 (Wikimedia Commons)"
+},
+{
+"name": "94-p-pike-waitress",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Pike_Place_Market_-_Waitress_in_diner.jpg",
+"credit": "Pike Place Market - Waitress in diner — CC BY 2.0 (Wikimedia Commons)"
+}
+]
+}
