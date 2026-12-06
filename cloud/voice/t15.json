@@ -1,0 +1,30 @@
+{
+ "episode": "t15",
+ "lang": "en",
+ "words_out": "src/videos/t15-tipping-words.json",
+ "audio_out": "public/audio/t15-voiceover.mp3",
+ "pause_sec": 1.2,
+ "note": "parts split at optional live clips with sound: part1 | LIVE Shake Shack (Powell TikTok) | part2 (ends with mid subscribe) | part3 | LIVE Clay Moss video (optional) | part4",
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/fk5lDkIwPJD4Rr46AK3N/lrCD8stv5YIos2y8qpfy/content.mp3?Expires=1796551200&KeyName=assets-cdn-key-1&Signature=DSj0ws9NxHmuqbzkkS2Wj0zP2Is=",
+   "tempo": 0.97
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/4FNuIc2vbtnS5Ku7P36r/66tYwhaNB22MQ3n3crGi/content.mp3?Expires=1796551200&KeyName=assets-cdn-key-1&Signature=fYtoF8c_9Fffma_1A5Whyg6t0gk=",
+   "tempo": 0.93
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/QukMV4avGbp6h4eTMo3e/eaXqoLLh07leTm9oyzHh/content.mp3?Expires=1796551200&KeyName=assets-cdn-key-1&Signature=J8W6h5HOY5QJadlnFyMIprlLqiQ=",
+   "tempo": 0.86
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/L3lWYh0PU9JKQ2yb6osC/TON7TUllFZ5QTVFl6aRu/content.mp3?Expires=1796551200&KeyName=assets-cdn-key-1&Signature=belain4EZA57kP4fJeKjqrc8Gjg=",
+   "tempo": 0.89
+  }
+ ]
+}
