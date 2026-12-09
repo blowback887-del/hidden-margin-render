@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://thepaypers.com/payments/news/walmart-patents-algorithmic-pricing-tools-amid-us-dynamic-pricing-debate",
+ "host": "thepaypers.com",
+ "frame": "screen",
+ "finds": {
+  "patent": [
+   631,
+   594,
+   104,
+   32
+  ]
+ }
+}

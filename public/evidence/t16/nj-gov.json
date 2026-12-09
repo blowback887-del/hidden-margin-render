@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.nj.gov/governor/news/2026/20260723a.shtml",
+ "host": "nj.gov",
+ "frame": "screen",
+ "finds": {
+  "surveillance pricing": [
+   2190,
+   485,
+   278,
+   38
+  ]
+ }
+}

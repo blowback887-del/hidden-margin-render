@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.fox5atlanta.com/news/wendys-backlash-surge-pricing-reports-denies-claims",
+ "host": "fox5atlanta.com",
+ "frame": "screen",
+ "finds": {
+  "surge pricing": [
+   482,
+   592,
+   775,
+   164
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.consumerreports.org/money/questionable-business-practices/instacart-ai-pricing-experiment-inflating-grocery-bills-a1142182490/",
+ "host": "consumerreports.org",
+ "frame": "screen",
+ "finds": {
+  "Instacart": [
+   406,
+   398,
+   94,
+   30
+  ]
+ }
+}

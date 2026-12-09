@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://corporate.walmart.com/about/history",
+ "host": "corporate.walmart.com",
+ "frame": "screen",
+ "finds": {
+  "1962": [
+   1457,
+   653,
+   70,
+   46
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.consumerreports.org/media-room/press-releases/2025/12/instacart-ends-ai-driven-pricing-practice-following-a-joint-consumer-reports-investigation-with-groundwork-collaborative-and-more-perfect-union/",
+ "host": "consumerreports.org",
+ "frame": "screen",
+ "finds": {
+  "Instacart": [
+   300,
+   570,
+   414,
+   124
+  ]
+ }
+}

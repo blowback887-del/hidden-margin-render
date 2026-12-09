@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://corporate.walmart.com/news/2026/10/correcting-the-record",
+ "host": "corporate.walmart.com",
+ "frame": "screen",
+ "finds": {
+  "Not People": [
+   1409,
+   390,
+   808,
+   180
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.fox13news.com/news/walmart-pledges-digital-price-tags-wont-personalize-prices-shoppers",
+ "host": "fox13news.com",
+ "frame": "screen",
+ "finds": {
+  "based on who you are": [
+   960,
+   1360,
+   380,
+   48
+  ]
+ }
+}

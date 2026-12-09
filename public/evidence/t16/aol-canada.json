@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://aol.com/articles/walmart-reiterates-doesn-t-surveillance-004739000.html",
+ "host": "aol.com",
+ "frame": "screen",
+ "finds": {
+  "not the person": [
+   788,
+   649,
+   262,
+   48
+  ]
+ }
+}

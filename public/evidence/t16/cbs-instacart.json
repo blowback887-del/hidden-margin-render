@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cbsnews.com/news/instacart-price-discrepancies-investigation",
+ "host": "cbsnews.com",
+ "frame": "screen",
+ "finds": {
+  "Instacart": [
+   347,
+   492,
+   276,
+   82
+  ]
+ }
+}
