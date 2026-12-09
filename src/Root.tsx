@@ -18,6 +18,7 @@ import { T12Pizza, T12PIZZA_DURATION_SEC } from "./videos/T12Pizza";
 import { T13Subway, T13SUBWAY_DURATION_SEC } from "./videos/T13Subway";
 import { T14RedLobster, T14REDLOBSTER_DURATION_SEC } from "./videos/T14RedLobster";
 import { T15Tipping, T15TIPPING_DURATION_SEC } from "./videos/T15Tipping";
+import { T16Walmart, T16WALMART_DURATION_SEC } from "./videos/T16Walmart";
 
 // Новый канал THEY SAW YOU COMING (15.11.2026): ролики старого канала удалены из репозитория (есть в истории git).
 // Образцы кода: src/videos/Ep09Buffet.tsx (план — cloud/gen/ep09.py) и src/videos/TikTok01.tsx — без ассетов, не рендерятся.
@@ -28,6 +29,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="T13-Subway" component={T13Subway} durationInFrames={Math.round(T13SUBWAY_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
       <Composition id="T14-RedLobster" component={T14RedLobster} durationInFrames={Math.round(T14REDLOBSTER_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
       <Composition id="T15-Tipping" component={T15Tipping} durationInFrames={Math.round(T15TIPPING_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
+      <Composition id="T16-Walmart" component={T16Walmart} durationInFrames={Math.round(T16WALMART_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
       <Composition id="T12-Pizza" component={T12Pizza} durationInFrames={Math.round(T12PIZZA_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
       <Composition id="T11-BigMac" component={T11BigMac} durationInFrames={Math.round(T11BIGMAC_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
       <Composition id="T10-Rest" component={T10Rest} durationInFrames={Math.round(T10REST_DURATION_SEC * 30)} fps={30} width={1920} height={1080} />
