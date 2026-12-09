@@ -1,0 +1,364 @@
+{
+"out": "public/broll/t16",
+"sheet": "public/research/t16-sheet.jpg",
+"max_sec": 12,
+"clips": [
+{
+"name": "01-s-walmart-entry",
+"id": 4775469,
+"url": "https://videos.pexels.com/video-files/4775469/4775469-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "02-s-store-aisle",
+"id": 34506445,
+"url": "https://videos.pexels.com/video-files/34506445/14620293_1920_1080_30fps.mp4"
+},
+{
+"name": "03-s-meat-aisle",
+"id": 39221952,
+"url": "https://videos.pexels.com/video-files/39221952/16690553_1920_1080_25fps.mp4"
+},
+{
+"name": "04-s-meat",
+"id": 7199576,
+"url": "https://videos.pexels.com/video-files/7199576/7199576-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "05-s-paper-tag",
+"id": 5644247,
+"url": "https://videos.pexels.com/video-files/5644247/5644247-hd_1366_720_25fps.mp4"
+},
+{
+"name": "06-s-handsign",
+"id": 36024501,
+"url": "https://videos.pexels.com/video-files/36024501/15276964_1920_1080_24fps.mp4"
+},
+{
+"name": "07-s-pump-digits",
+"id": 29576552,
+"url": "https://videos.pexels.com/video-files/29576552/12731018_1920_1080_24fps.mp4"
+},
+{
+"name": "08-s-cart-pov",
+"id": 29068393,
+"url": "https://videos.pexels.com/video-files/29068393/12563855_1920_1080_30fps.mp4"
+},
+{
+"name": "09-s-cart-timelapse",
+"id": 4309719,
+"url": "https://videos.pexels.com/video-files/4309719/4309719-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "10-s-woman-cart",
+"id": 5100067,
+"url": "https://videos.pexels.com/video-files/5100067/5100067-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "11-s-woman-shelf",
+"id": 29846450,
+"url": "https://videos.pexels.com/video-files/29846450/12817255_1920_1080_60fps.mp4"
+},
+{
+"name": "12-s-clerk",
+"id": 36074343,
+"url": "https://videos.pexels.com/video-files/36074343/15298981_1600_720_30fps.mp4"
+},
+{
+"name": "13-s-warehouse",
+"id": 4284182,
+"url": "https://videos.pexels.com/video-files/4284182/4284182-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "14-s-elderly-shop",
+"id": 8420595,
+"url": "https://videos.pexels.com/video-files/8420595/8420595-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "15-s-elderly-list",
+"id": 8420777,
+"url": "https://videos.pexels.com/video-files/8420777/8420777-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "16-s-elderly-bills",
+"id": 7477075,
+"url": "https://videos.pexels.com/video-files/7477075/7477075-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "17-s-elderly-news",
+"id": 6975701,
+"url": "https://videos.pexels.com/video-files/6975701/6975701-hd_1366_720_25fps.mp4"
+},
+{
+"name": "18-s-elderly-breakfast",
+"id": 7477605,
+"url": "https://videos.pexels.com/video-files/7477605/7477605-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "19-s-selfcheck",
+"id": 39240100,
+"url": "https://videos.pexels.com/video-files/39240100/16698839_1920_1080_60fps.mp4"
+},
+{
+"name": "20-s-cashier",
+"id": 8421356,
+"url": "https://videos.pexels.com/video-files/8421356/8421356-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "21-s-senior-cashier",
+"id": 8421362,
+"url": "https://videos.pexels.com/video-files/8421362/8421362-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "22-s-receipts",
+"id": 5981291,
+"url": "https://videos.pexels.com/video-files/5981291/5981291-hd_1366_720_25fps.mp4"
+},
+{
+"name": "23-s-store-evening",
+"id": 10441074,
+"url": "https://videos.pexels.com/video-files/10441074/10441074-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "24-s-bbq",
+"id": 8522854,
+"url": "https://videos.pexels.com/video-files/8522854/8522854-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "25-s-burgers",
+"id": 8522955,
+"url": "https://videos.pexels.com/video-files/8522955/8522955-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "26-s-office",
+"id": 7317314,
+"url": "https://videos.pexels.com/video-files/7317314/7317314-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "27-s-office2",
+"id": 8996268,
+"url": "https://videos.pexels.com/video-files/8996268/8996268-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "28-s-server",
+"id": 5028622,
+"url": "https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "29-s-cables",
+"id": 1085656,
+"url": "https://videos.pexels.com/video-files/1085656/1085656-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "30-s-phone-type",
+"id": 4671883,
+"url": "https://videos.pexels.com/video-files/4671883/4671883-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "31-s-phone-photo",
+"id": 7505114,
+"url": "https://videos.pexels.com/video-files/7505114/7505114-hd_1366_720_25fps.mp4"
+},
+{
+"name": "32-s-phone-calc",
+"id": 7735906,
+"url": "https://videos.pexels.com/video-files/7735906/7735906-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "33-s-calc",
+"id": 7593891,
+"url": "https://videos.pexels.com/video-files/7593891/7593891-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "34-s-phone-list",
+"id": 5802035,
+"url": "https://videos.pexels.com/video-files/5802035/5802035-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "35-s-delivery-check",
+"id": 6667261,
+"url": "https://videos.pexels.com/video-files/6667261/6667261-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "36-s-delivery-door",
+"id": 7362611,
+"url": "https://videos.pexels.com/video-files/7362611/7362611-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "37-s-delivery-unpack",
+"id": 6667343,
+"url": "https://videos.pexels.com/video-files/6667343/6667343-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "38-s-chart",
+"id": 38168755,
+"url": "https://videos.pexels.com/video-files/38168755/16204629_1920_1080_25fps.mp4"
+},
+{
+"name": "39-s-chart2",
+"id": 38267971,
+"url": "https://videos.pexels.com/video-files/38267971/16248678_1920_1080_25fps.mp4"
+},
+{
+"name": "40-s-cart-night",
+"id": 8077529,
+"url": "https://videos.pexels.com/video-files/8077529/8077529-hd_1366_720_25fps.mp4"
+},
+{
+"name": "41-s-elderly-lot",
+"id": 8421650,
+"url": "https://videos.pexels.com/video-files/8421650/8421650-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "42-s-elderly-store",
+"id": 8420589,
+"url": "https://videos.pexels.com/video-files/8420589/8420589-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "43-s-man-product",
+"id": 8420776,
+"url": "https://videos.pexels.com/video-files/8420776/8420776-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "44-s-crowd",
+"id": 10901926,
+"url": "https://videos.pexels.com/video-files/10901926/10901926-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "45-s-aisle2",
+"id": 40793113,
+"url": "https://videos.pexels.com/video-files/40793113/17426399_1920_1080_59fps.mp4"
+},
+{
+"name": "46-s-frozen",
+"id": 29824279,
+"url": "https://videos.pexels.com/video-files/29824279/12809897_1366_720_25fps.mp4"
+},
+{
+"name": "47-s-fruit",
+"id": 39221932,
+"url": "https://videos.pexels.com/video-files/39221932/16690577_1920_1080_25fps.mp4"
+},
+{
+"name": "48-s-basket",
+"id": 10740225,
+"url": "https://videos.pexels.com/video-files/10740225/10740225-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "49-s-clerk-elderly",
+"id": 8421345,
+"url": "https://videos.pexels.com/video-files/8421345/8421345-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "50-s-aisle3",
+"id": 39240106,
+"url": "https://videos.pexels.com/video-files/39240106/16698863_1920_1080_60fps.mp4"
+},
+{
+"name": "51-s-lot-cart",
+"id": 8076864,
+"url": "https://videos.pexels.com/video-files/8076864/8076864-hd_1366_720_25fps.mp4"
+},
+{
+"name": "52-p-walmart-staunton",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Walmart_in_Staunton%2C_Virginia_%2810520367334%29.jpg/2560px-Walmart_in_Staunton%2C_Virginia_%2810520367334%29.jpg",
+"credit": "Walmart, Staunton, Virginia \u2014 CC BY-SA 2.0"
+},
+{
+"name": "53-p-walmart-yucca",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Walmart_Supercenter%2C_Yucca_Valley.jpg/2560px-Walmart_Supercenter%2C_Yucca_Valley.jpg",
+"credit": "Walmart Supercenter, Yucca Valley \u2014 CC BY-SA 4.0"
+},
+{
+"name": "54-p-walmart-hq-old",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Walmart_Home_Office_Bentonville%2C_Arkansas.jpg",
+"credit": "Walmart Home Office, Bentonville \u2014 CC BY 2.0"
+},
+{
+"name": "55-p-walmart-hq",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Walmart_Home_Office.jpg",
+"credit": "Walmart Home Office \u2014 CC BY-SA 3.0"
+},
+{
+"name": "56-p-walmart-hq-new",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Walmart_New_Home_Office_HQ_-_Welcome_Center_Bentonville.png",
+"credit": "Walmart New Home Office \u2014 CC0"
+},
+{
+"name": "57-p-walton-bush",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/President_George_H._W._Bush_and_Sam_Walton.jpg",
+"credit": "George H. W. Bush and Sam Walton, 1992 \u2014 public domain"
+},
+{
+"name": "58-p-esl-spice",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Electronic_shelf_labels_on_spice_products_in_Adcoops_supermarket%2C_United_Arab_Emirates.jpg/2560px-Electronic_shelf_labels_on_spice_products_in_Adcoops_supermarket%2C_United_Arab_Emirates.jpg",
+"credit": "Electronic shelf labels \u2014 CC BY 4.0"
+},
+{
+"name": "59-p-digital-displays",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Supermarket_Digital_Displays_%282927051130%29.jpg",
+"credit": "Supermarket digital displays \u2014 CC BY 2.0"
+},
+{
+"name": "60-p-wendys",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Exterior_view%2C_Groveton_Wendy%27s.jpg/2560px-Exterior_view%2C_Groveton_Wendy%27s.jpg",
+"credit": "Wendy's, Groveton \u2014 CC BY-SA 4.0"
+},
+{
+"name": "61-p-burger-king",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Burger_King_exterior_in_Houston%2C_TX.jpg",
+"credit": "Burger King, Houston \u2014 CC BY 4.0"
+},
+{
+"name": "62-p-safeway",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Up_close_%2837319736654%29.jpg/2560px-Up_close_%2837319736654%29.jpg",
+"credit": "Safeway \u2014 CC BY-SA 2.0"
+},
+{
+"name": "63-p-safeway-seattle",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Safeway_Redevelopment_in_Seattle%27s_University_District.webp",
+"credit": "Safeway, Seattle \u2014 CC BY-SA 4.0"
+},
+{
+"name": "64-p-sherrill",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mikie_Sherrill%2C_official_portrait%2C_116th_Congress_2.jpg/2560px-Mikie_Sherrill%2C_official_portrait%2C_116th_Congress_2.jpg",
+"credit": "Mikie Sherrill, official portrait \u2014 public domain"
+},
+{
+"name": "65-p-furner",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/John_Furner_headshot_2019.jpg",
+"credit": "John Furner, 2019 \u2014 CC BY 4.0"
+},
+{
+"name": "66-p-rema-produce",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_fruit_vegetables.jpg/2560px-REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_fruit_vegetables.jpg",
+"credit": "REMA 1000, Norway \u2014 CC BY-SA 4.0"
+},
+{
+"name": "67-p-rema-store",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_cashier_checkout_e.jpg/2560px-REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg%2C_Norway_2017-11-03_cashier_checkout_e.jpg",
+"credit": "REMA 1000, Norway \u2014 CC BY-SA 4.0"
+},
+{
+"name": "68-p-nj-statehouse",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/New_Jersey_State_House_north_panorama.jpg/2560px-New_Jersey_State_House_north_panorama.jpg",
+"credit": "New Jersey State House \u2014 CC BY-SA 3.0"
+}
+]
+}

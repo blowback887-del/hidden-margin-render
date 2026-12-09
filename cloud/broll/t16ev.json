@@ -1,0 +1,156 @@
+{
+"out": "public/broll/t16ev",
+"sheet": "public/research/t16-evidence-sheet.jpg",
+"clips": [],
+"evidence_out": "public/evidence/t16",
+"evidence": [
+{
+"name": "fox13-furner",
+"url": "https://www.fox13news.com/news/walmart-pledges-digital-price-tags-wont-personalize-prices-shoppers",
+"find": [
+"based on who you are"
+]
+},
+{
+"name": "walmart-correct",
+"url": "https://corporate.walmart.com/news/2026/10/correcting-the-record",
+"find": [
+"Not People"
+]
+},
+{
+"name": "aol-canada",
+"url": "https://aol.com/articles/walmart-reiterates-doesn-t-surveillance-004739000.html",
+"find": [
+"not the person"
+]
+},
+{
+"name": "walmart-2024",
+"url": "https://corporate.walmart.com/news/2024/06/06/new-tech-better-outcomes-digital-shelf-labels-are-a-win-for-customers-and-associates",
+"find": [
+"digital shelf labels"
+]
+},
+{
+"name": "walmart-history",
+"url": "https://corporate.walmart.com/about/history",
+"find": [
+"1962"
+]
+},
+{
+"name": "cr-instacart",
+"url": "https://www.consumerreports.org/money/questionable-business-practices/instacart-ai-pricing-experiment-inflating-grocery-bills-a1142182490/",
+"find": [
+"Instacart"
+]
+},
+{
+"name": "cr-ends",
+"url": "https://www.consumerreports.org/media-room/press-releases/2025/12/instacart-ends-ai-driven-pricing-practice-following-a-joint-consumer-reports-investigation-with-groundwork-collaborative-and-more-perfect-union/",
+"find": [
+"Instacart"
+]
+},
+{
+"name": "cbs-instacart",
+"url": "https://www.cbsnews.com/news/instacart-price-discrepancies-investigation",
+"find": [
+"Instacart"
+]
+},
+{
+"name": "nj-gov",
+"url": "https://www.nj.gov/governor/news/2026/20260723a.shtml",
+"find": [
+"surveillance pricing"
+]
+},
+{
+"name": "abc7-nj",
+"url": "https://abc7ny.com/post/nj-gov-sherrill-signs-law-aimed-make-groceries-more-affordable-new-jersey-banning-surveillance-pricing/19563260/",
+"find": [
+"surveillance pricing"
+]
+},
+{
+"name": "axios-wendys",
+"url": "https://www.axios.com/2024/02/28/wendys-pricing-plans-digital-boards",
+"find": [
+"surge pricing"
+]
+},
+{
+"name": "fox5-wendys",
+"url": "https://www.fox5atlanta.com/news/wendys-backlash-surge-pricing-reports-denies-claims",
+"find": [
+"surge pricing"
+]
+},
+{
+"name": "nbc-bk",
+"url": "https://www.nbcnewyork.com/news/national-international/arizona-iced-tea-burger-king-wendys-dynamic-pricing-controversy/5179534/",
+"find": [
+"urge to surge"
+]
+},
+{
+"name": "gizmodo-poll",
+"url": "https://gizmodo.com/majority-of-americans-support-ban-on-surveillance-pricing-and-electronic-shelf-labels-2000762713",
+"find": [
+"electronic shelf labels"
+]
+},
+{
+"name": "paypers-patent",
+"url": "https://thepaypers.com/payments/news/walmart-patents-algorithmic-pricing-tools-amid-us-dynamic-pricing-debate",
+"find": [
+"patent"
+]
+},
+{
+"name": "retaildive-esl",
+"url": "https://www.retaildive.com/news/walmart-electronic-shelf-labels-grocery-retail/718464",
+"find": [
+"120,000"
+]
+},
+{
+"name": "ktvu-noplans",
+"url": "https://www.ktvu.com/news/walmart-adopt-digital-shelf-price-tags",
+"find": [
+"no plans"
+]
+},
+{
+"name": "inc-furner",
+"url": "https://www.inc.com/kevin-haynes/walmart-embraces-new-digital-shelf-labels-not-dynamic-pricing-we-wont-do-it-ceo-vows/91410956",
+"find": [
+"dynamic pricing"
+]
+},
+{
+"name": "rin-q3",
+"url": "https://www.retail-insight-network.com/newsletters/walmart-raises-fiscal-2027-outlook",
+"find": [
+"operating income"
+]
+},
+{
+"name": "fortune-nj",
+"url": "https://fortune.com/2026/09/15/new-jersey-digital-shelf-labels-moratorium-walmart/",
+"find": [
+"barbecue sauce"
+]
+},
+{
+"name": "ufcw-poll",
+"url": "https://www.ufcw.org/wp-content/blogs.dir/61/files/2026/05/GBAO-UFCW-National-Survey-Memo-052626.pdf",
+"page": 1,
+"find": [
+"67%"
+]
+}
+]
+}
