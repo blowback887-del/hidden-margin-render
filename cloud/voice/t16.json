@@ -1,0 +1,30 @@
+{
+ "episode": "t16",
+ "lang": "en",
+ "words_out": "src/videos/t16-walmart-words.json",
+ "audio_out": "public/audio/t16-voiceover.mp3",
+ "pause_sec": 1.2,
+ "note": "parts: part1 (ends 'Almost the whole store had them.') | optional LIVE shopper clip (She Prepares, ~5 s) | part2 | part3 | part4. No mid subscribe (removed after T15 retention).",
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/uhaZptAqynf2DYZivq7r/NF4JKOQHPfDXKVNUv0Uu/content.mp3?Expires=1796824800&KeyName=assets-cdn-key-1&Signature=3jry2KQ6uf9_ZfEFtLxndRBzels=",
+   "tempo": 0.88
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/vlJ9ngAo3OJx1AolBVmu/KE57n03hc6YrmIL70QfH/content.mp3?Expires=1796824800&KeyName=assets-cdn-key-1&Signature=Yq3eobaM35yqtgYKUNmav4LF21I=",
+   "tempo": 0.88
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/BcrPYjFGaR4cukhFDMl9/gmgkC3LsZ4PkLybE0fc7/content.mp3?Expires=1796824800&KeyName=assets-cdn-key-1&Signature=gmRG_nRUMzu8bc8LkzQbDAIEtSY=",
+   "tempo": 0.97
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/l91hxtpc1A59FXU6whwJ/I4UeqZqiZHzI9rgu4ZyY/content.mp3?Expires=1796824800&KeyName=assets-cdn-key-1&Signature=aLR2g4U-iO_--HCcRMLfUVLuXWw=",
+   "tempo": 0.84
+  }
+ ]
+}
