@@ -51,7 +51,7 @@ export const LiveClip: React.FC<{ file: string; from: number; dur: number; vol?:
 };
 
 /** Лот аукциона: шапка «LOT», опись (строки проявляются по времени), строка ставки, штамп WINNER TAKES ALL. */
-export const LotCard: React.FC<{ at?: number; lot?: string; place?: string; items: { text: string; at: number }[]; bid?: string; bidAt?: number; stampAt?: number; stamp?: string; winner?: string; winnerAt?: number; w?: number; sc?: number }> = ({ at = 0.05, lot = "LOT 0417", place = "RED LOBSTER · ENTIRE CONTENTS", items, bid, bidAt, stampAt, stamp = "WINNER TAKES ALL", winner, winnerAt, w = 1000, sc = 1.35 }) => {
+export const LotCard: React.FC<{ at?: number; lot?: string; place?: string; items: { text: string; at: number }[]; bid?: string; bidAt?: number; stampAt?: number; stamp?: string; winner?: string; winnerAt?: number; w?: number; sc?: number; head?: string }> = ({ head = "ONLINE AUCTION · MAY 2024", at = 0.05, lot = "LOT 0417", place = "RED LOBSTER · ENTIRE CONTENTS", items, bid, bidAt, stampAt, stamp = "WINNER TAKES ALL", winner, winnerAt, w = 1000, sc = 1.35 }) => {
   const { p } = useT();
   const k = p(at, at + 0.4, easeBack);
   const sk = stampAt !== undefined ? p(stampAt, stampAt + 0.22, easeBack) : 0;
@@ -62,7 +62,7 @@ export const LotCard: React.FC<{ at?: number; lot?: string; place?: string; item
       <div style={{ background: PAPER, borderRadius: 14, padding: "34px 48px 30px", color: INK, fontFamily: MONO, boxShadow: "inset 0 0 0 3px #d8d2bd" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: `3px dashed ${INK}55`, paddingBottom: 14 }}>
           <span style={{ fontFamily: SERIF, fontSize: 58, color: RED }}>{lot}</span>
-          <span style={{ fontWeight: 700, fontSize: 24, letterSpacing: "0.12em" }}>ONLINE AUCTION · MAY 2024</span>
+          <span style={{ fontWeight: 700, fontSize: 24, letterSpacing: "0.12em" }}>{head}</span>
         </div>
         <div style={{ fontFamily: SANS, fontWeight: 800, letterSpacing: "0.14em", fontSize: 26, marginTop: 14, color: "#5a6170" }}>{place}</div>
         <div style={{ marginTop: 16, display: "flex", flexDirection: "column", gap: 8, minHeight: items.length * 52 }}>
