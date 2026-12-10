@@ -1,0 +1,30 @@
+{
+ "episode": "t17",
+ "lang": "en",
+ "words_out": "src/videos/t17-restaurants-words.json",
+ "audio_out": "public/audio/t17-voiceover.mp3",
+ "pause_sec": 1.2,
+ "note": "Format B countdown. part1: intro+#8 Applebee's+#7 Jack | part2: #6 Red Lobster+#5 Hardee's+mid subscribe | part3: #4 Pizza Hut+#3 Wendy's | part4: #2 KFC+#1 Denny's+final. Raw wpm 171/158/166/159 -> tempo to ~150.",
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/2EL0cOq4GFpNrBUVrDHO/PXQMokb2E0krq17uiv9W/content.mp3?Expires=1796907600&KeyName=assets-cdn-key-1&Signature=5qHZbmVvZHCk2w6jKzB4ir7Z-0o=",
+   "tempo": 0.88
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/R6mkXnEbZ5LaL1kXnTGg/kH1iyJpslNCTMvV5jgS3/content.mp3?Expires=1796907600&KeyName=assets-cdn-key-1&Signature=mwSMXyddoWLNf5ZdWpms4ZQ_a20=",
+   "tempo": 0.95
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/S9UirEsMRekj7PdgWuJT/eQAxYlrDS93ODcfmU0Ax/content.mp3?Expires=1796907600&KeyName=assets-cdn-key-1&Signature=NYGtKc3unbeJY_-q5Ppvy6PWrCA=",
+   "tempo": 0.9
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/dWWqnizHTiVo1XQZbBPq/lcbxPrbbVhKQRRT0gIsI/content.mp3?Expires=1796907600&KeyName=assets-cdn-key-1&Signature=EKDJZV0a8WfKStKnLK2lXiSUqUs=",
+   "tempo": 0.94
+  }
+ ]
+}
