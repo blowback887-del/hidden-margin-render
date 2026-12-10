@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://lexpress-franchise.com/en-us/news/tasty-chickn-kfc-closures-christmas/",
+ "host": "lexpress-franchise.com",
+ "frame": "screen",
+ "finds": {
+  "Christmas Eve": [
+   1999,
+   282,
+   190,
+   30
+  ]
+ }
+}

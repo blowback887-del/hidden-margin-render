@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cbsnews.com/news/jack-in-the-box-closing-200-restaurants",
+ "host": "cbsnews.com",
+ "frame": "screen",
+ "finds": {
+  "gotten away from": [
+   1125,
+   657,
+   320,
+   52
+  ]
+ }
+}
