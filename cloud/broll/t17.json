@@ -1,0 +1,875 @@
+{
+"out": "public/broll/t17",
+"sheet": "public/research/t17-sheet.jpg",
+"max_sec": 12,
+"clips": [
+{
+"name": "01-s-highway-night",
+"id": 28928755,
+"url": "https://videos.pexels.com/video-files/28928755/12519832_1920_1080_30fps.mp4",
+"reuse": "t12/02-highway-night"
+},
+{
+"name": "02-s-closed-sign",
+"id": 13633619,
+"url": "https://videos.pexels.com/video-files/13633619/13633619-hd_1920_1080_30fps.mp4",
+"reuse": "t12/03-closed-sign"
+},
+{
+"name": "03-s-door-sign",
+"id": 6229611,
+"url": "https://videos.pexels.com/video-files/6229611/6229611-hd_1920_1080_25fps.mp4",
+"reuse": "t12/04-door-sign-turn"
+},
+{
+"name": "04-s-empty-rest",
+"id": 7320541,
+"url": "https://videos.pexels.com/video-files/7320541/7320541-hd_1920_1080_30fps.mp4",
+"reuse": "t12/17-empty-restaurant"
+},
+{
+"name": "05-s-empty-tables",
+"id": 12153352,
+"url": "https://videos.pexels.com/video-files/12153352/12153352-hd_1920_1080_30fps.mp4",
+"reuse": "t12/18-empty-tables"
+},
+{
+"name": "06-s-empty-high",
+"id": 7426384,
+"url": "https://videos.pexels.com/video-files/7426384/7426384-hd_2048_864_25fps.mp4",
+"reuse": "t12/19-empty-table-high"
+},
+{
+"name": "07-s-pep-oven",
+"id": 36595903,
+"url": "https://videos.pexels.com/video-files/36595903/15516295_1920_1080_30fps.mp4",
+"reuse": "t12/05-pepperoni-oven"
+},
+{
+"name": "08-s-pizza-cut",
+"id": 8546305,
+"url": "https://videos.pexels.com/video-files/8546305/8546305-hd_1920_1080_25fps.mp4",
+"reuse": "t12/06-pizza-cutting"
+},
+{
+"name": "09-s-pizza-box",
+"id": 8164102,
+"url": "https://videos.pexels.com/video-files/8164102/8164102-hd_2048_1080_25fps.mp4",
+"reuse": "t12/08-pizza-box"
+},
+{
+"name": "10-s-boxes-door",
+"id": 4169883,
+"url": "https://videos.pexels.com/video-files/4169883/4169883-hd_1920_1080_25fps.mp4",
+"reuse": "t12/11-boxes-front-door"
+},
+{
+"name": "11-s-driver-bell",
+"id": 6406114,
+"url": "https://videos.pexels.com/video-files/6406114/6406114-hd_1920_1080_25fps.mp4",
+"reuse": "t12/12-driver-doorbell"
+},
+{
+"name": "12-s-driver-drive",
+"id": 6868102,
+"url": "https://videos.pexels.com/video-files/6868102/6868102-hd_1920_1080_30fps.mp4",
+"reuse": "t12/15-driver-driving"
+},
+{
+"name": "13-s-soda-pour",
+"id": 9021799,
+"url": "https://videos.pexels.com/video-files/9021799/9021799-hd_1920_1080_25fps.mp4",
+"reuse": "t12/31-soda-pour"
+},
+{
+"name": "14-s-calculator",
+"id": 7688068,
+"url": "https://videos.pexels.com/video-files/7688068/7688068-hd_1920_1080_30fps.mp4",
+"reuse": "t12/32-calculator"
+},
+{
+"name": "15-s-documents",
+"id": 8298004,
+"url": "https://videos.pexels.com/video-files/8298004/8298004-hd_1920_1080_25fps.mp4",
+"reuse": "t12/34-documents"
+},
+{
+"name": "16-s-counting-money",
+"id": 6326929,
+"url": "https://videos.pexels.com/video-files/6326929/6326929-hd_2048_1080_25fps.mp4",
+"reuse": "t12/37-counting-money"
+},
+{
+"name": "17-s-stacking-bills",
+"id": 6146720,
+"url": "https://videos.pexels.com/video-files/6146720/6146720-hd_1920_1080_25fps.mp4",
+"reuse": "t12/38-stacking-bills"
+},
+{
+"name": "18-s-stock-market",
+"id": 8480244,
+"url": "https://videos.pexels.com/video-files/8480244/8480244-hd_1920_1080_25fps.mp4",
+"reuse": "t12/40-stock-market"
+},
+{
+"name": "19-s-calendar",
+"id": 4378032,
+"url": "https://videos.pexels.com/video-files/4378032/4378032-hd_1920_1080_25fps.mp4",
+"reuse": "t12/42-calendar"
+},
+{
+"name": "20-s-vintage-70s",
+"id": 31966106,
+"url": "https://videos.pexels.com/video-files/31966106/13621210_1920_1080_30fps.mp4",
+"reuse": "t12/24-vintage-family-70s"
+},
+{
+"name": "21-s-super8",
+"id": 31966139,
+"url": "https://videos.pexels.com/video-files/31966139/13621222_1920_1080_30fps.mp4",
+"reuse": "t12/50-vintage-super8"
+},
+{
+"name": "22-s-kids-reading",
+"id": 8471666,
+"url": "https://videos.pexels.com/video-files/8471666/8471666-hd_2048_1080_25fps.mp4",
+"reuse": "t12/28-kids-reading"
+},
+{
+"name": "23-s-jukebox",
+"id": 35611172,
+"url": "https://videos.pexels.com/video-files/35611172/15091418_1920_1080_30fps.mp4",
+"reuse": "t12/30-jukebox-dusk"
+},
+{
+"name": "24-s-elderly-pizza",
+"id": 7320139,
+"url": "https://videos.pexels.com/video-files/7320139/7320139-hd_1920_1080_25fps.mp4",
+"reuse": "t12/41-elderly-pizza"
+},
+{
+"name": "25-s-phone-app",
+"id": 5700371,
+"url": "https://videos.pexels.com/video-files/5700371/5700371-hd_1920_1080_24fps.mp4",
+"reuse": "t12/46-phone-app"
+},
+{
+"name": "26-s-town-dusk",
+"id": 33845058,
+"url": "https://videos.pexels.com/video-files/33845058/14362902_1920_1080_60fps.mp4",
+"reuse": "t12/01-town-dusk"
+},
+{
+"name": "27-s-country-road",
+"id": 5899523,
+"url": "https://videos.pexels.com/video-files/5899523/5899523-hd_1920_1080_30fps.mp4",
+"reuse": "t12/48-country-road"
+},
+{
+"name": "28-s-lobster-tank",
+"id": 3765075,
+"url": "https://videos.pexels.com/video-files/3765075/3765075-hd_1920_1080_30fps.mp4",
+"reuse": "t14/08-s-lobster-tank"
+},
+{
+"name": "29-s-surf-turf",
+"id": 19049694,
+"url": "https://videos.pexels.com/video-files/19049694/19049694-hd_1920_1080_30fps.mp4",
+"reuse": "t14/09-s-surf-turf"
+},
+{
+"name": "30-s-waiter",
+"id": 5820011,
+"url": "https://videos.pexels.com/video-files/5820011/5820011-hd_1920_1080_25fps.mp4",
+"reuse": "t14/10-s-waiter"
+},
+{
+"name": "31-s-birthday",
+"id": 6305187,
+"url": "https://videos.pexels.com/video-files/6305187/6305187-hd_1920_1080_25fps.mp4",
+"reuse": "t14/11-s-birthday"
+},
+{
+"name": "32-s-fryer",
+"id": 2076483,
+"url": "https://videos.pexels.com/video-files/2076483/2076483-hd_1920_1080_30fps.mp4",
+"reuse": "t14/07-s-fryer"
+},
+{
+"name": "33-s-office-night",
+"id": 40806780,
+"url": "https://videos.pexels.com/video-files/40806780/17435826_1920_1080_30fps.mp4",
+"reuse": "t14/13-s-office-night"
+},
+{
+"name": "34-s-sold-sign",
+"id": 8471103,
+"url": "https://videos.pexels.com/video-files/8471103/8471103-hd_1920_1080_25fps.mp4",
+"reuse": "t14/01-s-sold-sign"
+},
+{
+"name": "35-s-signing",
+"id": 8814718,
+"url": "https://videos.pexels.com/video-files/8814718/8814718-hd_1920_1080_25fps.mp4",
+"reuse": "t14/04-s-signing"
+},
+{
+"name": "36-s-nyse",
+"id": 4319342,
+"url": "https://videos.pexels.com/video-files/4319342/4319342-hd_1920_1080_30fps.mp4",
+"reuse": "t14/05-s-nyse"
+},
+{
+"name": "37-s-wallst",
+"id": 37558975,
+"url": "https://videos.pexels.com/video-files/37558975/15915251_1920_1080_24fps.mp4",
+"reuse": "t14/06-s-wallst"
+},
+{
+"name": "38-s-chicken",
+"id": 4253714,
+"url": "https://videos.pexels.com/video-files/4253714/4253714-hd_1366_720_50fps.mp4",
+"reuse": "t15/48-s-chicken"
+},
+{
+"name": "39-s-chicken2",
+"id": 6645706,
+"url": "https://videos.pexels.com/video-files/6645706/6645706-hd_1920_1080_30fps.mp4",
+"reuse": "t15/49-s-chicken2"
+},
+{
+"name": "40-s-breakfast",
+"id": 4753270,
+"url": "https://videos.pexels.com/video-files/4753270/4753270-hd_1920_1080_30fps.mp4",
+"reuse": "t15/50-s-breakfast"
+},
+{
+"name": "41-s-eggs",
+"id": 8060390,
+"url": "https://videos.pexels.com/video-files/8060390/8060390-hd_1366_720_25fps.mp4",
+"reuse": "t15/51-s-eggs"
+},
+{
+"name": "42-s-breakfast-men",
+"id": 4753175,
+"url": "https://videos.pexels.com/video-files/4753175/4753175-hd_1920_1080_30fps.mp4",
+"reuse": "t15/52-s-breakfast-men"
+},
+{
+"name": "43-s-couple-bill",
+"id": 6963493,
+"url": "https://videos.pexels.com/video-files/6963493/6963493-hd_1920_1080_25fps.mp4",
+"reuse": "t15/53-s-couple-bill"
+},
+{
+"name": "44-s-couple-bill2",
+"id": 6963478,
+"url": "https://videos.pexels.com/video-files/6963478/6963478-hd_1920_1080_25fps.mp4",
+"reuse": "t15/54-s-couple-bill2"
+},
+{
+"name": "45-s-diner-booth",
+"id": 6531897,
+"url": "https://videos.pexels.com/video-files/6531897/6531897-hd_1366_720_25fps.mp4",
+"reuse": "t15/23-s-diner-booth"
+},
+{
+"name": "46-s-diner-booth2",
+"id": 7654105,
+"url": "https://videos.pexels.com/video-files/7654105/7654105-hd_1366_720_25fps.mp4",
+"reuse": "t15/24-s-diner-booth2"
+},
+{
+"name": "47-s-coffee-pot",
+"id": 5101693,
+"url": "https://videos.pexels.com/video-files/5101693/5101693-hd_1920_1080_30fps.mp4",
+"reuse": "t15/16-s-coffee-pot"
+},
+{
+"name": "48-s-retro-diner",
+"id": 35611172,
+"url": "https://videos.pexels.com/video-files/35611172/15091418_1920_1080_30fps.mp4",
+"reuse": "t15/21-s-retro-diner"
+},
+{
+"name": "49-s-elderly-booth",
+"id": 8870221,
+"url": "https://videos.pexels.com/video-files/8870221/8870221-hd_1920_1080_25fps.mp4",
+"reuse": "t15/79-s-elderly-booth"
+},
+{
+"name": "50-s-elderly-bill",
+"id": 8870222,
+"url": "https://videos.pexels.com/video-files/8870222/8870222-hd_1920_1080_25fps.mp4",
+"reuse": "t15/81-s-elderly-bill"
+},
+{
+"name": "51-s-walk-rain",
+"id": 39567655,
+"url": "https://videos.pexels.com/video-files/39567655/16863763_1920_1080_30fps.mp4",
+"reuse": "t15/56-s-walk-past-rain"
+},
+{
+"name": "52-s-check",
+"id": 6117602,
+"url": "https://videos.pexels.com/video-files/6117602/6117602-hd_1366_720_25fps.mp4",
+"reuse": "t15/67-s-check"
+},
+{
+"name": "53-s-elderly-dine",
+"id": 7244277,
+"url": "https://videos.pexels.com/video-files/7244277/7244277-hd_1366_720_25fps.mp4",
+"reuse": "t15/78-s-elderly-dine"
+},
+{
+"name": "54-s-burgers",
+"id": 8522955,
+"url": "https://videos.pexels.com/video-files/8522955/8522955-hd_1920_1080_30fps.mp4",
+"reuse": "t16/25-s-burgers"
+},
+{
+"name": "55-s-phone-type",
+"id": 4671883,
+"url": "https://videos.pexels.com/video-files/4671883/4671883-hd_1920_1080_25fps.mp4",
+"reuse": "t16/30-s-phone-type"
+},
+{
+"name": "56-s-elderly-news",
+"id": 6975701,
+"url": "https://videos.pexels.com/video-files/6975701/6975701-hd_1366_720_25fps.mp4",
+"reuse": "t16/17-s-elderly-news"
+},
+{
+"name": "57-s-chart",
+"id": 38168755,
+"url": "https://videos.pexels.com/video-files/38168755/16204629_1920_1080_25fps.mp4",
+"reuse": "t16/38-s-chart"
+},
+{
+"name": "58-s-office",
+"id": 7317314,
+"url": "https://videos.pexels.com/video-files/7317314/7317314-hd_1920_1080_25fps.mp4",
+"reuse": "t16/26-s-office"
+},
+{
+"name": "59-p-ph-closed-elkhart",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Closed_Old_Style_Pizza_Hut_-_Elkhart_Indiana.jpg/1920px-Closed_Old_Style_Pizza_Hut_-_Elkhart_Indiana.jpg",
+"credit": "Closed Old Style Pizza Hut - Elkhart Indiana.jpg \u2014 Bugsfromsafeway \u2014 CC0 (Wikimedia Commons)",
+"reuse": "t12/52-wm-closed-elkhart"
+},
+{
+"name": "60-p-ph-former-dawson",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Former_Pizza_Hut%2C_Dawson.jpg/1920px-Former_Pizza_Hut%2C_Dawson.jpg",
+"credit": "Former Pizza Hut, Dawson.jpg \u2014 Michael Rivera \u2014 CC BY-SA 4.0 (Wikimedia Commons)",
+"reuse": "t12/54-wm-former-dawson"
+},
+{
+"name": "61-p-ph-classic",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pizza_Hut_Classic_-_Kilmarnock%2C_Virginia.jpg/1920px-Pizza_Hut_Classic_-_Kilmarnock%2C_Virginia.jpg",
+"credit": "Pizza Hut Classic - Kilmarnock, Virginia.jpg \u2014 Aaron F. Stone \u2014 CC BY-SA 2.0 (Wikimedia Commons)",
+"reuse": "t12/62-wm-classic-kilmarnock"
+},
+{
+"name": "62-p-ph-first",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/FirstPizzaHut.jpg",
+"credit": "FirstPizzaHut.jpg \u2014 Sanjay Acharya \u2014 CC BY-SA 3.0 (Wikimedia Commons)",
+"reuse": "t12/63-wm-first-wichita"
+},
+{
+"name": "63-p-ph-interior",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/2023-08-03_20_52_45_Interior_of_the_Pizza_Hut_along_Burlington_County_Route_630_%28Woodlane_Road%29_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg/1920px-2023-08-03_20_52_45_Interior_of_the_Pizza_Hut_along_Burlington_County_Route_630_%28Woodlane_Road%29_in_Westampton_Township%2C_Burlington_County%2C_New_Jersey.jpg",
+"credit": "2023-08-03 20 52 45 Interior of the Pizza Hut along Burlington County Route 630 (Woodlane Road) in Westampton Township, Burlington County, New Jersey.jpg \u2014 Famartin \u2014 CC BY-SA 4.0 (Wikimedia Commons)",
+"reuse": "t12/74-wm-interior-westampton"
+},
+{
+"name": "64-p-ph-night",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2015-04-17_23_54_26_Pizza_Hut_restaurant_at_night_along_Idaho_Street_%28Interstate_80_Business%29_in_Elko%2C_Nevada.jpg/1920px-2015-04-17_23_54_26_Pizza_Hut_restaurant_at_night_along_Idaho_Street_%28Interstate_80_Business%29_in_Elko%2C_Nevada.jpg",
+"credit": "2015-04-17 23 54 26 Pizza Hut restaurant at night along Idaho Street (Interstate 80 Business) in Elko, Nevada.jpg \u2014 Famartin \u2014 CC BY-SA 4.0 (Wikimedia Commons)",
+"reuse": "t12/77-wm-elko-night"
+},
+{
+"name": "65-p-ph-kalamazoo",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Pizza_Hut_-_5625_Gull_Road%2C_Kalamazoo_%2851123964537%29.jpg/1920px-Pizza_Hut_-_5625_Gull_Road%2C_Kalamazoo_%2851123964537%29.jpg",
+"credit": "Pizza Hut - 5625 Gull Road, Kalamazoo (51123964537).jpg \u2014 Kzoo Cowboy \u2014 CC BY 2.0 (Wikimedia Commons)",
+"reuse": "t12/64-wm-kalamazoo"
+},
+{
+"name": "66-p-pizzahut-delivery",
+"photo": true,
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Pizza_hut_delivery_%283300210330%29.jpg/1920px-Pizza_hut_delivery_%283300210330%29.jpg",
+"credit": "Pizza hut delivery (3300210330).jpg \u2014 Windell Oskay \u2014 CC BY 2.0 (Wikimedia Commons)",
+"reuse": "t12/70-wm-delivery-sunnyvale"
+},
+{
+"name": "67-p-wendys-groveton",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Exterior_view%2C_Groveton_Wendy%27s.jpg/1920px-Exterior_view%2C_Groveton_Wendy%27s.jpg",
+"credit": "Wendy's, Groveton \u2014 CC BY-SA 4.0",
+"reuse": "t16/60-p-wendys"
+},
+{
+"name": "68-p-burger-king",
+"photo": true,
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Burger_King_exterior_in_Houston%2C_TX.jpg/1920px-Burger_King_exterior_in_Houston%2C_TX.jpg",
+"credit": "Burger King, Houston \u2014 CC BY 4.0",
+"reuse": "t16/61-p-burger-king"
+},
+{
+"name": "69-s-chicken-fry",
+"id": 34438330,
+"url": "https://videos.pexels.com/video-files/34438330/14592143_1920_1080_30fps.mp4"
+},
+{
+"name": "70-s-chicken-fry2",
+"id": 4064770,
+"url": "https://videos.pexels.com/video-files/4064770/4064770-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "71-s-chicken-box",
+"id": 4253714,
+"url": "https://videos.pexels.com/video-files/4253714/4253714-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "72-s-family-dinner",
+"id": 6305041,
+"url": "https://videos.pexels.com/video-files/6305041/6305041-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "73-s-elderly-couple",
+"id": 8877886,
+"url": "https://videos.pexels.com/video-files/8877886/8877886-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "74-s-xmas-lights",
+"id": 5914841,
+"url": "https://videos.pexels.com/video-files/5914841/5914841-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "75-s-xmas-downtown",
+"id": 6216177,
+"url": "https://videos.pexels.com/video-files/6216177/6216177-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "76-s-snow-city",
+"id": 6554025,
+"url": "https://videos.pexels.com/video-files/6554025/6554025-hd_1920_1080_24fps.mp4"
+},
+{
+"name": "77-s-quiet-street",
+"id": 35573206,
+"url": "https://videos.pexels.com/video-files/35573206/15073648_1920_1080_30fps.mp4"
+},
+{
+"name": "78-s-neon-diner",
+"id": 36032432,
+"url": "https://videos.pexels.com/video-files/36032432/15280589_1920_1080_24fps.mp4"
+},
+{
+"name": "79-s-pancakes-syrup",
+"id": 6529558,
+"url": "https://videos.pexels.com/video-files/6529558/6529558-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "80-s-pancakes-eat",
+"id": 7015405,
+"url": "https://videos.pexels.com/video-files/7015405/7015405-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "81-s-breakfast-people",
+"id": 6529457,
+"url": "https://videos.pexels.com/video-files/6529457/6529457-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "82-s-tacos",
+"id": 4970519,
+"url": "https://videos.pexels.com/video-files/4970519/4970519-hd_2048_1080_30fps.mp4"
+},
+{
+"name": "83-s-drive-thru-night",
+"id": 12753989,
+"url": "https://videos.pexels.com/video-files/12753989/12753989-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "84-s-drive-thru",
+"id": 6529448,
+"url": "https://videos.pexels.com/video-files/6529448/6529448-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "85-s-shrimp-flour",
+"id": 8879799,
+"url": "https://videos.pexels.com/video-files/8879799/8879799-hd_2048_1080_25fps.mp4"
+},
+{
+"name": "86-s-surf-turf2",
+"id": 19049694,
+"url": "https://videos.pexels.com/video-files/19049694/19049694-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "87-s-theme-park",
+"id": 12281880,
+"url": "https://videos.pexels.com/video-files/12281880/12281880-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "88-s-coaster",
+"id": 12281879,
+"url": "https://videos.pexels.com/video-files/12281879/12281879-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "89-s-gavel",
+"id": 6101343,
+"url": "https://videos.pexels.com/video-files/6101343/6101343-hd_2048_1080_30fps.mp4"
+},
+{
+"name": "90-s-gavel2",
+"id": 6101367,
+"url": "https://videos.pexels.com/video-files/6101367/6101367-hd_2048_1080_30fps.mp4"
+},
+{
+"name": "91-s-video-call",
+"id": 6985526,
+"url": "https://videos.pexels.com/video-files/6985526/6985526-hd_1920_1080_25fps.mp4"
+},
+{
+"name": "92-s-menu-board",
+"id": 6103527,
+"url": "https://videos.pexels.com/video-files/6103527/6103527-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "93-s-fries-fry",
+"id": 35851610,
+"url": "https://videos.pexels.com/video-files/35851610/15203371_1920_1080_30fps.mp4"
+},
+{
+"name": "94-s-fries",
+"id": 7490594,
+"url": "https://videos.pexels.com/video-files/7490594/7490594-hd_2048_1080_30fps.mp4"
+},
+{
+"name": "95-s-burger-grill",
+"id": 34556299,
+"url": "https://videos.pexels.com/video-files/34556299/14641961_1920_1080_24fps.mp4"
+},
+{
+"name": "96-s-patties",
+"id": 8523306,
+"url": "https://videos.pexels.com/video-files/8523306/8523306-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "97-s-coffee-pour",
+"id": 5101693,
+"url": "https://videos.pexels.com/video-files/5101693/5101693-hd_1920_1080_30fps.mp4"
+},
+{
+"name": "98-s-lot-night",
+"id": 34765010,
+"url": "https://videos.pexels.com/video-files/34765010/14738331_1920_1080_24fps.mp4"
+},
+{
+"name": "99-s-lot-aerial",
+"id": 40523659,
+"url": "https://videos.pexels.com/video-files/40523659/17315469_1920_1080_50fps.mp4"
+},
+{
+"name": "100-s-highway-sign",
+"id": 40631592,
+"url": "https://videos.pexels.com/video-files/40631592/17359296_1920_1080_60fps.mp4"
+},
+{
+"name": "101-s-town-twilight",
+"id": 33845057,
+"url": "https://videos.pexels.com/video-files/33845057/14362911_1920_1080_60fps.mp4"
+},
+{
+"name": "102-s-town-main",
+"id": 33845059,
+"url": "https://videos.pexels.com/video-files/33845059/14362854_1920_1080_60fps.mp4"
+},
+{
+"name": "103-p-ab-night",
+"id": "t17-p-ab-night",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Applebee%27s_night_view.jpg/1920px-Applebee%27s_night_view.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "104-p-ab-empty",
+"id": "t17-p-ab-empty",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Empty_Applebee%27s%2C_Village_Commons%2C_Tallahassee.jpg/1920px-Empty_Applebee%27s%2C_Village_Commons%2C_Tallahassee.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "105-p-ab-coventry",
+"id": "t17-p-ab-coventry",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Applebee%27s_%28Coventry%2C_Rhode_Island%29_%2828006352099%29.jpg/1920px-Applebee%27s_%28Coventry%2C_Rhode_Island%29_%2828006352099%29.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "106-p-ab-griffin",
+"id": "t17-p-ab-griffin",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Applebee%27s%2C_Griffin.JPG/1920px-Applebee%27s%2C_Griffin.JPG",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "107-p-idrive",
+"id": "t17-p-idrive",
+"url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/IDrive_Street_View.JPG",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "108-p-idrive2",
+"id": "t17-p-idrive2",
+"url": "https://upload.wikimedia.org/wikipedia/commons/0/06/International_Drive_-_panoramio.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "109-p-seaworld",
+"id": "t17-p-seaworld",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/SeaWorld_Orlando_lighthouse.jpg/1920px-SeaWorld_Orlando_lighthouse.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "110-p-jack-cool",
+"id": "t17-p-jack-cool",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Cool_Jack_in_the_Box_%2848316243441%29.jpg/1920px-Cool_Jack_in_the_Box_%2848316243441%29.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "111-p-jack-stockton",
+"id": "t17-p-jack-stockton",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jack_in_the_Box_Stockton%2C_California.jpg/1920px-Jack_in_the_Box_Stockton%2C_California.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "112-p-jack-lebec",
+"id": "t17-p-jack-lebec",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Jack_in_the_Box_Lebec%2C_California.jpg/1920px-Jack_in_the_Box_Lebec%2C_California.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "113-p-jack-tacos",
+"id": "t17-p-jack-tacos",
+"url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Jack_In_The_Box_Taco_inside_%2837499937841%29.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "114-p-jack-taco",
+"id": "t17-p-jack-taco",
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jack_In_The_Box_Taco_%2814521267524%29.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "115-p-deltaco",
+"id": "t17-p-deltaco",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/A_Del_Taco_restaurant_in_Las_Vegas%2C_Nevada.jpg/1920px-A_Del_Taco_restaurant_in_Las_Vegas%2C_Nevada.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "116-p-rl-chatt",
+"id": "t17-p-rl-chatt",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/A_Red_Lobster_seafood_restaurant_in_Chattanooga%2C_Tennessee_01.jpg/1920px-A_Red_Lobster_seafood_restaurant_in_Chattanooga%2C_Tennessee_01.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "117-p-rl-chatt4",
+"id": "t17-p-rl-chatt4",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_Red_Lobster_seafood_restaurant_in_Chattanooga%2C_Tennessee_04.jpg/1920px-A_Red_Lobster_seafood_restaurant_in_Chattanooga%2C_Tennessee_04.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "118-p-rl-tank",
+"id": "t17-p-rl-tank",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_lobster_tank_at_a_Red_Lobster_restaurant_in_Knoxville%2C_Tennessee_02.jpg/1920px-The_lobster_tank_at_a_Red_Lobster_restaurant_in_Knoxville%2C_Tennessee_02.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "119-p-rl-dining",
+"id": "t17-p-rl-dining",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_interior_dining_room_of_a_Red_Lobster_restaurant_in_Knoxville%2C_Tennessee_04.jpg/1920px-The_interior_dining_room_of_a_Red_Lobster_restaurant_in_Knoxville%2C_Tennessee_04.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "120-p-rl-host",
+"id": "t17-p-rl-host",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_host_stand_at_a_Red_Lobster_restaurant_in_Knoxville%2C_Tennessee_01.jpg/1920px-The_host_stand_at_a_Red_Lobster_restaurant_in_Knoxville%2C_Tennessee_01.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "121-p-rl-tallahassee",
+"id": "t17-p-rl-tallahassee",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Red_Lobster%2C_Monroe_St%2C_Tallahassee.JPG/1920px-Red_Lobster%2C_Monroe_St%2C_Tallahassee.JPG",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "122-p-hd-original",
+"id": "t17-p-hd-original",
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Original_Hardee%27s_franchise.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "123-p-hd-salem",
+"id": "t17-p-hd-salem",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hardee%27s%2C_Salem%2C_Virginia_.jpg/1920px-Hardee%27s%2C_Salem%2C_Virginia_.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "124-p-hd-chatt",
+"id": "t17-p-hd-chatt",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Hardee%27s%2C_Chattahoochee.jpg/1920px-Hardee%27s%2C_Chattahoochee.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "125-p-hd-i10",
+"id": "t17-p-hd-i10",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sunoco_with_Hardee%27s%2C_Jefferson_County%2C_near_Exit_225%2C_I10.jpg/1920px-Sunoco_with_Hardee%27s%2C_Jefferson_County%2C_near_Exit_225%2C_I10.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "126-p-hd-franklin",
+"id": "t17-p-hd-franklin",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Hardee%27s_fast-food_restaurant_in_Franklin%2C_North_Carolina.jpg/1920px-Hardee%27s_fast-food_restaurant_in_Franklin%2C_North_Carolina.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "127-p-hd-former",
+"id": "t17-p-hd-former",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Former_Hardee%27s%2C_S_Patterson_St%2C_Valdosta.jpg/1920px-Former_Hardee%27s%2C_S_Patterson_St%2C_Valdosta.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "128-p-wendys-dublin",
+"id": "t17-p-wendys-dublin",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wendy%27s_flagship_restaurant_%28Dublin%2C_Ohio%29.jpg/1920px-Wendy%27s_flagship_restaurant_%28Dublin%2C_Ohio%29.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "129-p-wendys-athens",
+"id": "t17-p-wendys-athens",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/A_Wendy%27s_fast-food_restaurant_in_Athens%2C_Georgia_01.jpg/1920px-A_Wendy%27s_fast-food_restaurant_in_Athens%2C_Georgia_01.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "130-p-wendys-counter",
+"id": "t17-p-wendys-counter",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Wendy%27s_fast-food_chain_restaurant_order_counter_01.jpg/1920px-A_Wendy%27s_fast-food_chain_restaurant_order_counter_01.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "131-p-dave-thomas",
+"id": "t17-p-dave-thomas",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Dave_Thomas_1998.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "132-p-dave-statue",
+"id": "t17-p-dave-statue",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dave_Thomas_statue_at_Wendy%27s_Flagship_Restaurant.jpg/1920px-Dave_Thomas_statue_at_Wendy%27s_Flagship_Restaurant.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "133-p-kfc-bucket",
+"id": "t17-p-kfc-bucket",
+"url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/KFC_bucket_restaurant.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "134-p-kfc-murphy",
+"id": "t17-p-kfc-murphy",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_modern_KFC_restaurant_in_Murphy%2C_North_Carolina.jpg/1920px-A_modern_KFC_restaurant_in_Murphy%2C_North_Carolina.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "135-p-kfc-tb-fitz",
+"id": "t17-p-kfc-tb-fitz",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/KFC_Taco_Bell%2C_Fitzgerald.jpg/1920px-KFC_Taco_Bell%2C_Fitzgerald.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "136-p-kfc-tb-miami",
+"id": "t17-p-kfc-tb-miami",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/KFC_Taco_Bell_Combo_Miami_FL%2C_September_2023_-_1.jpg/1920px-KFC_Taco_Bell_Combo_Miami_FL%2C_September_2023_-_1.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "137-p-kfc-interior",
+"id": "t17-p-kfc-interior",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/KFC_interior_Miami%2C_Florida%2C_May_2023.jpg/1920px-KFC_interior_Miami%2C_Florida%2C_May_2023.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "138-p-dennys-dallas",
+"id": "t17-p-dennys-dallas",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dallas_Dennys_Diner_sign.jpg/1920px-Dallas_Dennys_Diner_sign.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "139-p-dennys-sign",
+"id": "t17-p-dennys-sign",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Denny%27s_Restaurant_Sign_in_Ontario%2C_Oregon.jpg/1920px-Denny%27s_Restaurant_Sign_in_Ontario%2C_Oregon.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "140-p-dennys-sherman",
+"id": "t17-p-dennys-sherman",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Denny%27s_Restaurant_%28Sherman_Way%29.jpg/1920px-Denny%27s_Restaurant_%28Sherman_Way%29.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "141-p-dennys-brooklyn",
+"id": "t17-p-dennys-brooklyn",
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Denny%27s_Restaurant_in_Brooklyn_NY.jpg/1920px-Denny%27s_Restaurant_in_Brooklyn_NY.jpg",
+"photo": true,
+"max_sec": 10
+},
+{
+"name": "142-p-dennys-2009",
+"id": "t17-p-dennys-2009",
+"url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Denny%27s_%283695681972%29.jpg",
+"photo": true,
+"max_sec": 10
+}
+]
+}

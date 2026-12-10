@@ -1,0 +1,22 @@
+{
+"out": "public/broll/t17ev",
+"sheet": "public/research/t17-evidence-sheet.jpg",
+"clips": [],
+"evidence_out": "public/evidence/t17",
+"evidence": [
+{"name": "fc-applebees", "url": "https://www.fastcompany.com/91518180", "find": ["SeaWorld", "Daytona"]},
+{"name": "nrn-2for20", "url": "https://www.nrn.com/menu-trends/applebee-s-expands-2-for-20-menu", "find": ["2 for $20"]},
+{"name": "ab-2for25", "url": "https://www.applebees.com/en/news/2025/applebees-amps-up-flavor-and-menu-innovation-on-2-for-25-menu-with-new-grilled-cheese-cheeseburger", "find": ["2 for $25"]},
+{"name": "cbs-jack", "url": "https://www.cbsnews.com/news/jack-in-the-box-closing-200-restaurants", "find": ["gotten away from", "200"]},
+{"name": "yf-jack", "url": "https://finance.yahoo.com/news/75-old-fast-food-chain-201300029.html", "find": ["Del Taco", "7.4%"]},
+{"name": "ent-hardees", "url": "https://www.entrepreneur.com/franchise-500/77-hardees-locations-closed-for-good", "find": ["77"]},
+{"name": "aol-hardees", "url": "https://www.aol.com/articles/hardees-locations-close-states-end-232443935.html", "find": ["Wherever ARC", "$6.5 million"]},
+{"name": "rb-hardees", "url": "https://restaurantbusinessonline.com/financing/large-hardees-franchisee-declares-chapter-7-bankruptcy", "find": ["Wherever ARC"]},
+{"name": "aol-wendys", "url": "https://www.aol.com/articles/wendys-closing-hundreds-locations-across-163000047.html", "find": ["11.3%"]},
+{"name": "tenn-wendys", "url": "https://www.10news.com/business/company-news/wendys-keeps-biggie-deals-as-it-closes-hundreds-of-underperforming-stores", "find": ["interim"]},
+{"name": "lx-kfc", "url": "https://lexpress-franchise.com/en-us/news/tasty-chickn-kfc-closures-christmas/", "find": ["Christmas Eve", "auction"]},
+{"name": "ktvu-dennys", "url": "https://www.ktvu.com/news/diners-shocked-higher-price-popular-dennys-platter", "find": ["$78", "$17.99"]},
+{"name": "fc-dennys", "url": "https://www.fastcompany.com/91636934/dennys-closing-stores-2026-list-of-locations-franchise-bankrupt", "find": ["poor and getting worse", "viable restaurants"]},
+{"name": "nrn-dennys", "url": "https://www.nrn.com/family-dining/denny-s-closes-another-five-locations-in-minnesota-and-wisconsin", "find": ["Denny"]}
+]
+}
