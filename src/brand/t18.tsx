@@ -97,10 +97,10 @@ export const Sticker: React.FC<{ at?: number; model?: string; year?: string; row
 export const DataChain: React.FC<{ nodes: { text: string; sub?: string; at: number }[]; title?: string; at?: number }> = ({ nodes, title, at = 0.05 }) => {
   const { p } = useT();
   const k = p(at, at + 0.4);
-  const W = 330;
+  const W = 380;
   return (
     <div style={{ opacity: k, display: "flex", flexDirection: "column", alignItems: "center", gap: 34 }}>
-      {title && <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 26, letterSpacing: "0.24em", color: C6.mint }}>{title}</div>}
+      {title && <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 34, letterSpacing: "0.2em", color: C6.mint }}>{title}</div>}
       <div style={{ display: "flex", alignItems: "center" }}>
         {nodes.map((n, i) => {
           const nk = p(n.at, n.at + 0.35, easeBack);
@@ -108,13 +108,13 @@ export const DataChain: React.FC<{ nodes: { text: string; sub?: string; at: numb
           return (
             <React.Fragment key={i}>
               {i > 0 && (
-                <svg width={90} height={40} style={{ opacity: nk }}>
+                <svg width={70} height={40} style={{ opacity: nk }}>
                   <path d="M 6 20 L 70 20 M 56 8 L 76 20 L 56 32" stroke={C6.accent} strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               )}
-              <div style={{ width: W, height: 170, borderRadius: 18, background: last ? "rgba(200,16,46,.92)" : "rgba(4,32,42,.92)", border: `2px solid ${last ? "#ff8a8a" : "rgba(255,209,102,.35)"}`, boxShadow: "0 18px 50px rgba(0,0,0,.55)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 10, opacity: nk, transform: `translateY(${(1 - nk) * 24}px)` }}>
-                <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 40, letterSpacing: "0.06em", color: C6.ink, textAlign: "center" }}>{n.text}</div>
-                {n.sub && <div style={{ fontFamily: SANS, fontWeight: 600, fontSize: 22, letterSpacing: "0.12em", color: last ? "#ffe0e0" : C6.mint, textAlign: "center" }}>{n.sub}</div>}
+              <div style={{ width: W, height: 190, borderRadius: 18, background: last ? "rgba(200,16,46,.92)" : "rgba(4,32,42,.92)", border: `2px solid ${last ? "#ff8a8a" : "rgba(255,209,102,.35)"}`, boxShadow: "0 18px 50px rgba(0,0,0,.55)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 10, opacity: nk, transform: `translateY(${(1 - nk) * 24}px)` }}>
+                <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 48, letterSpacing: "0.04em", color: C6.ink, textAlign: "center" }}>{n.text}</div>
+                {n.sub && <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 26, letterSpacing: "0.1em", color: last ? "#ffe0e0" : C6.mint, textAlign: "center" }}>{n.sub}</div>}
               </div>
             </React.Fragment>
           );

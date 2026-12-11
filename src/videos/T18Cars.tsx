@@ -35,7 +35,7 @@ const BEATS: Beat[] = [
 <LiveSeq dur={2.1} src="FORBES" clips={[{ f: "fb-flags", len: 8.0 }]} /><Center x={960} y={150}><In at={1.06} from="fade"><Plate6 at={1.06}><Label6 at={1.06} size={56} color={C6.accent}>NOVEMBER SALES · −8%</Label6></Plate6></In></Center><Source6 at={1.06}>CarPro · Dec 2026</Source6>
 </>) },
   { from: 22.94, to: 31.34, back: null, el: (<>
-<LiveSeq dur={8.4} src="CBS NEWS · WBZ · CBS NEWS BOSTON" clips={[{ f: "cbs-bronco", len: 3.0 }, { f: "wbz-truck", len: 3.0, at: 2.7 }, { f: "cbs-showroom-red", len: 3.0, at: 5.2 }]} /><Center x={960} y={150}><In at={0.2} out={2.7} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>FORD</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.7} out={5.2} from="fade"><Plate6 at={2.7}><Label6 at={2.7} size={42} color={C6.accent}>KILLED ITS CHEAP CARS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.2} from="fade"><Plate6 at={5.2}><Label6 at={5.2} size={42} color={C6.accent}>NOW PROMISING CHEAPER CARS</Label6></Plate6></In></Center>
+<LiveSeq dur={8.4} src="CBS NEWS · WBZ · CBS NEWS BOSTON · CNBC" clips={[{ f: "cbs-bronco", len: 3.0 }, { f: "wbz-truck", len: 3.0, at: 2.7 }, { f: "cnbc-4", len: 6.0, at: 5.2 }]} /><Center x={960} y={150}><In at={0.2} out={2.7} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>FORD</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.7} out={5.2} from="fade"><Plate6 at={2.7}><Label6 at={2.7} size={42} color={C6.accent}>KILLED ITS CHEAP CARS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.2} from="fade"><Plate6 at={5.2}><Label6 at={5.2} size={42} color={C6.accent}>NOW PROMISING CHEAPER CARS</Label6></Plate6></In></Center>
 </>) },
   { from: 31.34, to: 39.66, back: null, el: (<>
 <LiveSeq dur={8.32} src="CBS NEWS · WMTW NEWS 8" clips={[{ f: "cbs-traffic", len: 5.0 }, { f: "wm-lot", len: 5.0, at: 5.54 }]} /><Center x={960} y={150}><In at={1.64} out={5.54} from="fade"><Plate6 at={1.64}><Label6 at={1.64} size={38} color={C6.accent}>THE ONE BIG THING YOU COULD COUNT ON</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.7} from="fade"><Plate6 at={6.7}><Label6 at={6.7} size={42} color={C6.accent}>…THAT PEOPLE WALK AWAY FROM</Label6></Plate6></In></Center>
@@ -68,7 +68,7 @@ const BEATS: Beat[] = [
 <LiveSeq dur={4.84} src="ABC7 CHICAGO · NBC4" clips={[{ f: "abc7-1", len: 3.0 }, { f: "nbc4-1", len: 5.0, at: 2.32 }]} /><Center x={960} y={150}><In at={2.32} from="fade"><Plate6 at={2.32}><Label6 at={2.32} size={40} color={C6.accent}>IT'S THE WAY THEY GET YOU TO THE PRICE</Label6></Plate6></In></Center>
 </>) },
   { from: 82.64, to: 89.14, back: null, el: (<>
-<LiveSeq dur={6.5} src="ABC7 · WMTW NEWS 8" clips={[{ f: "abc7-2", len: 3.0 }, { f: "wm-sticker", len: 3.0, at: 3.66 }]} /><Center x={960} y={150}><In at={0.1} out={3.66} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>SAN ANTONIO · A NEW FORD PICKUP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.66} from="fade"><Plate6 at={3.66}><Label6 at={3.66} size={42} color={C6.accent}>ORDER ACCEPTED · DEAL DONE</Label6></Plate6></In></Center>
+<LiveSeq dur={6.5} src="NBC4 · FOX 13" clips={[{ f: "nbc4-1", len: 5.0 }, { f: "fox13-2", len: 9.0, at: 3.66 }]} /><Center x={960} y={150}><In at={0.1} out={3.66} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>SAN ANTONIO · A NEW FORD PICKUP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.66} from="fade"><Plate6 at={3.66}><Label6 at={3.66} size={42} color={C6.accent}>ORDER ACCEPTED · DEAL DONE</Label6></Plate6></In></Center>
 </>) },
   { from: 89.14, to: 95.2, back: null, el: (<>
 <Evidence src="evidence/t18/tfl-sanantonio.png" size={[2880, 1800]} dur={6.06} frame="screen" marks={[{ x: 966, y: 603, w: 92, h: 34, at: 3.9 }]} zoom={0.85} source="TFLTRUCK · READER REPORT · 2022" url="tfltruck.com" />
@@ -77,16 +77,16 @@ const BEATS: Beat[] = [
 <LiveSeq dur={2.1} src="NBC4 COLUMBUS" clips={[{ f: "nbc4-2", len: 3.5 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={60} color={C6.accent}>AFTER SAYING YES</Label6></Plate6></In></Center>
 </>) },
   { from: 97.3, to: 105.4, back: null, el: (<>
-<LiveSeq dur={8.1} src="FOX 13 · NBC4" clips={[{ f: "fox13-1", len: 6.0 }, { f: "nbc4-3", len: 5.0, at: 3.04 }]} /><Center x={960} y={150}><In at={3.04} from="fade"><Plate6 at={3.04}><Label6 at={3.04} size={40} color={C6.accent}>FLORIDA · ONE ELECTRIC FORD PICKUP</Label6></Plate6></In></Center><Center x={960} y={930}><In at={6.14} from="fade"><Plate6 at={6.14}><Label6 at={6.14} size={48} color={C6.accent}>“MARKET ADJUSTMENT”</Label6></Plate6></In></Center>
+<LiveSeq dur={8.1} src="FOX 13 · NBC4" clips={[{ f: "fox13-1", len: 6.0 }, { f: "nbc4-3", len: 4.0, at: 3.04 }]} /><Center x={960} y={150}><In at={3.04} from="fade"><Plate6 at={3.04}><Label6 at={3.04} size={40} color={C6.accent}>FLORIDA · ONE ELECTRIC FORD PICKUP</Label6></Plate6></In></Center><Center x={960} y={930}><In at={6.14} from="fade"><Plate6 at={6.14}><Label6 at={6.14} size={48} color={C6.accent}>“MARKET ADJUSTMENT”</Label6></Plate6></In></Center>
 </>) },
-  { from: 105.4, to: 113.46, back: null, el: (<>
-<Drift><Center x={960} y={560}><Sticker at={0.05} model="FORD F-150 LIGHTNING" year="2022" w={760} rows={[{ label: "BASE PRICE", value: "MSRP", at: 0.05 }, { label: "MARKET ADJUSTMENT", value: "$69,554", at: 0.1, red: true }]} total={{ label: "TOTAL", value: "$140,603", at: 5.12 }} /></Center></Drift>
+  { from: 105.4, to: 113.46, back: (<><Stock6 n={62} dur={8.06} dim={0.55} graphics={true} /></>), el: (<>
+<Center x={960} y={560}><Sticker at={0.05} model="FORD F-150 LIGHTNING" year="2022" w={760} rows={[{ label: "BASE PRICE", value: "MSRP", at: 0.05 }, { label: "MARKET ADJUSTMENT", value: "$69,554", at: 0.1, red: true }]} total={{ label: "TOTAL", value: "$140,603", at: 5.12 }} /></Center>
 </>) },
   { from: 113.46, to: 116.92, back: null, el: (<>
 <Evidence src="evidence/t18/iev-69554.png" size={[2880, 1800]} dur={3.46} frame="screen" marks={[{ x: 1280, y: 816, w: 273, h: 110, at: 0.05 }]} zoom={0.85} source="INSIDEEVS · 2022" url="insideevs.com" /><Center x={960} y={930}><In at={2.2} from="fade"><Plate6 at={2.2}><Label6 at={2.2} size={42} color={C6.accent}>THE DEALER: “A MISTAKE”</Label6></Plate6></In></Center>
 </>) },
   { from: 116.92, to: 122.76, back: null, el: (<>
-<LiveSeq dur={5.84} src="CBC NEWS" clips={[{ f: "cbc-2", len: 6.0 }]} /><Center x={960} y={150}><In at={2.12} out={3.96} from="fade"><Plate6 at={2.12}><Label6 at={2.12} size={42} color={C6.accent}>MEANT TO WRITE $5,000…</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.96} from="fade"><Plate6 at={3.96}><Label6 at={3.96} size={42} color={C6.accent}>…HAND WROTE $70,000</Label6></Plate6></In></Center>
+<LiveSeq dur={5.84} src="CBC NEWS" clips={[{ f: "cbc-2", len: 9.0 }]} /><Center x={960} y={150}><In at={2.12} out={3.96} from="fade"><Plate6 at={2.12}><Label6 at={2.12} size={42} color={C6.accent}>MEANT TO WRITE $5,000…</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.96} from="fade"><Plate6 at={3.96}><Label6 at={3.96} size={42} color={C6.accent}>…HAND WROTE $70,000</Label6></Plate6></In></Center>
 </>) },
   { from: 122.76, to: 130.26, back: (<><Stock6 n={64} dur={7.5} dim={0} graphics={true} />
 <Stock6 n={65} from={5.58} dur={7.5} dim={0} graphics={true} /></>), el: (<>
@@ -126,7 +126,7 @@ const BEATS: Beat[] = [
 <Evidence src="evidence/t18/ws-f150.png" size={[2880, 1800]} dur={10.44} frame="screen" marks={[{ x: 1054, y: 602, w: 54, h: 38, at: 6.06 }]} zoom={0.85} source="WOLF STREET · 2023" url="wolfstreet.com" />
 </>) },
   { from: 215.32, to: 221.14, back: null, el: (<>
-<LiveSeq dur={5.82} src="FOX 13" clips={[{ f: "fox13-3", len: 6.0 }]} /><Center x={960} y={150}><In at={2.7} out={4.16} from="fade"><Plate6 at={2.7}><Label6 at={2.7} size={42} color={C6.accent}>IT LAPPED INFLATION</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.16} from="fade"><Plate6 at={4.16}><Label6 at={4.16} size={42} color={C6.accent}>…AND THEN WAVED</Label6></Plate6></In></Center>
+<LiveSeq dur={5.82} src="FORD TRUCKS TV AD · 1990" clips={[{ f: "f90-3", len: 6.0 }]} /><Center x={960} y={150}><In at={2.7} out={4.16} from="fade"><Plate6 at={2.7}><Label6 at={2.7} size={42} color={C6.accent}>IT LAPPED INFLATION</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.16} from="fade"><Plate6 at={4.16}><Label6 at={4.16} size={42} color={C6.accent}>…AND THEN WAVED</Label6></Plate6></In></Center>
 </>) },
   { from: 221.14, to: 230.24, back: (<><Stock6 n={38} dur={9.1} dim={0} graphics={true} />
 <Stock6 n={56} from={6.1} dur={9.1} dim={0} graphics={true} /></>), el: (<>
@@ -149,10 +149,10 @@ const BEATS: Beat[] = [
 <LiveSeq dur={4.76} src="CBS CHICAGO · 2018" clips={[{ f: "chi-2", len: 3.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>TO BE FAIR</Label6></Plate6></In></Center>
 </>) },
   { from: 257.24, to: 264.54, back: null, el: (<>
-<LiveSeq dur={7.3} src="CBS CHICAGO · NEWSY · 2018" clips={[{ f: "chi-4", len: 4.0 }, { f: "scripps-1", len: 6.0, at: 6.18 }]} /><Center x={960} y={150}><In at={3.24} out={6.18} from="fade"><Plate6 at={3.24}><Label6 at={3.24} size={40} color={C6.accent}>2018 · AMERICANS BUY TRUCKS AND SUVS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.18} from="fade"><Plate6 at={6.18}><Label6 at={6.18} size={42} color={C6.accent}>NOT SEDANS</Label6></Plate6></In></Center>
+<LiveSeq dur={7.3} src="CNBC · CBS CHICAGO" clips={[{ f: "cnbc-4", len: 6.0 }, { f: "chi-4", len: 4.0, at: 6.18 }]} /><Center x={960} y={150}><In at={3.24} out={6.18} from="fade"><Plate6 at={3.24}><Label6 at={3.24} size={40} color={C6.accent}>2018 · AMERICANS BUY TRUCKS AND SUVS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.18} from="fade"><Plate6 at={6.18}><Label6 at={6.18} size={42} color={C6.accent}>NOT SEDANS</Label6></Plate6></In></Center>
 </>) },
   { from: 264.54, to: 270.08, back: null, el: (<>
-<LiveSeq dur={5.54} src="CBS CHICAGO · APRIL 2018" clips={[{ f: "chi-1", len: 9.0 }]} />
+<Evidence src="evidence/t18/tc-ford2018.png" size={[2880, 1800]} dur={5.54} frame="screen" marks={[{ x: 889, y: 686, w: 327, h: 80, at: 3.22 }]} zoom={0.75} source="TECHCRUNCH · APRIL 25, 2018" url="techcrunch.com" />
 </>) },
   { from: 270.08, to: 275.88, back: (<><Stock6 n={67} dur={5.8} dim={0} graphics={true} />
 <Stock6 n={68} from={2.0} dur={5.8} dim={0} graphics={true} />
@@ -163,46 +163,52 @@ const BEATS: Beat[] = [
 <Center x={960} y={150}><In at={1.36} from="fade"><Plate6 at={1.36}><Label6 at={1.36} size={42} color={C6.accent}>ONLY THE MUSTANG SURVIVED</Label6></Plate6></In></Center><Source6 at={0.3}>2024 Ford Mustang · Photo: Wikimedia Commons · CC BY-SA 4.0</Source6>
 </>) },
   { from: 281.2, to: 291.88, back: null, el: (<>
-<LiveSeq dur={10.68} src="CBS CHICAGO · 2018" clips={[{ f: "chi-5", len: 4.0 }, { f: "chi-3", len: 9.0, at: 3.54 }]} /><Center x={960} y={150}><In at={0.2} out={5.48} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={36} color={C6.accent}>FORD: DEMAND FALLING · NOT PROFITABLE ENOUGH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.48} from="fade"><Plate6 at={5.48}><Label6 at={5.48} size={48} color={C6.accent}>~90% · TRUCKS · SUVS · WORK VANS</Label6></Plate6></In></Center><Source6 at={5.48}>NPR · TechCrunch · 2018</Source6>
+<LiveSeq dur={10.68} src="CBS CHICAGO · NEWSY" clips={[{ f: "chi-5", len: 4.0 }, { f: "scripps-4", len: 3.0, at: 3.54 }]} /><Center x={960} y={150}><In at={0.2} out={5.48} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={36} color={C6.accent}>FORD: DEMAND FALLING · NOT PROFITABLE ENOUGH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.48} from="fade"><Plate6 at={5.48}><Label6 at={5.48} size={48} color={C6.accent}>~90% · TRUCKS · SUVS · WORK VANS</Label6></Plate6></In></Center><Source6 at={5.48}>NPR · TechCrunch · 2018</Source6>
 </>) },
   { from: 291.88, to: 294.34, back: null, el: (<>
 <LiveSeq dur={2.46} src="WBZ · CBS NEWS BOSTON" clips={[{ f: "wbz-show", len: 5.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={40} color={C6.accent}>FAIR ENOUGH · PEOPLE WERE BUYING TRUCKS</Label6></Plate6></In></Center>
 </>) },
-  { from: 294.34, to: 300.54, back: (<><Stock6 n={74} dur={6.2} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.1} out={3.02} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>WHAT DISAPPEARED WITH THE SEDANS?</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.02} from="fade"><Plate6 at={3.02}><Label6 at={3.02} size={42} color={C6.accent}>THE CHEAPEST WAY INTO A NEW FORD</Label6></Plate6></In></Center><Source6 at={0.3}>Ford dealer, Hebbronville TX · Photo: Wikimedia Commons · CC BY-SA 3.0</Source6>
+  { from: 294.34, to: 300.54, back: null, el: (<>
+<LiveSeq dur={6.2} src="CBS CHICAGO · NEWSY" clips={[{ f: "chi-3", len: 3.0 }, { f: "scripps-2", len: 6.0, at: 3.02 }]} /><Center x={960} y={150}><In at={0.1} out={3.02} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>WHAT DISAPPEARED WITH THE SEDANS?</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.02} from="fade"><Plate6 at={3.02}><Label6 at={3.02} size={42} color={C6.accent}>THE CHEAPEST WAY INTO A NEW FORD</Label6></Plate6></In></Center>
 </>) },
-  { from: 300.54, to: 310.66, back: null, el: (<>
-<LiveSeq dur={10.12} src="CNBC · CBS BOSTON · 2021" clips={[{ f: "chip-1", len: 3.0 }, { f: "abc7-7", len: 6.0, at: 1.98 }, { f: "chip-2", len: 9.0, at: 7.18 }]} /><Center x={960} y={150}><In at={1.98} out={7.18} from="fade"><Plate6 at={1.98}><Label6 at={1.98} size={40} color={C6.accent}>A CHIP SMALLER THAN YOUR FINGERNAIL</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.18} from="fade"><Plate6 at={7.18}><Label6 at={7.18} size={42} color={C6.accent}>NO CHIP · NO CAR</Label6></Plate6></In></Center>
+  { from: 300.54, to: 302.5, back: null, el: (<>
+<LiveSeq dur={1.96} src="CBS BOSTON · 2021" clips={[{ f: "chip-1", len: 3.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>THEN CAME THE PANDEMIC</Label6></Plate6></In></Center>
+</>) },
+  { from: 302.5, to: 307.7, back: (<><Stock6 n={26} dur={5.2} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={40} color={C6.accent}>A CHIP SMALLER THAN YOUR FINGERNAIL</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+</>) },
+  { from: 307.7, to: 310.66, back: null, el: (<>
+<LiveSeq dur={2.96} src="CNBC · 2021" clips={[{ f: "chip-2", len: 9.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>NO CHIP · NO CAR</Label6></Plate6></In></Center>
 </>) },
   { from: 310.66, to: 325.48, back: null, el: (<>
-<LiveSeq dur={14.82} src="CBS BOSTON · CBS MIAMI · 2021" clips={[{ f: "chip-3", len: 7.0 }, { f: "chip-4", len: 9.0, at: 3.52 }]} /><Center x={960} y={150}><In at={2.5} out={3.52} from="fade"><Plate6 at={2.5}><Label6 at={2.5} size={42} color={C6.accent}>DEALER LOTS WENT EMPTY</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.52} out={10.18} from="fade"><Plate6 at={3.52}><Label6 at={3.52} size={42} color={C6.accent}>SUMMER 2022 · 1.1 MILLION IN STOCK</Label6></Plate6></In></Center><Center x={960} y={150}><In at={10.18} from="fade"><Plate6 at={10.18}><Label6 at={10.18} size={42} color={C6.accent}>2019 · 3.5 MILLION+</Label6></Plate6></In></Center><Source6 at={3.52}>Axios · July 2022</Source6>
+<LiveSeq dur={14.82} src="ABC7 CHICAGO · CBS BOSTON" clips={[{ f: "chip-3", len: 9.0 }, { f: "chip-4", len: 9.0, at: 10.18 }]} /><Center x={960} y={150}><In at={2.5} out={3.52} from="fade"><Plate6 at={2.5}><Label6 at={2.5} size={42} color={C6.accent}>DEALER LOTS WENT EMPTY</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.52} out={10.18} from="fade"><Plate6 at={3.52}><Label6 at={3.52} size={42} color={C6.accent}>SUMMER 2022 · 1.1 MILLION IN STOCK</Label6></Plate6></In></Center><Center x={960} y={150}><In at={10.18} from="fade"><Plate6 at={10.18}><Label6 at={10.18} size={42} color={C6.accent}>2019 · 3.5 MILLION+</Label6></Plate6></In></Center><Source6 at={3.52}>Axios · July 2022</Source6>
 </>) },
   { from: 325.48, to: 333.86, back: (<><Stock6 n={55} dur={8.38} dim={0} graphics={true} />
 <Stock6 n={53} from={1.6} dur={8.38} dim={0} graphics={true} />
 <Stock6 n={23} from={3.04} dur={8.38} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={0.05} out={1.6} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={42} color={C6.accent}>STEEL ↑</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.6} out={3.04} from="fade"><Plate6 at={1.6}><Label6 at={1.6} size={42} color={C6.accent}>SHIPPING ↑</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.04} out={6.8} from="fade"><Plate6 at={3.04}><Label6 at={3.04} size={42} color={C6.accent}>SAFETY SYSTEMS ↑</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.8} from="fade"><Plate6 at={6.8}><Label6 at={6.8} size={42} color={C6.accent}>ALL TRUE</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
-  { from: 333.86, to: 346.34, back: null, el: (<>
-<Drift><Center y={480}><Words text="Fewer cars + higher costs = ?" at={0.1} size={104} maxW={1500} hl={["?"]} /></Center><Center y={760}><In at={11.22} from="fade"><Label6 at={11.22} size={84} color={C6.accent}>THE PRICE</Label6></In></Center></Drift>
+  { from: 333.86, to: 346.34, back: (<><Stock6 n={27} dur={12.48} dim={0.62} graphics={true} />
+<Stock6 n={44} from={4.72} dur={12.48} dim={0.62} graphics={true} /></>), el: (<>
+<Center y={480}><Words text="Fewer cars + higher costs = ?" at={0.1} size={104} maxW={1500} hl={["?"]} /></Center><Center y={760}><In at={11.22} from="fade"><Label6 at={11.22} size={84} color={C6.accent}>THE PRICE</Label6></In></Center>
 </>) },
   { from: 346.34, to: 356.12, back: null, el: (<>
-<LiveSeq dur={9.78} src="ABC7 CHICAGO · NBC4" clips={[{ f: "abc7-4", len: 6.0 }, { f: "nbc4-4", len: 3.0, at: 5.88 }]} /><Center x={960} y={150}><In at={3.88} out={4.72} from="fade"><Plate6 at={3.88}><Label6 at={3.88} size={42} color={C6.accent}>SHORTAGE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.72} out={5.88} from="fade"><Plate6 at={4.72}><Label6 at={4.72} size={42} color={C6.accent}>PRICES JUMP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.88} out={7.08} from="fade"><Plate6 at={5.88}><Label6 at={5.88} size={42} color={C6.accent}>SHORTAGE ENDS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.08} from="fade"><Plate6 at={7.08}><Label6 at={7.08} size={42} color={C6.accent}>PRICES COME BACK DOWN</Label6></Plate6></In></Center>
+<LiveSeq dur={9.78} src="ABC7 CHICAGO · NBC4" clips={[{ f: "abc7-4", len: 6.0 }, { f: "nbc4-4", len: 4.0, at: 5.88 }]} /><Center x={960} y={150}><In at={3.88} out={4.72} from="fade"><Plate6 at={3.88}><Label6 at={3.88} size={42} color={C6.accent}>SHORTAGE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.72} out={5.88} from="fade"><Plate6 at={4.72}><Label6 at={4.72} size={42} color={C6.accent}>PRICES JUMP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.88} out={7.08} from="fade"><Plate6 at={5.88}><Label6 at={5.88} size={42} color={C6.accent}>SHORTAGE ENDS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.08} from="fade"><Plate6 at={7.08}><Label6 at={7.08} size={42} color={C6.accent}>PRICES COME BACK DOWN</Label6></Plate6></In></Center>
 </>) },
   { from: 356.12, to: 363.16, back: null, el: (<>
 <LiveSeq dur={7.04} src="CBC NEWS · ABC7" clips={[{ f: "cbc-3", len: 5.0 }, { f: "abc7-6", len: 6.0, at: 2.02 }]} /><Center x={960} y={150}><In at={0.1} out={2.02} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>THAT'S NOT WHAT HAPPENED</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.02} from="fade"><Plate6 at={2.02}><Label6 at={2.02} size={40} color={C6.accent}>MUCH SMARTER · FOR YOU, MUCH WORSE</Label6></Plate6></In></Center>
 </>) },
-  { from: 363.16, to: 371.96, back: (<><Stock6 n={23} dur={8.8} dim={0} graphics={true} />
-<Stock6 n={22} from={5.7} dur={8.8} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={2.9} out={5.7} from="fade"><Plate6 at={2.9}><Label6 at={2.9} size={42} color={C6.accent}>FORD'S CEO TOLD A MAGAZINE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.7} from="fade"><Plate6 at={5.7}><Label6 at={5.7} size={42} color={C6.accent}>IN HIS OWN WORDS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 363.16, to: 371.96, back: null, el: (<>
+<LiveSeq dur={8.8} src="NEWSY" clips={[{ f: "scripps-3", len: 6.0 }]} /><Center x={960} y={150}><In at={2.9} out={5.7} from="fade"><Plate6 at={2.9}><Label6 at={2.9} size={42} color={C6.accent}>FORD'S CEO TOLD A MAGAZINE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.7} from="fade"><Plate6 at={5.7}><Label6 at={5.7} size={42} color={C6.accent}>IN HIS OWN WORDS</Label6></Plate6></In></Center>
 </>) },
   { from: 371.96, to: 383.34, tag: [4, "The Reversal", true], hard: true, back: null, el: (<>
 <Drift><Center y={520}><UpDown at={0.05} a={{ label: "JAN 2021 · PAID OVER STICKER", value: "2 IN 100" }} b={{ label: "JAN 2022", value: "80 IN 100", at: 9.34 }} note="EDMUNDS VIA ABC7" noteAt={9.34} /></Center></Drift>
 </>) },
   { from: 383.34, to: 393.3, back: null, el: (<>
-<LiveSeq dur={9.96} src="NBC4 · ABC7" clips={[{ f: "nbc4-3", len: 5.0 }, { f: "abc7-3", len: 3.0, at: 5.4 }]} /><Center x={960} y={150}><In at={2.74} out={5.4} from="fade"><Plate6 at={2.74}><Label6 at={2.74} size={38} color={C6.accent}>THE STICKER WAS WHERE HAGGLING STARTED</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.52} from="fade"><Plate6 at={7.52}><Label6 at={7.52} size={38} color={C6.accent}>YOU WALKED OUT A COUPLE THOUSAND UNDER</Label6></Plate6></In></Center>
+<LiveSeq dur={9.96} src="NBC4 · ABC7" clips={[{ f: "nbc4-3", len: 4.0 }, { f: "abc7-3", len: 3.0, at: 5.4 }]} /><Center x={960} y={150}><In at={2.74} out={5.4} from="fade"><Plate6 at={2.74}><Label6 at={2.74} size={38} color={C6.accent}>THE STICKER WAS WHERE HAGGLING STARTED</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.52} from="fade"><Plate6 at={7.52}><Label6 at={7.52} size={38} color={C6.accent}>YOU WALKED OUT A COUPLE THOUSAND UNDER</Label6></Plate6></In></Center>
 </>) },
   { from: 393.3, to: 404.18, back: null, el: (<>
-<Drift><Center x={960} y={540}><Sticker at={0.05} model="NEW VEHICLE" year="2022" w={760} rows={[{ label: "MSRP", value: "THE FLOOR", at: 2.18 }, { label: "MARKET ADJUSTMENT", value: "+ $ $ $", at: 9.22, red: true }]} /></Center></Drift>
+<LiveSeq dur={10.88} src="ABC7 CHICAGO · NBC4" clips={[{ f: "abc7-3", len: 3.0 }, { f: "nbc4-2", len: 3.5, at: 7.46 }]} /><Center x={960} y={150}><In at={2.18} out={7.46} from="fade"><Plate6 at={2.18}><Label6 at={2.18} size={42} color={C6.accent}>THE STICKER BECAME THE FLOOR</Label6></Plate6></In></Center><Center x={960} y={150}><In at={9.22} from="fade"><Plate6 at={9.22}><Label6 at={9.22} size={52} color={C6.accent}>“MARKET ADJUSTMENT”</Label6></Plate6></In></Center>
 </>) },
   { from: 404.18, to: 415.36, back: (<><Stock6 n={27} dur={11.18} dim={0.6} graphics={true} />
 <Stock6 n={9} from={8.92} dur={11.18} dim={0.6} graphics={true} /></>), el: (<>
@@ -214,36 +220,37 @@ const BEATS: Beat[] = [
   { from: 427.44, to: 431.72, back: null, el: (<>
 <Drift><Center y={400}><Words text="Worst sales in a decade." at={0.1} size={96} maxW={1500} hl={["Worst"]} /></Center><Center y={640}><In at={1.78} from="fade"><Words text="Best profits in years." at={1.78} size={96} hl={["Best"]} /></In></Center></Drift>
 </>) },
-  { from: 431.72, to: 437.78, back: null, el: (<>
-<Drift><Center y={520}><PaperQuote at={0.05} text="Make more by making less." who="THERE IT IS · IN REAL LIFE" src="AXIOS · JANUARY 2023" w={1200} /></Center></Drift>
+  { from: 431.72, to: 437.78, back: (<><Stock6 n={7} dur={6.06} dim={0.6} graphics={true} /></>), el: (<>
+<Center y={520}><PaperQuote at={0.05} text="Make more by making less." who="THERE IT IS · IN REAL LIFE" src="AXIOS · JANUARY 2023" w={1200} /></Center>
 </>) },
-  { from: 437.78, to: 446.1, back: (<><Stock6 n={24} dur={8.32} dim={0} graphics={true} />
-<Stock6 n={2} from={5.74} dur={8.32} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={5.74} from="fade"><Plate6 at={5.74}><Label6 at={5.74} size={40} color={C6.accent}>FORD CEO JIM FARLEY · CAR AND DRIVER</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 437.78, to: 446.1, back: null, el: (<>
+<Evidence src="evidence/t18/aol-farley.png" size={[2880, 1800]} dur={8.32} frame="screen" zoom={0.7} source="CAR AND DRIVER INTERVIEW VIA AOL · 2026" url="aol.com" />
 </>) },
   { from: 446.1, to: 449.84, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="If you could build a vehicle, you were going to sell it basically at 30 or 40 percent higher prices than before COVID." who="JIM FARLEY · FORD CEO" src="CAR AND DRIVER · 2026" w={1500} /></Center></Drift>
 </>) },
-  { from: 449.84, to: 459.04, back: null, el: (<>
-<Evidence src="evidence/t18/aol-farley.png" size={[2880, 1800]} dur={9.2} frame="screen" marks={[{ x: 536, y: 779, w: 306, h: 48, at: 0.05 }]} zoom={0.85} source="CAR AND DRIVER VIA AOL · 2026" url="aol.com" /><Center x={960} y={930}><In at={6.58} from="fade"><Plate6 at={6.58}><Label6 at={6.58} size={40} color={C6.accent}>FOR BASICALLY THE SAME KIND OF CAR</Label6></Plate6></In></Center>
+  { from: 449.84, to: 459.04, back: (<><Stock6 n={2} dur={9.2} dim={0.6} graphics={true} /></>), el: (<>
+<Center y={440}><BigNum at={0.05} size={220} color={C6.accent} label="HIGHER THAN BEFORE COVID">30–40%</BigNum></Center><Center x={960} y={930}><In at={6.58} from="fade"><Plate6 at={6.58}><Label6 at={6.58} size={40} color={C6.accent}>FOR BASICALLY THE SAME KIND OF CAR</Label6></Plate6></In></Center>
 </>) },
   { from: 459.04, to: 467.56, back: null, el: (<>
 <Evidence src="evidence/t18/aol-farley2.png" size={[2880, 1800]} dur={8.52} frame="screen" marks={[{ x: 308, y: 906, w: 196, h: 48, at: 1.44 }]} zoom={0.85} source="CAR AND DRIVER VIA AOL · 2026" url="aol.com" /><Center x={960} y={930}><In at={4.46} from="fade"><Plate6 at={4.46}><Label6 at={4.46} size={40} color={C6.accent}>A SIGNAL THAT MAKES YOU RICH…</Label6></Plate6></In></Center>
 </>) },
   { from: 467.56, to: 472.42, back: (<><Stock6 n={26} dur={4.86} dim={0} graphics={true} />
-<Stock6 n={23} from={1.42} dur={4.86} dim={0} graphics={true} />
-<Stock6 n={7} from={3.1} dur={4.86} dim={0} graphics={true} /></>), el: (<>
+<Stock6 n={22} from={1.42} dur={4.86} dim={0} graphics={true} />
+<Stock6 n={78} from={3.1} dur={4.86} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={0.05} out={1.42} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={42} color={C6.accent}>CHIPS ✓</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.42} out={3.1} from="fade"><Plate6 at={1.42}><Label6 at={1.42} size={42} color={C6.accent}>FACTORIES ✓</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.1} from="fade"><Plate6 at={3.1}><Label6 at={3.1} size={42} color={C6.accent}>TRUCKS ✓</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 472.42, to: 475.36, back: null, el: (<>
-<Drift><Center x={960} y={540}><Sticker at={0.05} model="THE PRICES DIDN'T COME BACK" year="2026" w={760} rows={[{ label: "AVERAGE NEW VEHICLE", value: "OCT 2026", at: 0.05 }]} total={{ label: "PRICE", value: "$51,109", at: 0.25 }} stamp="STILL UP" stampAt={0.5} /></Center></Drift>
+<Drift><Center x={960} y={540}><Sticker at={0.05} model="THE PRICES DIDN'T COME BACK" year="2026" w={760} rows={[{ label: "AVERAGE NEW VEHICLE", value: "OCT 2026", at: 0.05 }]} total={{ label: "PRICE", value: "$51,000+", at: 0.25 }} stamp="STILL UP" stampAt={0.5} /></Center></Drift>
 </>) },
   { from: 475.36, to: 485.58, tag: [5, "The Price of Less", true], hard: true, back: null, el: (<>
 <LiveSeq dur={10.22} src="CNBC · 2026" clips={[{ f: "cnbc-1", len: 6.0 }, { f: "cnbc-5", len: 6.0, at: 7.12 }]} /><Center x={960} y={150}><In at={7.12} from="fade"><Plate6 at={7.12}><Label6 at={7.12} size={40} color={C6.accent}>2024 · THREE NEW CARS UNDER $20,000</Label6></Plate6></In></Center>
 </>) },
-  { from: 485.58, to: 494.4, back: (<><Stock6 n={70} dur={8.82} dim={0} graphics={true} />
-<Stock6 n={69} from={2.86} dur={8.82} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.1} out={2.86} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>MITSUBISHI MIRAGE · PULLED</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.84} from="fade"><Plate6 at={3.84}><Label6 at={3.84} size={40} color={C6.accent}>NISSAN VERSA · $17,390 · CANCELED</Label6></Plate6></In></Center><Source6 at={0.3}>2020 Nissan Versa · Photo: Wikimedia Commons · CC BY-SA 4.0</Source6>
+  { from: 485.58, to: 488.42, back: null, el: (<>
+<LiveSeq dur={2.84} src="CNBC" clips={[{ f: "cnbc-6", len: 6.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>MITSUBISHI MIRAGE · PULLED</Label6></Plate6></In></Center>
+</>) },
+  { from: 488.42, to: 494.4, back: (<><Stock6 n={69} dur={5.98} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={150}><In at={1.0} from="fade"><Plate6 at={1.0}><Label6 at={1.0} size={40} color={C6.accent}>NISSAN VERSA · $17,390 · CANCELED</Label6></Plate6></In></Center><Source6 at={0.3}>2020 Nissan Versa · Photo: Wikimedia Commons · CC BY-SA 4.0</Source6>
 </>) },
   { from: 494.4, to: 502.0, back: (<><Stock6 n={27} dur={7.6} dim={0.65} graphics={true} /></>), el: (<>
 <Center y={440}><BigNum at={2.42} size={320} color={C6.accent} label="NEW CARS UNDER $20,000">0</BigNum></Center><Source6 at={2.42}>CNN via KRDO · Carscoops · KBB</Source6>
@@ -265,7 +272,7 @@ const BEATS: Beat[] = [
 <Center y={440}><BigNum at={3.12} size={200} color={C6.accent} label="OF $1,000+ BUYERS · LOANS OF 6+ YEARS">69%</BigNum></Center><Source6 at={3.12}>Edmunds · Q3 2026</Source6>
 </>) },
   { from: 531.82, to: 542.26, back: null, el: (<>
-<LiveSeq dur={10.44} src="WMTW NEWS 8 · WBZ · CBS NEWS BOSTON · NEWS4JAX" clips={[{ f: "wm-engine", len: 3.0 }, { f: "old-2", len: 9.0, at: 3.84 }, { f: "wbz-hood", len: 3.0, at: 6.32 }, { f: "jax-6", len: 5.0, at: 7.44 }]} /><Center x={960} y={150}><In at={0.05} out={3.84} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={60} color={C6.accent}>6 YEARS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.22} out={6.32} from="fade"><Plate6 at={5.22}><Label6 at={5.22} size={42} color={C6.accent}>NEW TIRES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.32} out={7.44} from="fade"><Plate6 at={6.32}><Label6 at={6.32} size={42} color={C6.accent}>NEW BRAKES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.44} from="fade"><Plate6 at={7.44}><Label6 at={7.44} size={42} color={C6.accent}>NEW BATTERY · STILL PAYING</Label6></Plate6></In></Center>
+<LiveSeq dur={10.44} src="WMTW NEWS 8 · WBZ · CBS NEWS BOSTON · NEWS4JAX" clips={[{ f: "wm-engine", len: 3.0 }, { f: "cnbc-2", len: 3.0, at: 3.84 }, { f: "wbz-hood", len: 3.0, at: 6.32 }, { f: "jax-6", len: 5.0, at: 7.44 }]} /><Center x={960} y={150}><In at={0.05} out={3.84} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={60} color={C6.accent}>6 YEARS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.22} out={6.32} from="fade"><Plate6 at={5.22}><Label6 at={5.22} size={42} color={C6.accent}>NEW TIRES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.32} out={7.44} from="fade"><Plate6 at={6.32}><Label6 at={6.32} size={42} color={C6.accent}>NEW BRAKES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.44} from="fade"><Plate6 at={7.44}><Label6 at={7.44} size={42} color={C6.accent}>NEW BATTERY · STILL PAYING</Label6></Plate6></In></Center>
 </>) },
   { from: 542.26, to: 546.58, back: null, el: (<>
 <Evidence src="evidence/t18/be-melissa.png" size={[2880, 1800]} dur={4.32} frame="screen" marks={[{ x: 687, y: 659, w: 81, h: 40, at: 0.05 }]} zoom={0.85} source="BLACK ENTERPRISE · VIA CNN" url="blackenterprise.com" />
@@ -278,38 +285,36 @@ const BEATS: Beat[] = [
 <Center x={960} y={150}><In at={0.2} out={4.04} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>CAR PAYMENT ↑ · RENT ↑</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.04} from="fade"><Plate6 at={4.04}><Label6 at={4.04} size={40} color={C6.accent}>FOOD AND UTILITIES · ON CREDIT CARDS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 561.88, to: 567.2, back: null, el: (<>
-<LiveSeq dur={5.32} src="WMTW NEWS 8" clips={[{ f: "wm-used-price", len: 5.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={38} color={C6.accent}>6 YEARS OF PAYMENTS · FOR A CAR ALREADY USED</Label6></Plate6></In></Center>
+<LiveSeq dur={5.32} src="WMTW NEWS 8" clips={[{ f: "wm-crv", len: 3.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={38} color={C6.accent}>6 YEARS OF PAYMENTS · FOR A CAR ALREADY USED</Label6></Plate6></In></Center>
 </>) },
   { from: 567.2, to: 580.22, back: null, el: (<>
-<LiveSeq dur={13.02} src="ATLANTA NEWS FIRST · WTHR" clips={[{ f: "atl-1", len: 5.0 }, { f: "atl-3", len: 6.0, at: 4.0 }, { f: "wthr-1", len: 6.0, at: 6.78 }]} /><Center x={960} y={150}><In at={1.58} out={6.78} from="fade"><Plate6 at={1.58}><Label6 at={1.58} size={36} color={C6.accent}>1 IN 3 TRADE-INS · OWED MORE THAN IT WAS WORTH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.78} from="fade"><Plate6 at={6.78}><Label6 at={6.78} size={40} color={C6.accent}>ROLLED INTO THE NEW LOAN · RECORD</Label6></Plate6></In></Center><Source6 at={1.58}>Edmunds · Q1 2026</Source6>
+<LiveSeq dur={13.02} src="ATLANTA NEWS FIRST · WTHR" clips={[{ f: "atl-1", len: 5.0 }, { f: "atl-3", len: 6.0, at: 4.0 }, { f: "wthr-1", len: 5.0, at: 6.78 }]} /><Center x={960} y={150}><In at={1.58} out={6.78} from="fade"><Plate6 at={1.58}><Label6 at={1.58} size={36} color={C6.accent}>1 IN 3 TRADE-INS · OWED MORE THAN IT WAS WORTH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.78} from="fade"><Plate6 at={6.78}><Label6 at={6.78} size={40} color={C6.accent}>ROLLED INTO THE NEW LOAN · RECORD</Label6></Plate6></In></Center><Source6 at={1.58}>Edmunds · Q1 2026</Source6>
 </>) },
   { from: 580.22, to: 587.06, back: null, el: (<>
 <LiveSeq dur={6.84} src="WTHR · ATLANTA NEWS FIRST" clips={[{ f: "wthr-2", len: 6.0 }, { f: "atl-2", len: 5.0, at: 2.4 }]} /><Center x={960} y={150}><In at={0.1} out={2.4} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>NOT A NEW TRUCK…</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.4} from="fade"><Plate6 at={2.4}><Label6 at={2.4} size={40} color={C6.accent}>YOUR OLD TRUCK'S DEBT · IN THE BACKSEAT</Label6></Plate6></In></Center>
 </>) },
   { from: 587.06, to: 599.64, back: null, el: (<>
-<LiveSeq dur={12.58} src="CBS 8 SAN DIEGO · WCCO" clips={[{ f: "repo-1", len: 6.0 }, { f: "repo-2", len: 5.0, at: 7.52 }]} /><Center x={960} y={150}><In at={4.84} out={9.54} from="fade"><Plate6 at={4.84}><Label6 at={4.84} size={48} color={C6.accent}>2024 · 1.73 MILLION REPOSSESSED</Label6></Plate6></In></Center><Center x={960} y={150}><In at={9.54} from="fade"><Plate6 at={9.54}><Label6 at={9.54} size={42} color={C6.accent}>THE MOST SINCE 2009</Label6></Plate6></In></Center><Source6 at={4.84}>Cox Automotive via CBT News</Source6>
+<LiveSeq dur={12.58} src="DAYTON 24/7 NOW · CBS 8 SAN DIEGO" clips={[{ f: "repo-3", len: 6.0 }, { f: "repo-2", len: 5.0, at: 7.52 }]} /><Center x={960} y={150}><In at={4.84} out={9.54} from="fade"><Plate6 at={4.84}><Label6 at={4.84} size={48} color={C6.accent}>2024 · 1.73 MILLION REPOSSESSED</Label6></Plate6></In></Center><Center x={960} y={150}><In at={9.54} from="fade"><Plate6 at={9.54}><Label6 at={9.54} size={42} color={C6.accent}>THE MOST SINCE 2009</Label6></Plate6></In></Center><Source6 at={4.84}>Cox Automotive via CBT News</Source6>
 </>) },
   { from: 599.64, to: 608.42, back: null, el: (<>
-<LiveSeq dur={8.78} src="CBS 8 SAN DIEGO" clips={[{ f: "repo-3", len: 6.0 }, { f: "repo-4", len: 6.0, at: 5.24 }]} /><Center x={960} y={150}><In at={3.2} out={5.24} from="fade"><Plate6 at={3.2}><Label6 at={3.2} size={42} color={C6.accent}>“LESS” HAS A FACE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.24} from="fade"><Plate6 at={5.24}><Label6 at={5.24} size={40} color={C6.accent}>YOUR NEIGHBOR · HIS TRUCK ON A HOOK</Label6></Plate6></In></Center>
+<LiveSeq dur={8.78} src="CBS 8 · DAYTON 24/7 NOW" clips={[{ f: "repo-4", len: 6.0 }, { f: "repo-1", len: 6.0, at: 5.24 }]} /><Center x={960} y={150}><In at={3.2} out={5.24} from="fade"><Plate6 at={3.2}><Label6 at={3.2} size={42} color={C6.accent}>“LESS” HAS A FACE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.24} from="fade"><Plate6 at={5.24}><Label6 at={5.24} size={40} color={C6.accent}>YOUR NEIGHBOR · HIS TRUCK ON A HOOK</Label6></Plate6></In></Center>
 </>) },
   { from: 608.42, to: 620.84, back: null, el: (<>
-<LiveSeq dur={12.42} src="ABC7 · 6ABC" clips={[{ f: "abc7-2", len: 3.0 }, { f: "onstar-5", len: 6.0, at: 3.66 }]} /><Center x={960} y={150}><In at={0.2} out={3.66} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>SOMETHING ELSE WAS HAPPENING</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.66} from="fade"><Plate6 at={3.66}><Label6 at={3.66} size={38} color={C6.accent}>WHAT YOUR CAR DID AFTER YOU DROVE IT HOME</Label6></Plate6></In></Center>
+<LiveSeq dur={12.42} src="WCCO · ABC7" clips={[{ f: "wcco-1", len: 6.0 }, { f: "abc7-6", len: 6.0, at: 3.66 }]} /><Center x={960} y={150}><In at={0.2} out={3.66} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>SOMETHING ELSE WAS HAPPENING</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.66} from="fade"><Plate6 at={3.66}><Label6 at={3.66} size={38} color={C6.accent}>WHAT YOUR CAR DID AFTER YOU DROVE IT HOME</Label6></Plate6></In></Center>
 </>) },
   { from: 620.84, to: 626.8, tag: [6, "The Car That Sold You", true], hard: true, back: (<><Stock6 n={75} dur={5.96} dim={0} graphics={true} />
 <Stock6 n={76} from={5.22} dur={5.96} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={2.62} from="fade"><Plate6 at={2.62}><Label6 at={2.62} size={42} color={C6.accent}>CHEVY · GMC · BUICK · CADILLAC</Label6></Plate6></In></Center><Source6 at={0.3}>Photo: Wikimedia Commons · CC BY-SA 3.0 · public domain</Source6>
 </>) },
-  { from: 626.8, to: 634.82, back: (<><Stock6 n={41} dur={8.02} dim={0} graphics={true} />
-<Stock6 n={39} from={1.48} dur={8.02} dim={0} graphics={true} />
-<Stock6 n={36} from={4.12} dur={8.02} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={1.48} out={4.12} from="fade"><Plate6 at={1.48}><Label6 at={1.48} size={42} color={C6.accent}>HARD BRAKE AT A YELLOW LIGHT</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.12} from="fade"><Plate6 at={4.12}><Label6 at={4.12} size={42} color={C6.accent}>A FEW MILES OVER</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 626.8, to: 634.82, back: null, el: (<>
+<LiveSeq dur={8.02} src="6ABC · ABC7" clips={[{ f: "onstar-1", len: 6.0 }, { f: "onstar-5", len: 6.0, at: 1.48 }, { f: "abc7-2", len: 3.0, at: 4.12 }]} /><Center x={960} y={150}><In at={1.48} out={4.12} from="fade"><Plate6 at={1.48}><Label6 at={1.48} size={42} color={C6.accent}>HARD BRAKE AT A YELLOW LIGHT</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.12} from="fade"><Plate6 at={4.12}><Label6 at={4.12} size={42} color={C6.accent}>A FEW MILES OVER</Label6></Plate6></In></Center>
 </>) },
   { from: 634.82, to: 646.26, back: (<><Stock6 n={58} dur={11.44} dim={0.5} graphics={true} />
 <Stock6 n={57} from={7.26} dur={11.44} dim={0.5} graphics={true} /></>), el: (<>
 <Center y={500}><Col gap={22}><In at={2.54} from="left"><Label6 at={2.54} size={52} color={C6.ink}>✔ TRIP START · TRIP END</Label6></In><In at={5.76} from="left"><Label6 at={5.76} size={52} color={C6.ink}>✔ EVERY HARD BRAKE</Label6></In><In at={7.26} from="left"><Label6 at={7.26} size={52} color={C6.ink}>✔ EVERY FAST START</Label6></In><In at={8.68} from="left"><Label6 at={8.68} size={52} color={C6.ink}>✔ EVERY TIME OVER THE LIMIT</Label6></In></Col></Center><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={40} color={C6.accent}>YOUR CAR WAS WRITING IT ALL DOWN</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
-  { from: 646.26, to: 660.84, back: (<><Stock6 n={52} dur={14.58} dim={0.72} graphics={true} />
-<Stock6 n={51} from={8.14} dur={14.58} dim={0.72} graphics={true} /></>), el: (<>
+  { from: 646.26, to: 660.84, back: (<><Stock6 n={58} dur={14.58} dim={0.72} graphics={true} />
+<Stock6 n={57} from={8.14} dur={14.58} dim={0.72} graphics={true} /></>), el: (<>
 <Center y={520}><DataChain title="ACCORDING TO ATTORNEYS GENERAL FROM 36 STATES" nodes={[{ text: "YOUR CAR", sub: "GM", at: 0.2 }, { text: "DATA BROKERS", sub: "SOLD TO", at: 5.48 }, { text: "INSURERS", sub: "RESOLD TO", at: 8.14 }, { text: "YOUR RATE", sub: "SOMETIMES RAISED", at: 13.1 }]} /></Center><Source6 at={0.4}>State attorneys general · Oct 2026</Source6>
 </>) },
   { from: 660.84, to: 668.6, back: null, el: (<>
@@ -322,13 +327,13 @@ const BEATS: Beat[] = [
 <Evidence src="evidence/t18/tl-gm370.png" size={[2880, 1800]} dur={15.1} frame="screen" marks={[{ x: 605, y: 600, w: 116, h: 34, at: 3.56 }]} zoom={0.85} source="TECHLICIOUS · OCT 2026" url="techlicious.com" />
 </>) },
   { from: 687.76, to: 702.24, back: null, el: (<>
-<Evidence src="evidence/t18/tc-gm220.png" size={[2880, 1800]} dur={14.48} frame="screen" marks={[{ x: 1968, y: 599, w: 137, h: 80, at: 2.24 }]} zoom={0.85} source="TECHCRUNCH · OCT 29, 2026" url="techcrunch.com" /><Center x={960} y={930}><In at={5.7} out={7.22} from="fade"><Plate6 at={5.7}><Label6 at={5.7} size={36} color={C6.accent}>NO ADMISSION OF WRONGDOING</Label6></Plate6></In></Center><Center x={960} y={930}><In at={7.22} from="fade"><Plate6 at={7.22}><Label6 at={7.22} size={36} color={C6.accent}>NOW: A DRIVER'S CLEAR PERMISSION FIRST</Label6></Plate6></In></Center>
+<Evidence src="evidence/t18/tc-gm220.png" size={[2880, 1800]} dur={14.48} frame="screen" marks={[{ x: 1968, y: 599, w: 137, h: 80, at: 2.24 }]} zoom={0.7} source="TECHCRUNCH · OCT 29, 2026" url="techcrunch.com" /><Center x={960} y={930}><In at={5.7} out={7.22} from="fade"><Plate6 at={5.7}><Label6 at={5.7} size={36} color={C6.accent}>NO ADMISSION OF WRONGDOING</Label6></Plate6></In></Center><Center x={960} y={930}><In at={7.22} from="fade"><Plate6 at={7.22}><Label6 at={7.22} size={36} color={C6.accent}>NOW: A DRIVER'S CLEAR PERMISSION FIRST</Label6></Plate6></In></Center>
 </>) },
   { from: 702.24, to: 717.24, back: null, el: (<>
 <LiveSeq dur={15.0} src="FOX 11 LOS ANGELES" clips={[{ f: "bmw-1", len: 6.0 }, { f: "bmw-2", len: 6.0, at: 9.28 }]} /><Center x={960} y={150}><In at={5.0} out={11.2} from="fade"><Plate6 at={5.0}><Label6 at={5.0} size={40} color={C6.accent}>BMW · BRITAIN · GERMANY · SOUTH KOREA</Label6></Plate6></In></Center><Center x={960} y={150}><In at={11.2} from="fade"><Plate6 at={11.2}><Label6 at={11.2} size={42} color={C6.accent}>HEATED SEATS · ~$18 A MONTH</Label6></Plate6></In></Center>
 </>) },
-  { from: 717.24, to: 721.08, back: (<><Stock6 n={49} dur={3.84} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>ALREADY BUILT IN · ALREADY PAID FOR</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 717.24, to: 721.08, back: null, el: (<>
+<Evidence src="evidence/t18/reg-bmw.png" size={[2880, 1800]} dur={3.84} frame="screen" marks={[{ x: 1340, y: 593, w: 40, h: 42, at: 0.05 }]} zoom={0.85} source="THE REGISTER · SEPT 2023" url="theregister.com" /><Center x={960} y={930}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={36} color={C6.accent}>ALREADY BUILT IN · ALREADY PAID FOR</Label6></Plate6></In></Center>
 </>) },
   { from: 721.08, to: 727.48, back: (<><Stock6 n={57} dur={6.4} dim={0.4} graphics={true} /></>), el: (<>
 <LiveSeq dur={6.4} src="FOX 11" clips={[{ f: "bmw-3", len: 6.0 }]} /><Center x={960} y={150}><In at={4.18} from="fade"><Plate6 at={4.18}><Label6 at={4.18} size={42} color={C6.accent}>2023 · BMW GAVE UP</Label6></Plate6></In></Center>
@@ -337,27 +342,26 @@ const BEATS: Beat[] = [
 <LiveSeq dur={7.96} src="FOX 11 · WBZ · CBS NEWS BOSTON" clips={[{ f: "bmw-3", len: 6.0 }, { f: "wbz-crowd", len: 6.0, at: 3.3 }]} /><Center x={960} y={150}><In at={3.3} out={5.48} from="fade"><Plate6 at={3.3}><Label6 at={3.3} size={42} color={C6.accent}>THE FIRST TIME BUYERS SAID NO</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.48} from="fade"><Plate6 at={5.48}><Label6 at={5.48} size={42} color={C6.accent}>…AND THE COMPANY BLINKED</Label6></Plate6></In></Center>
 </>) },
   { from: 735.44, to: 748.9, tag: [7, "The Quiet No", true], hard: true, back: null, el: (<>
-<LiveSeq dur={13.46} src="THE NATIONAL DESK · WCCO" clips={[{ f: "old-3", len: 3.0 }, { f: "wcco-1", len: 6.0, at: 3.46 }, { f: "old-2", len: 9.0, at: 11.8 }]} /><Center x={960} y={150}><In at={3.46} out={11.8} from="fade"><Plate6 at={3.46}><Label6 at={3.46} size={42} color={C6.accent}>JUST MORE QUIETLY</Label6></Plate6></In></Center><Center x={960} y={150}><In at={11.8} from="fade"><Plate6 at={11.8}><Label6 at={11.8} size={56} color={C6.accent}>THEY JUST STOPPED</Label6></Plate6></In></Center><Source6 at={0.3}>The National Desk · WCCO</Source6>
+<LiveSeq dur={13.46} src="WTHR · CNBC · ABC7" clips={[{ f: "wthr-1", len: 5.0 }, { f: "cnbc-3", len: 6.0, at: 3.46 }, { f: "abc7-6", len: 6.0, at: 11.8 }]} /><Center x={960} y={150}><In at={3.46} out={11.8} from="fade"><Plate6 at={3.46}><Label6 at={3.46} size={42} color={C6.accent}>JUST MORE QUIETLY</Label6></Plate6></In></Center><Center x={960} y={150}><In at={11.8} from="fade"><Plate6 at={11.8}><Label6 at={11.8} size={56} color={C6.accent}>THEY JUST STOPPED</Label6></Plate6></In></Center><Source6 at={0.3}>WTHR · CNBC · ABC7</Source6>
 </>) },
   { from: 748.9, to: 758.58, back: null, el: (<>
-<LiveSeq dur={9.68} src="THE NATIONAL DESK" clips={[{ f: "old-1", len: 6.0 }, { f: "old-2", len: 9.0, at: 4.76 }]} /><Center x={960} y={150}><In at={4.76} out={8.4} from="fade"><Plate6 at={4.76}><Label6 at={4.76} size={40} color={C6.accent}>AVERAGE CAR ON THE ROAD · ~13 YEARS OLD</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.92} from="fade"><Plate6 at={6.92}><Label6 at={6.92} size={42} color={C6.accent}>A RECORD</Label6></Plate6></In></Center><Source6 at={4.76}>S&P Global · KBB</Source6>
+<LiveSeq dur={9.68} src="THE NATIONAL DESK · WTHR" clips={[{ f: "old-3", len: 3.0 }, { f: "wthr-3", len: 6.0, at: 4.76 }]} /><Center x={960} y={150}><In at={4.76} out={6.92} from="fade"><Plate6 at={4.76}><Label6 at={4.76} size={40} color={C6.accent}>AVERAGE CAR ON THE ROAD · ~13 YEARS OLD</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.92} from="fade"><Plate6 at={6.92}><Label6 at={6.92} size={42} color={C6.accent}>A RECORD</Label6></Plate6></In></Center><Source6 at={4.76}>S&P Global · KBB</Source6>
 </>) },
   { from: 758.58, to: 767.52, back: null, el: (<>
 <Evidence src="evidence/t18/money-survey.png" size={[2880, 1800]} dur={8.94} frame="screen" marks={[{ x: 514, y: 660, w: 68, h: 38, at: 1.86 }]} zoom={0.85} source="MONEY · SEPT 2026" url="money.com" />
 </>) },
   { from: 767.52, to: 777.88, back: (<><Stock6 n={20} dur={10.36} dim={0} graphics={true} />
 <Stock6 n={17} from={5.86} dur={10.36} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={2.0} out={5.86} from="fade"><Plate6 at={2.0}><Label6 at={2.0} size={42} color={C6.accent}>MECHANIC · ANN ARBOR, MICHIGAN</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.86} from="fade"><Plate6 at={5.86}><Label6 at={5.86} size={40} color={C6.accent}>250,000 · 300,000 MILES · ALL THE TIME</Label6></Plate6></In></Center><Source6 at={3.48}>Associated Press · 2023</Source6>
+<Center x={960} y={150}><In at={2.0} out={5.86} from="fade"><Plate6 at={2.0}><Label6 at={2.0} size={42} color={C6.accent}>MECHANIC · ANN ARBOR, MICHIGAN</Label6></Plate6></In></Center><Center x={960} y={150}><In at={5.86} from="fade"><Plate6 at={5.86}><Label6 at={5.86} size={40} color={C6.accent}>250,000 · 300,000 MILES · ALL THE TIME</Label6></Plate6></In></Center><Source6 at={3.48}>Quote: Associated Press, 2023 · illustrative footage</Source6>
 </>) },
-  { from: 777.88, to: 785.56, back: (<><Stock6 n={11} dur={7.68} dim={0} graphics={true} />
-<Stock6 n={14} from={4.82} dur={7.68} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={36} color={C6.accent}>GROCERY WORKER · GRAND RAPIDS · 9-YEAR-OLD CHEVY</Label6></Plate6></In></Center><Source6 at={0.3}>Associated Press via PBS · 2023</Source6>
+  { from: 777.88, to: 785.56, back: null, el: (<>
+<Evidence src="evidence/t18/pbs-holdsworth.png" size={[2880, 1800]} dur={7.68} frame="screen" marks={[{ x: 1070, y: 604, w: 98, h: 44, at: 4.82 }]} zoom={0.85} source="ASSOCIATED PRESS VIA PBS NEWSHOUR · 2023" url="pbs.org" /><Center x={960} y={930}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={34} color={C6.accent}>GROCERY WORKER · GRAND RAPIDS · 9-YEAR-OLD CHEVY</Label6></Plate6></In></Center>
 </>) },
   { from: 785.56, to: 791.08, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="You're not going to get one for a price you can afford." who="GROCERY WORKER · GRAND RAPIDS" src="ASSOCIATED PRESS · 2023" w={1300} /></Center><Center x={960} y={930}><In at={3.18} from="fade"><Plate6 at={3.18}><Label6 at={3.18} size={40} color={C6.accent}>SO HE KEPT THE CHEVY</Label6></Plate6></In></Center></Drift>
 </>) },
   { from: 791.08, to: 803.02, back: null, el: (<>
-<LiveSeq dur={11.94} src="WTHR · CNBC" clips={[{ f: "wthr-3", len: 6.0 }, { f: "cnbc-6", len: 6.0, at: 6.42 }]} /><Center x={960} y={150}><In at={0.2} out={3.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>MILLIONS DID THE SAME MATH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.42} from="fade"><Plate6 at={6.42}><Label6 at={6.42} size={36} color={C6.accent}>OLD TRUCK IN THE DRIVEWAY = A NEW TRUCK NEVER SOLD</Label6></Plate6></In></Center>
+<LiveSeq dur={11.94} src="THE NATIONAL DESK" clips={[{ f: "old-2", len: 9.0 }, { f: "old-1", len: 6.0, at: 6.42 }]} /><Center x={960} y={150}><In at={0.2} out={3.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>MILLIONS DID THE SAME MATH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={6.42} from="fade"><Plate6 at={6.42}><Label6 at={6.42} size={36} color={C6.accent}>OLD TRUCK IN THE DRIVEWAY = A NEW TRUCK NEVER SOLD</Label6></Plate6></In></Center>
 </>) },
   { from: 803.02, to: 812.4, tag: [8, "The Answer", true], hard: true, back: null, el: (<>
 <LiveSeq dur={9.38} src="FORBES" clips={[{ f: "fb-storage", len: 15.0 }, { f: "fb-stacked", len: 11.0, at: 7.76 }]} /><Center x={960} y={150}><In at={2.84} from="fade"><Plate6 at={2.84}><Label6 at={2.84} size={40} color={C6.accent}>THE PRICE STOPPED CLIMBING · SALES FELL</Label6></Plate6></In></Center>
@@ -365,19 +369,19 @@ const BEATS: Beat[] = [
   { from: 812.4, to: 820.88, back: null, el: (<>
 <LiveSeq dur={8.48} src="WMTW NEWS 8 · FORBES" clips={[{ f: "wm-aerial2", len: 6.0 }, { f: "fb-lot-aerial", len: 18.0, at: 5.42 }]} /><Center y={470}><BigNum at={3.0} size={170} color={C6.accent} label="NEW VEHICLES SITTING ON DEALER LOTS">3,000,000+</BigNum></Center><Center x={960} y={930}><In at={5.42} from="fade"><Plate6 at={5.42}><Label6 at={5.42} size={40} color={C6.accent}>EMPTY LOTS? NOT ANYMORE</Label6></Plate6></In></Center>
 </>) },
-  { from: 820.88, to: 829.74, back: null, el: (<>
-<Drift><Center y={460}><PaperQuote at={0.05} text="Make more by making less." who="ONLY WORKS IF THE BUYER HAS NO CHOICE" src="AXIOS · JANUARY 2023" w={1200} /></Center><Center x={960} y={880}><In at={6.5} from="fade"><Plate6 at={6.5}><Label6 at={6.5} size={48} color={C6.accent}>THE BUYER HAD A CHOICE</Label6></Plate6></In></Center></Drift>
+  { from: 820.88, to: 829.74, back: (<><Stock6 n={8} dur={8.86} dim={0.6} graphics={true} /></>), el: (<>
+<Center y={460}><PaperQuote at={0.05} text="Make more by making less." who="ONLY WORKS IF THE BUYER HAS NO CHOICE" src="AXIOS · JANUARY 2023" w={1200} /></Center><Center x={960} y={880}><In at={6.5} from="fade"><Plate6 at={6.5}><Label6 at={6.5} size={48} color={C6.accent}>THE BUYER HAD A CHOICE</Label6></Plate6></In></Center>
 </>) },
-  { from: 829.74, to: 838.1, back: (<><Stock6 n={12} dur={8.36} dim={0} graphics={true} />
+  { from: 829.74, to: 838.1, back: (<><Stock6 n={11} dur={8.36} dim={0} graphics={true} />
 <Stock6 n={19} from={1.4} dur={8.36} dim={0} graphics={true} />
 <Stock6 n={37} from={2.7} dur={8.36} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={0.05} out={1.4} from="fade"><Plate6 at={0.05}><Label6 at={0.05} size={42} color={C6.accent}>KEEP THE OLD TRUCK</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.4} out={2.7} from="fade"><Plate6 at={1.4}><Label6 at={1.4} size={42} color={C6.accent}>FIX THE BRAKES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.7} out={4.26} from="fade"><Plate6 at={2.7}><Label6 at={2.7} size={42} color={C6.accent}>DRIVE IT ANOTHER FIVE YEARS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.26} from="fade"><Plate6 at={4.26}><Label6 at={4.26} size={42} color={C6.accent}>MILLIONS MADE THAT CHOICE</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 838.1, to: 849.7, back: (<><Stock6 n={65} dur={11.6} dim={0} graphics={true} />
 <Stock6 n={77} from={8.68} dur={11.6} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={8.68} from="fade"><Plate6 at={8.68}><Label6 at={8.68} size={40} color={C6.accent}>FORD TODAY · 2 MODELS UNDER $40,000</Label6></Plate6></In></Center><Source6 at={0.3}>Ford Maverick · Bronco Sport · Photo: Wikimedia Commons · CC BY-SA 4.0</Source6>
+<Center x={960} y={150}><In at={0.1} out={8.68} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={40} color={C6.accent}>LISTEN TO HOW THEY TALK NOW</Label6></Plate6></In></Center><Center x={960} y={150}><In at={8.68} from="fade"><Plate6 at={8.68}><Label6 at={8.68} size={40} color={C6.accent}>FORD TODAY · 2 MODELS UNDER $40,000</Label6></Plate6></In></Center><Source6 at={0.3}>Ford Maverick · Bronco Sport · Photo: Wikimedia Commons · CC BY-SA 4.0</Source6>
 </>) },
-  { from: 849.7, to: 858.18, back: (<><Stock6 n={7} dur={8.48} dim={0.6} graphics={true} /></>), el: (<>
+  { from: 849.7, to: 858.18, back: (<><Stock6 n={78} dur={8.48} dim={0.6} graphics={true} /></>), el: (<>
 <Center y={440}><BigNum at={1.18} size={170} color={C6.accent} label="FORD MODELS UNDER $40,000 · THE PLAN">5 BY 2030</BigNum></Center><Center x={960} y={930}><In at={5.34} from="fade"><Plate6 at={5.34}><Label6 at={5.34} size={36} color={C6.accent}>“NOT EVERY AMERICAN CAN AFFORD A NEW FORD”</Label6></Plate6></In></Center>
 </>) },
   { from: 858.18, to: 865.16, back: null, el: (<>
@@ -396,9 +400,8 @@ const BEATS: Beat[] = [
   { from: 894.62, to: 901.18, back: null, el: (<>
 <Drift><Center y={420}><Words text="How old is the car in your driveway?" at={0.1} size={92} maxW={1500} hl={["How", "old"]} /></Center><Center y={640}><In at={3.92} from="fade"><Words text="What would it take to get you into a new one?" at={3.92} size={64} /></In></Center></Drift>
 </>) },
-  { from: 901.18, to: 917.14, back: (<><Stock6 n={37} dur={15.96} dim={0} graphics={true} />
-<Stock6 n={38} from={2.48} dur={15.96} dim={0} graphics={true} /></>), el: (<>
-<Subscribe6 at={2.48} /><Center x={960} y={880}><In at={6.32} from="fade"><Plate6 at={6.32}><Label6 at={6.32} size={38} color={C6.accent}>ON A TV? SELECT “SUBSCRIBE” WITH YOUR REMOTE</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 901.18, to: 917.14, back: null, el: (<>
+<LiveSeq dur={15.96} src="FORD TRUCKS TV AD · 1990 · CNBC" clips={[{ f: "f90-2", len: 6.0 }, { f: "cnbc-4", len: 6.0, at: 2.48 }]} /><Subscribe6 at={2.48} /><Center x={960} y={880}><In at={6.32} from="fade"><Plate6 at={6.32}><Label6 at={6.32} size={38} color={C6.accent}>ON A TV? SELECT “SUBSCRIBE” WITH YOUR REMOTE</Label6></Plate6></In></Center>
 </>) },
 ];
 
