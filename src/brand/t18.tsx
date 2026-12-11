@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, OffthreadVideo, Sequence, staticFile } from "remotion";
+import { AbsoluteFill, Easing, Loop, OffthreadVideo, Sequence, staticFile } from "remotion";
 import { useT } from "./hm";
 import { C6, SANS, SERIF } from "./hm6";
 
@@ -19,7 +19,7 @@ const INK = "#1F2A44";
 const RED = "#C8102E";
 const MONO = "'Courier New', 'DejaVu Sans Mono', monospace";
 
-type LClip = { f: string; at?: number; from?: number };
+type LClip = { f: string; at?: number; from?: number; len?: number };
 
 /** Живые куски подряд (файлы public/broll/t18live/<f>.mp4, уже обрезаны и 1920×1080). at — секунда смены от начала сцены
  *  (по умолчанию — равные доли dur). Звук выключен; лёгкий наезд; подпись источника справа вверху. */
@@ -37,7 +37,15 @@ export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcA
         const z = 1.03 + 0.05 * Math.min(1, Math.max(0, lt) / Math.max(1, b - a));
         return (
           <Sequence key={i} from={Math.round(a * 30)} durationInFrames={Math.max(1, Math.round((b - a) * 30))}>
-            <OffthreadVideo src={staticFile(`broll/t18live/${c.f}.mp4`)} startFrom={Math.round((c.from ?? 0) * 30)} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z) }} />
+            {(() => {
+              const L = Math.max(0.5, (c.len ?? 6) - (c.from ?? 0) - 0.1);
+              const r = Math.max(0.6, Math.min(1, L / Math.max(0.1, b - a)));
+              return (
+                <Loop durationInFrames={Math.max(1, Math.floor((L / r) * 30) - 1)}>
+                  <OffthreadVideo src={staticFile(`broll/t18live/${c.f}.mp4`)} startFrom={Math.round((c.from ?? 0) * 30)} playbackRate={r} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z) }} />
+                </Loop>
+              );
+            })()}
           </Sequence>
         );
       })}

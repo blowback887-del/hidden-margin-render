@@ -25,7 +25,7 @@ wm-keys-paper t18-04-wmtw-record 42 3 0.8
 wm-honda-lot t18-04-wmtw-record 45 3 0.8
 wm-engine t18-04-wmtw-record 60 3 0.8
 wm-aerial-cars t18-04-wmtw-record 63 9 0.8
-wm-used-price t18-04-wmtw-record 78 3 0.8
+wm-used-price t18-04-wmtw-record 78 5 0.8
 wm-civic-price t18-04-wmtw-record 81 3 0.8
 wm-sticker t18-04-wmtw-record 84 3 0.8
 wm-crv t18-04-wmtw-record 87 3 0.8
@@ -58,7 +58,7 @@ f90-2 t18-12-ford1990-f150 6 6 0.9
 f90-3 t18-12-ford1990-f150 15 6 0.9
 chi-1 t18-13-cbschi-fordplant 9 9 0.8
 chi-2 t18-13-cbschi-fordplant 75 3 0.8
-chi-3 t18-13-cbschi-fordplant 78 3 0.8
+chi-3 t18-13-cbschi-fordplant 78 9 0.8
 chi-4 t18-13-cbschi-fordplant 96 4 0.8
 chi-5 t18-13-cbschi-fordplant 108 4 0.8
 scripps-1 t18-14-scripps-fordcars 3 6 1
@@ -70,7 +70,7 @@ chip-2 t18-16-cnbc-chips 18 9 0.8
 chip-3 t18-09-abc7-stickershock 114 7 0.8
 chip-4 t18-15-cbsboston-chips 96 9 0.8
 chip-5 t18-15-cbsboston-chips 39 6 0.8
-cnbc-1 t18-17-cnbc-budgetcars 0 3 0.85
+cnbc-1 t18-17-cnbc-budgetcars 0 6 0.85
 cnbc-2 t18-17-cnbc-budgetcars 3 3 0.85
 cnbc-3 t18-17-cnbc-budgetcars 96 6 0.85
 cnbc-4 t18-17-cnbc-budgetcars 144 6 0.85
@@ -92,10 +92,11 @@ onstar-1 t18-23-6abc-onstar 0 6 1
 onstar-2 t18-23-6abc-onstar 12 6 1
 onstar-3 t18-23-6abc-onstar 54 4 1
 onstar-4 t18-23-6abc-onstar 36 3 1
-onstar-5 t18-23-6abc-onstar 24 3 1
+onstar-5 t18-23-6abc-onstar 24 6 1
 bmw-1 t18-25-fox11-bmwseats 12 6 0.8
-bmw-2 t18-25-fox11-bmwseats 21 3 0.8
+bmw-2 t18-25-fox11-bmwseats 21 6 0.8
 bmw-3 t18-25-fox11-bmwseats 24 6 0.8
 old-1 t18-26-natdesk-oldcars 45 6 0.8
 old-2 t18-26-natdesk-oldcars 60 9 0.8
 old-3 t18-26-natdesk-oldcars 0 3 0.8
+abc7-7 t18-09-abc7-stickershock 15 6 0.8
