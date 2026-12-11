@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.aol.com/articles/jim-farley-ford-costly-ev-150000163.html",
+ "host": "aol.com",
+ "frame": "screen",
+ "finds": {
+  "30 or 40 percent": [
+   536,
+   779,
+   306,
+   48
+  ]
+ }
+}

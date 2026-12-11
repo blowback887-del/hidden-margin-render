@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.aol.com/articles/ford-ceo-jim-farley-reflects-225900332.html",
+ "host": "aol.com",
+ "frame": "screen",
+ "finds": {
+  "false signal": [
+   308,
+   906,
+   196,
+   48
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.techlicious.com/blog/gm-220-million-driving-data-reached-insurers/",
+ "host": "techlicious.com",
+ "frame": "screen",
+ "finds": {
+  "370,000": [
+   605,
+   600,
+   116,
+   34
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.blackenterprise.com/1000-monthly-car-loans-rise/amp/",
+ "host": "blackenterprise.com",
+ "frame": "screen",
+ "finds": {
+  "Dickerson": [
+   753,
+   603,
+   148,
+   40
+  ],
+  "1,100": [
+   687,
+   659,
+   81,
+   40
+  ]
+ }
+}

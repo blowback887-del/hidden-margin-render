@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.kbb.com/car-news/nissan-versa-canceled-the-sub-20000-car-is-dead",
+ "host": "kbb.com",
+ "frame": "screen",
+ "finds": {
+  "Versa": [
+   985,
+   133,
+   68,
+   34
+  ]
+ }
+}

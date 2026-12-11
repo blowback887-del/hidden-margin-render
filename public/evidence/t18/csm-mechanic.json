@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.csmonitor.com/Business/2023/0515/Get-a-new-car-or-fix-the-one-you-have-More-Americans-choose-to-fix",
+ "host": "csmonitor.com",
+ "frame": "screen",
+ "finds": {
+  "300,000": [
+   1582,
+   597,
+   122,
+   44
+  ]
+ }
+}

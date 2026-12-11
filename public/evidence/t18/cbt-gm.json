@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cbtnews.com/gm-to-pay-220-million-over-data-sold-to-insurers/",
+ "host": "cbtnews.com",
+ "frame": "screen",
+ "finds": {
+  "220": [
+   490,
+   310,
+   150,
+   80
+  ]
+ }
+}

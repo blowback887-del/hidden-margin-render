@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://money.com/land/cost-of-keeping-your-car-longer/",
+ "host": "money.com",
+ "frame": "screen",
+ "finds": {
+  "42.8": [
+   514,
+   660,
+   68,
+   38
+  ]
+ }
+}

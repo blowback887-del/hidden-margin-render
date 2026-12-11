@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://insideevs.com/news/590922/ford-f150-lightning-markup/",
+ "host": "insideevs.com",
+ "frame": "screen",
+ "finds": {
+  "69,554": [
+   1280,
+   816,
+   273,
+   110
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cbtnews.com/auto-delinquencies-climb-as-lower-income-americans-struggle-with-car-payments/",
+ "host": "cbtnews.com",
+ "frame": "screen",
+ "finds": {
+  "1.73": [
+   -5845,
+   173,
+   62,
+   32
+  ]
+ }
+}

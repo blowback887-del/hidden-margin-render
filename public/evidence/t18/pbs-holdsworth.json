@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.pbs.org/newshour/economy/why-americans-are-holding-on-to-their-vehicles-longer-than-ever",
+ "host": "pbs.org",
+ "frame": "screen",
+ "finds": {
+  "afford": [
+   1070,
+   604,
+   98,
+   44
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.opb.org/article/2026/11/10/the-average-cost-for-a-new-vehicle-in-the-u-s-hits-a-new-record/",
+ "host": "opb.org",
+ "frame": "screen",
+ "finds": {
+  "72,000": [
+   1578,
+   648,
+   110,
+   42
+  ]
+ }
+}

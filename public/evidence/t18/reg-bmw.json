@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.theregister.com/2023/09/09/bmw_car_seats/",
+ "host": "theregister.com",
+ "frame": "screen",
+ "finds": {
+  "18": [
+   1340,
+   593,
+   40,
+   42
+  ]
+ }
+}

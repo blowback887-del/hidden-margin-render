@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://abc7news.com/new-car-prices-cars-msrp-price-when-will-drop/11580676/",
+ "host": "abc7news.com",
+ "frame": "screen",
+ "finds": {
+  "80%": [
+   298,
+   506,
+   128,
+   86
+  ]
+ }
+}
