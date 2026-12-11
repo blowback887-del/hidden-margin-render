@@ -1,0 +1,463 @@
+{
+ "out": "public/broll/t18",
+ "sheet": "public/research/t18-sheet.jpg",
+ "max_sec": 12,
+ "clips": [
+  {
+   "name": "01-s-dealer-salesman",
+   "id": 7154214,
+   "url": "https://videos.pexels.com/video-files/7154214/7154214-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "02-s-dealer-talking",
+   "id": 7154235,
+   "url": "https://videos.pexels.com/video-files/7154235/7154235-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "03-s-dealer-man-buying",
+   "id": 7154208,
+   "url": "https://videos.pexels.com/video-files/7154208/7154208-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "04-s-dealer-couple",
+   "id": 7154230,
+   "url": "https://videos.pexels.com/video-files/7154230/7154230-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "05-s-dealer-signing",
+   "id": 7154229,
+   "url": "https://videos.pexels.com/video-files/7154229/7154229-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "06-s-dealer-man-talk",
+   "id": 7154213,
+   "url": "https://videos.pexels.com/video-files/7154213/7154213-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "07-s-lot-aerial-full",
+   "id": 5992517,
+   "url": "https://videos.pexels.com/video-files/5992517/5992517-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "08-s-lot-storage-drone",
+   "id": 3864111,
+   "url": "https://videos.pexels.com/video-files/3864111/3864111-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "09-s-lot-aerial-full2",
+   "id": 5982899,
+   "url": "https://videos.pexels.com/video-files/5982899/5982899-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "10-s-lot-dolly",
+   "id": 5982894,
+   "url": "https://videos.pexels.com/video-files/5982894/5982894-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "11-s-old-rusty-pickup",
+   "id": 10587225,
+   "url": "https://videos.pexels.com/video-files/10587225/10587225-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "12-s-old-truck",
+   "id": 15552984,
+   "url": "https://videos.pexels.com/video-files/15552984/15552984-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "13-s-old-truck-towed",
+   "id": 25102343,
+   "url": "https://videos.pexels.com/video-files/25102343/11899736_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "14-s-truck-stopsign",
+   "id": 19559834,
+   "url": "https://videos.pexels.com/video-files/19559834/19559834-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "15-s-tow-residential",
+   "id": 34231503,
+   "url": "https://videos.pexels.com/video-files/34231503/14507483_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "16-s-tow-suv-flatbed",
+   "id": 34231504,
+   "url": "https://videos.pexels.com/video-files/34231504/14507479_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "17-s-mechanic-repair",
+   "id": 8987078,
+   "url": "https://videos.pexels.com/video-files/8987078/8987078-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "18-s-mechanic-under",
+   "id": 8470382,
+   "url": "https://videos.pexels.com/video-files/8470382/8470382-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "19-s-mechanic-look-under",
+   "id": 8987017,
+   "url": "https://videos.pexels.com/video-files/8987017/8987017-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "20-s-mechanic-hood",
+   "id": 18101989,
+   "url": "https://videos.pexels.com/video-files/18101989/18101989-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "21-s-mechanic-engine-smoke",
+   "id": 8986894,
+   "url": "https://videos.pexels.com/video-files/8986894/8986894-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "22-s-factory-auto",
+   "id": 6450803,
+   "url": "https://videos.pexels.com/video-files/6450803/6450803-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "23-s-factory-robots",
+   "id": 41511132,
+   "url": "https://videos.pexels.com/video-files/41511132/17802085_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "24-s-factory-pedestal",
+   "id": 4468754,
+   "url": "https://videos.pexels.com/video-files/4468754/4468754-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "25-s-chip-close",
+   "id": 6755158,
+   "url": "https://videos.pexels.com/video-files/6755158/6755158-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "26-s-chip-board",
+   "id": 6754822,
+   "url": "https://videos.pexels.com/video-files/6754822/6754822-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "27-s-lot-empty-aerial",
+   "id": 40395995,
+   "url": "https://videos.pexels.com/video-files/40395995/17259062_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "28-s-elderly-expenses",
+   "id": 7477075,
+   "url": "https://videos.pexels.com/video-files/7477075/7477075-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "29-s-couple-kitchen-bills",
+   "id": 6963635,
+   "url": "https://videos.pexels.com/video-files/6963635/6963635-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "30-s-couple-bills-argue",
+   "id": 6962703,
+   "url": "https://videos.pexels.com/video-files/6962703/6962703-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "31-s-couple-kitchen-bills2",
+   "id": 6964253,
+   "url": "https://videos.pexels.com/video-files/6964253/6964253-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "32-s-couple-phone-worried",
+   "id": 6962701,
+   "url": "https://videos.pexels.com/video-files/6962701/6962701-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "33-s-card-reader",
+   "id": 11158789,
+   "url": "https://videos.pexels.com/video-files/11158789/11158789-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "34-s-card-use",
+   "id": 8465184,
+   "url": "https://videos.pexels.com/video-files/8465184/8465184-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "35-s-highway-coastal",
+   "id": 31645395,
+   "url": "https://videos.pexels.com/video-files/31645395/13482584_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "36-s-highway-busy",
+   "id": 40912887,
+   "url": "https://videos.pexels.com/video-files/40912887/17491308_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "37-s-truck-sunset",
+   "id": 16005054,
+   "url": "https://videos.pexels.com/video-files/16005054/16005054-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "38-s-highway-sunset",
+   "id": 40612791,
+   "url": "https://videos.pexels.com/video-files/40612791/17351244_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "39-s-steering-close",
+   "id": 35666229,
+   "url": "https://videos.pexels.com/video-files/35666229/15114732_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "40-s-man-driving",
+   "id": 20589891,
+   "url": "https://videos.pexels.com/video-files/20589891/20589891-hd_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "41-s-traffic-jam",
+   "id": 32909774,
+   "url": "https://videos.pexels.com/video-files/32909774/14025984_1920_1080_29fps.mp4"
+  },
+  {
+   "name": "42-s-car-key",
+   "id": 2075170,
+   "url": "https://videos.pexels.com/video-files/2075170/2075170-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "43-s-engine-start",
+   "id": 6421467,
+   "url": "https://videos.pexels.com/video-files/6421467/6421467-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "44-s-calc-money",
+   "id": 6266262,
+   "url": "https://videos.pexels.com/video-files/6266262/6266262-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "45-s-man-calc",
+   "id": 6963487,
+   "url": "https://videos.pexels.com/video-files/6963487/6963487-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "46-s-counting-money",
+   "id": 5466769,
+   "url": "https://videos.pexels.com/video-files/5466769/5466769-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "47-s-town-twilight",
+   "id": 33845057,
+   "url": "https://videos.pexels.com/video-files/33845057/14362911_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "48-s-town-summer",
+   "id": 32521682,
+   "url": "https://videos.pexels.com/video-files/32521682/13868694_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "49-s-seat-leather",
+   "id": 29902178,
+   "url": "https://videos.pexels.com/video-files/29902178/12835506_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "50-s-man-showroom",
+   "id": 29554967,
+   "url": "https://videos.pexels.com/video-files/29554967/12721922_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "51-s-doc-pointing",
+   "id": 7735485,
+   "url": "https://videos.pexels.com/video-files/7735485/7735485-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "52-s-insurance-policy",
+   "id": 7732811,
+   "url": "https://videos.pexels.com/video-files/7732811/7732811-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "53-s-cargo-port",
+   "id": 15187012,
+   "url": "https://videos.pexels.com/video-files/15187012/15187012-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "54-s-cargo-aerial",
+   "id": 26893765,
+   "url": "https://videos.pexels.com/video-files/26893765/12028886_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "55-s-steel-forge",
+   "id": 32399835,
+   "url": "https://videos.pexels.com/video-files/32399835/13820826_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "56-s-man-car-bw",
+   "id": 39546544,
+   "url": "https://videos.pexels.com/video-files/39546544/16850138_1920_1080_50fps.mp4"
+  },
+  {
+   "name": "57-s-car-interior",
+   "id": 6157907,
+   "url": "https://videos.pexels.com/video-files/6157907/6157907-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "58-s-gps-traffic",
+   "id": 37505403,
+   "url": "https://videos.pexels.com/video-files/37505403/15889689_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "59-s-vintage-driveway",
+   "id": 31642149,
+   "url": "https://videos.pexels.com/video-files/31642149/13480589_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "60-p-f150-1990",
+   "id": "t18-p-f150-1990",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/1990_Ford_F-150_XLT_Lariat_in_Spinnaker_Blue_on_Light_Smoke%2C_front_right%2C_09-19-2026.jpg/1920px-1990_Ford_F-150_XLT_Lariat_in_Spinnaker_Blue_on_Light_Smoke%2C_front_right%2C_09-19-2026.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "61-p-f150-1990b",
+   "id": "t18-p-f150-1990b",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/1990_Ford_F-150_XLT_Lariat_4x2_regular_cab_8%27_Styleside%2C_front_left%2C_06-24-2024.jpg/1920px-1990_Ford_F-150_XLT_Lariat_4x2_regular_cab_8%27_Styleside%2C_front_left%2C_06-24-2024.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "62-p-lightning",
+   "id": "t18-p-lightning",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ford_F-150_Lightning_IAA_2023_1X7A0596.jpg/1920px-Ford_F-150_Lightning_IAA_2023_1X7A0596.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "63-p-lightning2",
+   "id": "t18-p-lightning2",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ford_F-150_Lightning_CRI_02_2023_1905.jpg/1920px-Ford_F-150_Lightning_CRI_02_2023_1905.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "64-p-maverick",
+   "id": "t18-p-maverick",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2022_Ford_Maverick_XLT_AWD%2C_Front_Right%2C_10-10-2021.jpg/1920px-2022_Ford_Maverick_XLT_AWD%2C_Front_Right%2C_10-10-2021.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "65-p-maverick2024",
+   "id": "t18-p-maverick2024",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2024_Ford_Maverick.jpg/1920px-2024_Ford_Maverick.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "66-p-taurus",
+   "id": "t18-p-taurus",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ford_Taurus_%28Mk_VI%29_Washington_DC_Metro_Area%2C_USA.jpg/1280px-Ford_Taurus_%28Mk_VI%29_Washington_DC_Metro_Area%2C_USA.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "67-p-fiesta",
+   "id": "t18-p-fiesta",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ford_Fiesta_sedan_USDM.jpg/1920px-Ford_Fiesta_sedan_USDM.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "68-p-fusion",
+   "id": "t18-p-fusion",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2019_Ford_Fusion_%282nd_generation%29_1X7A0334.jpg/1920px-2019_Ford_Fusion_%282nd_generation%29_1X7A0334.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "69-p-versa",
+   "id": "t18-p-versa",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/2020_Nissan_Versa_S_1.6l.jpg/1920px-2020_Nissan_Versa_S_1.6l.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "70-p-versa2",
+   "id": "t18-p-versa2",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2020_Nissan_Versa_SR_front_NYIAS_2019.jpg/1920px-2020_Nissan_Versa_SR_front_NYIAS_2019.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "71-p-venue",
+   "id": "t18-p-venue",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2023_Hyundai_Venue_base_front.jpg/1920px-2023_Hyundai_Venue_base_front.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "72-p-civic2019",
+   "id": "t18-p-civic2019",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2019_Honda_Civic_LX_Sedan.jpg/1920px-2019_Honda_Civic_LX_Sedan.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "73-p-corolla2019",
+   "id": "t18-p-corolla2019",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2019-2022_Toyota_Corolla.jpg/1920px-2019-2022_Toyota_Corolla.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "74-p-ford-dealer-tx",
+   "id": "t18-p-ford-dealer-tx",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Escamilla_Ford_dealership%2C_Hebbronville%2C_TX_IMG_3377.JPG/1920px-Escamilla_Ford_dealership%2C_Hebbronville%2C_TX_IMG_3377.JPG",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "75-p-chevy-dealer-tx",
+   "id": "t18-p-chevy-dealer-tx",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Brown_Chevrolet_dealership%2C_Devine%2C_TX_IMG_3186.JPG/1920px-Brown_Chevrolet_dealership%2C_Devine%2C_TX_IMG_3186.JPG",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "76-p-rencen",
+   "id": "t18-p-rencen",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Renaissance_Center%2C_Detroit%2C_Michigan_from_S_2014-12-07.jpg/1920px-Renaissance_Center%2C_Detroit%2C_Michigan_from_S_2014-12-07.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "77-p-bronco-sport",
+   "id": "t18-p-bronco-sport",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ford_Bronco_Sport_Badlands_1X7A0384.jpg/1920px-Ford_Bronco_Sport_Badlands_1X7A0384.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "78-p-f150-2021",
+   "id": "t18-p-f150-2021",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg/1920px-2021_Ford_F-150_SuperCrew%2C_front_4.28.21.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "79-p-mustang",
+   "id": "t18-p-mustang",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024_Ford_Mustang%2C_LaSalle%2C_Ontario%2C_2025-06-28.jpg/1920px-2024_Ford_Mustang%2C_LaSalle%2C_Ontario%2C_2025-06-28.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "80-p-used-lot-ny",
+   "id": "t18-p-used-lot-ny",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Used_car_lot_in_Lansingburgh%2C_New_York.jpg/1920px-Used_car_lot_in_Lansingburgh%2C_New_York.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "81-p-rouge-pano",
+   "id": "t18-p-rouge-pano",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ford_Rouge_Plant_panoramic_2019.jpg/1920px-Ford_Rouge_Plant_panoramic_2019.jpg",
+   "photo": true,
+   "max_sec": 10
+  },
+  {
+   "name": "82-p-rouge-f150",
+   "id": "t18-p-rouge-f150",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ford_F-150_Rouge_Plant_-_panoramio.jpg/1920px-Ford_F-150_Rouge_Plant_-_panoramio.jpg",
+   "photo": true,
+   "max_sec": 10
+  }
+ ]
+}
