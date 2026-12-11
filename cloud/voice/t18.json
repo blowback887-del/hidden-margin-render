@@ -1,0 +1,40 @@
+{
+ "episode": "t18",
+ "lang": "en",
+ "words_out": "src/videos/t18-cars-words.json",
+ "audio_out": "public/audio/t18-voiceover.mp3",
+ "pause_sec": 1.2,
+ "note": "Format A cars. part1: mystery+today | part2: old deal+why | part3: reversal | part4: price of less | part5: GM data+BMW | part6: quiet no+answer+finish. Raw wpm 175/165/168/181/168/181 -> tempo (floor 0.86) ~150-156. eleven_v4 Haven Sands, 6731 credits.",
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/Yftl04upUHVfmSPezI06/NwNgPkZC5tpfNOWfKLuC/content.mp3?Expires=1796990400&KeyName=assets-cdn-key-1&Signature=07Y4o9IBDnULEzQiLA5wulWnWWM=",
+   "tempo": 0.86
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/Y0JVyOkWXbWdgJHvUkxG/nQaojL9oonFbaZ3CcPvi/content.mp3?Expires=1796990400&KeyName=assets-cdn-key-1&Signature=qfpAvyw5vwMTCRbEoYCiAnKw1Wo=",
+   "tempo": 0.91
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/dq3GPqsz34mEOwqunRVs/4xcCH2ZobDpt9Plix7jZ/content.mp3?Expires=1796990400&KeyName=assets-cdn-key-1&Signature=DXnnWdnW0KrTSeSqNpJeVxIycf0=",
+   "tempo": 0.89
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/CIQXW2Se4VkYX4lq7Ku1/6adWpcFPOxs1lrXVQCM1/content.mp3?Expires=1796990400&KeyName=assets-cdn-key-1&Signature=-WwUaO4dWkQX92BCrtqfDdShKXU=",
+   "tempo": 0.86
+  },
+  {
+   "part": 5,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/N7Fc68c1V7BDGSLaQUCk/VTGQ4zihZjUTS7m0pmEo/content.mp3?Expires=1796990400&KeyName=assets-cdn-key-1&Signature=87EuQ3dIH7T3AZH-1luxtXwbPsI=",
+   "tempo": 0.89
+  },
+  {
+   "part": 6,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/cKq47t29gj7SzAaMWSXK/S243JAGPf2mgf8P2ptMD/content.mp3?Expires=1796990400&KeyName=assets-cdn-key-1&Signature=sWFRAAh_R1PfAAltlKi8o6mrGcw=",
+   "tempo": 0.86
+  }
+ ]
+}
