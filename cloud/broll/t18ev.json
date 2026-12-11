@@ -1,0 +1,283 @@
+{
+ "out": "public/broll/t18ev",
+ "sheet": "public/research/t18-evidence-sheet.jpg",
+ "evidence_out": "public/evidence/t18",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "cox-nov-atp",
+   "url": "https://www.coxautoinc.com/insights/nov-2026-atp-report/",
+   "find": [
+    "51,091"
+   ]
+  },
+  {
+   "name": "dd-oct-record",
+   "url": "https://digitaldealer.com/news/kelley-blue-book-report-average-new-vehicle-prices-top-51000-reach-record-high-in-october/173693/",
+   "find": [
+    "51,109"
+   ]
+  },
+  {
+   "name": "opb-pickup",
+   "url": "https://www.opb.org/article/2026/11/10/the-average-cost-for-a-new-vehicle-in-the-u-s-hits-a-new-record/",
+   "find": [
+    "72,000"
+   ]
+  },
+  {
+   "name": "carpro-nov",
+   "url": "https://www.carpro.com/blog/november-2026-national-auto-sales",
+   "find": [
+    "8%"
+   ]
+  },
+  {
+   "name": "be-melissa",
+   "url": "https://www.blackenterprise.com/1000-monthly-car-loans-rise/amp/",
+   "find": [
+    "Dickerson",
+    "1,100"
+   ]
+  },
+  {
+   "name": "tfl-sanantonio",
+   "url": "https://tfltruck.com/2022/02/report-2022-ford-lightning-bait-and-switch-a-dealer-is-still-charging-a-markup/",
+   "find": [
+    "10,000"
+   ]
+  },
+  {
+   "name": "nbc-69554",
+   "url": "https://www.notebookcheck.net/Greedy-Ford-dealership-charges-outrageous-US-69-554-markup-for-the-F-150-Lightning.626403.0.html",
+   "find": [
+    "69,554"
+   ]
+  },
+  {
+   "name": "iev-69554",
+   "url": "https://insideevs.com/news/590922/ford-f150-lightning-markup/",
+   "find": [
+    "69,554"
+   ]
+  },
+  {
+   "name": "ct-maverick",
+   "url": "https://cleantechnica.com/2022/04/11/a-truly-awful-dealership-electric-car-horror-story/",
+   "find": [
+    "15,000"
+   ]
+  },
+  {
+   "name": "pbs-holdsworth",
+   "url": "https://www.pbs.org/newshour/economy/why-americans-are-holding-on-to-their-vehicles-longer-than-ever",
+   "find": [
+    "afford"
+   ]
+  },
+  {
+   "name": "csm-mechanic",
+   "url": "https://www.csmonitor.com/Business/2023/0515/Get-a-new-car-or-fix-the-one-you-have-More-Americans-choose-to-fix",
+   "find": [
+    "300,000"
+   ]
+  },
+  {
+   "name": "ft-1990",
+   "url": "https://www.ford-trucks.com/how-tos/slideshows/a-decade-by-decade-look-at-how-ford-truck-prices-have-changed-967138",
+   "find": [
+    "11,211"
+   ]
+  },
+  {
+   "name": "ws-f150",
+   "url": "https://wolfstreet.com/?p=82857",
+   "find": [
+    "231"
+   ]
+  },
+  {
+   "name": "ws-xl40",
+   "url": "https://wolfstreet.com/?p=108566",
+   "find": [
+    "40,000"
+   ]
+  },
+  {
+   "name": "money-2019",
+   "url": "https://money.com/new-cars-under-20k-extinct",
+   "find": [
+    "2019"
+   ]
+  },
+  {
+   "name": "axios-makeless",
+   "url": "https://www.axios.com/2023/01/06/fewer-autos-and-bigger-profits-for-carmakers",
+   "find": [
+    "make more by making less"
+   ]
+  },
+  {
+   "name": "axios-inventory",
+   "url": "https://www.axios.com/2022/07/14/automakers-production-levels-decrease-profits",
+   "find": [
+    "1.1 million"
+   ]
+  },
+  {
+   "name": "wral-profits",
+   "url": "https://www.wral.com/archive/20668708/",
+   "find": [
+    "2011"
+   ]
+  },
+  {
+   "name": "abc7-80pct",
+   "url": "https://abc7news.com/new-car-prices-cars-msrp-price-when-will-drop/11580676/",
+   "find": [
+    "80%"
+   ]
+  },
+  {
+   "name": "npr-ford2018",
+   "url": "https://www.npr.org/sections/thetwo-way/2018/04/26/605971051/ford-kills-cars-20180425-story.html",
+   "find": [
+    "Mustang"
+   ]
+  },
+  {
+   "name": "tc-ford2018",
+   "url": "https://techcrunch.com/2018/04/25/ford-to-stop-selling-every-car-in-north-america-but-the-mustang-and-focus-active/",
+   "find": [
+    "Mustang"
+   ]
+  },
+  {
+   "name": "aol-farley",
+   "url": "https://www.aol.com/articles/jim-farley-ford-costly-ev-150000163.html",
+   "find": [
+    "30 or 40 percent"
+   ]
+  },
+  {
+   "name": "aol-farley2",
+   "url": "https://www.aol.com/articles/ford-ceo-jim-farley-reflects-225900332.html",
+   "find": [
+    "false signal"
+   ]
+  },
+  {
+   "name": "cs-versa",
+   "url": "https://www.carscoops.com/2025/12/americas-last-sub-20000-new-car-is-gone-and-nissan-killed-it/",
+   "find": [
+    "17,390"
+   ]
+  },
+  {
+   "name": "kbb-versa",
+   "url": "https://www.kbb.com/car-news/nissan-versa-canceled-the-sub-20000-car-is-dead",
+   "find": [
+    "Versa"
+   ]
+  },
+  {
+   "name": "krdo-cnn",
+   "url": "https://krdo.com/news/2026/01/16/americans-are-paying-more-than-ever-for-cars-cheap-models-are-disappearing/",
+   "find": [
+    "20,000"
+   ]
+  },
+  {
+   "name": "edmunds-q3",
+   "url": "https://www.edmunds.com/press/new-car-financing-records-pile-up-in-q3-as-buyers-borrow-more-and-stretch-loans-longer-according-to-edmunds.html",
+   "find": [
+    "787",
+    "1,000"
+   ]
+  },
+  {
+   "name": "yahoo-negequity",
+   "url": "https://finance.yahoo.com/economy/articles/edmunds-reveals-stunning-auto-debt-133300366.html",
+   "find": [
+    "30.9"
+   ]
+  },
+  {
+   "name": "cbt-repo",
+   "url": "https://www.cbtnews.com/auto-delinquencies-climb-as-lower-income-americans-struggle-with-car-payments/",
+   "find": [
+    "1.73"
+   ]
+  },
+  {
+   "name": "kbb-age",
+   "url": "https://www.kbb.com/car-news/average-car-now-12-8-years-old",
+   "find": [
+    "12.8"
+   ]
+  },
+  {
+   "name": "money-survey",
+   "url": "https://money.com/land/cost-of-keeping-your-car-longer/",
+   "find": [
+    "42.8"
+   ]
+  },
+  {
+   "name": "tc-gm220",
+   "url": "https://techcrunch.com/2026/10/29/gm-reaches-220m-settlement-over-selling-drivers-private-data/",
+   "find": [
+    "220"
+   ]
+  },
+  {
+   "name": "tl-gm370",
+   "url": "https://www.techlicious.com/blog/gm-220-million-driving-data-reached-insurers/",
+   "find": [
+    "370,000"
+   ]
+  },
+  {
+   "name": "cbt-gm",
+   "url": "https://www.cbtnews.com/gm-to-pay-220-million-over-data-sold-to-insurers/",
+   "find": [
+    "220"
+   ]
+  },
+  {
+   "name": "tc-bmw",
+   "url": "https://techcrunch.com/2023/09/07/bmw-feels-the-heat-stops-charging-for-warming-cheeks/",
+   "find": [
+    "heated seat"
+   ]
+  },
+  {
+   "name": "reg-bmw",
+   "url": "https://www.theregister.com/2023/09/09/bmw_car_seats/",
+   "find": [
+    "18"
+   ]
+  },
+  {
+   "name": "aw-ford5",
+   "url": "https://www.automotiveworld.com/news/ford-plans-five-models-under-us40000-by-2030/",
+   "find": [
+    "40,000"
+   ]
+  },
+  {
+   "name": "cs-never",
+   "url": "https://www.carscoops.com/2026/01/ford-sedans-maverick-affordability-shift/",
+   "find": [
+    "Never say never"
+   ]
+  },
+  {
+   "name": "cs-afford",
+   "url": "https://www.carscoops.com/2026/05/ford-affordable-models-strategy/",
+   "find": [
+    "afford"
+   ]
+  }
+ ]
+}
