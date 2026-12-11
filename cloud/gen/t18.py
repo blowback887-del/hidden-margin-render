@@ -34,6 +34,7 @@ _l = os.path.join(os.path.dirname(__file__), "t18-lens.json")
 if os.path.exists(_l): EP["lens"] = {int(k): v for k, v in json.load(open(_l)).items()}
 _LIVE = {f[:-4] for f in os.listdir(f"{_R}/public/broll/t18live")} if os.path.isdir(f"{_R}/public/broll/t18live") else set()
 MISSING = []
+BAD = {"wral-profits", "cbt-repo", "kbb-versa", "kbb-age", "carpro-nov", "axios-makeless", "axios-inventory", "aw-ford5", "edmunds-q3", "krdo-cnn"}  # пейволл, проверка на бота, реклама
 
 
 def has(ep, name, phrase=None):
@@ -44,7 +45,7 @@ def has(ep, name, phrase=None):
 
 def doc(name, marks=(), source=None, fb="", **kw):
     """улика, если скачалась и фразы найдены; иначе запасной el (fb)"""
-    if not has("t18", name) or any(not has("t18", name, d) for d, _ in marks):
+    if name in BAD or not has("t18", name) or any(not has("t18", name, d) for d, _ in marks):
         MISSING.append(name); return fb
     kw.setdefault("zoom", 0.85)
     return ev("t18", name, marks=list(marks), source=source, frame="screen", **kw)
@@ -167,8 +168,8 @@ S_("In San Antonio, a man ordered", live("abc7-2", ("wm-sticker", "@{The dealer 
 S_("A few hours later, his phone rang", sfx=[('ep06-stamp:0.3', '@{ten thousand dollars}')],
    el=doc("tfl-sanantonio", [("10,000", "ten thousand dollars")], source="TFLTRUCK · READER REPORT · 2022",
           fb=sticker([("ORDER", "ACCEPTED", "0.2"), ("DEALER ADD-ON", "+$10,000", "@{ten thousand dollars}", True)], model="FORD PICKUP · ORDER", year="2021"))),
-S_("After saying yes", live("cbc-1", srcl="CBC NEWS", fb=K("s-dealer-man-talk")), over=plate("AFTER SAYING YES", "0.1", size=60)),
-S_("In Florida, a Ford dealer", live("fox13-1", ("nbc4-2", "@{On one electric pickup}"), srcl="FOX 13 · NBC4", fb=K("p-lightning")),
+S_("After saying yes", live("nbc4-2", ("cbc-1", "@{After saying yes}"), srcl="NBC4 COLUMBUS · CBC NEWS", fb=K("s-dealer-man-talk")), over=plate("AFTER SAYING YES", "0.1", size=60)),
+S_("In Florida, a Ford dealer", live("fox13-1", ("nbc4-3", "@{On one electric pickup}"), srcl="FOX 13 · NBC4", fb=K("p-lightning")),
    over=plate("FLORIDA · ONE ELECTRIC FORD PICKUP", "@{On one electric pickup}", size=40) + plate("“MARKET ADJUSTMENT”", "@{market adjustment}", y=930, size=48)),
 S_("Sixty-nine thousand", sfx=[('impact:0.35', '0.05'), ('ep06-kaching:0.25', '@{more than a hundred}')],
    el=sticker([("BASE PRICE", "MSRP", "0.05"), ("MARKET ADJUSTMENT", "$69,554", "0.1", True)], total=("TOTAL", "$140,603", "@{more than a hundred}"), model="FORD F-150 LIGHTNING", year="2022", y=560)),
@@ -183,10 +184,10 @@ S_("Near Chicago, it was the Ford Maverick", stock=K("p-maverick"), alt=(K("p-ma
 S_("On one lot, it showed up", sfx=[('ep06-stamp:0.3', '@{fifteen-thousand-dollar}')],
    el=doc("ct-maverick", [("15,000", "fifteen-thousand-dollar")], source="CLEANTECHNICA · APRIL 2022",
           fb=sticker([("FORD MAVERICK", "~$20,000", "0.1"), ("DEALER MARKUP", "+$15,000", "@{fifteen-thousand-dollar}", True)], model="FORD MAVERICK", year="2022"))),
-S_("Those are the stories about buying", stock=K("s-man-driving"), alt=(K("s-steering-close"), "nothing to do with buying"),
-   el=plate("THE MOST BRAZEN PART", "@{the most brazen}", out="@{nothing to do}") + plate("HAS NOTHING TO DO WITH BUYING", "@{nothing to do}") + src(ILL, "0.3")),
-S_("It's about what your car was doing", stock=K("s-car-interior"), alt=[(K("s-gps-traffic"), "who it was talking to"), (K("s-insurance-policy"), "who got paid")],
-   el=plate("WHAT YOUR CAR DID AFTER YOU DROVE IT HOME", "0.2", size=38, out="@{who it was talking to}") + plate("WHO IT WAS TALKING TO", "@{who it was talking to}", out="@{who got paid}") + plate("WHO GOT PAID", "@{who got paid}") + src(ILL, "0.3")),
+S_("Those are the stories about buying", live("jax-6", ("onstar-5", "@{nothing to do with buying}"), srcl="NEWS4JAX · 6ABC", fb=K("s-man-driving")),
+   over=plate("THE MOST BRAZEN PART", "@{the most brazen}", out="@{nothing to do}") + plate("HAS NOTHING TO DO WITH BUYING", "@{nothing to do}")),
+S_("It's about what your car was doing", live("onstar-1", ("onstar-4", "@{who it was talking to}"), ("onstar-2", "@{who got paid}"), srcl="6ABC PHILADELPHIA", fb=K("s-car-interior")),
+   over=plate("WHAT YOUR CAR DID AFTER YOU DROVE IT HOME", "0.2", size=38, out="@{who it was talking to}") + plate("WHO IT WAS TALKING TO", "@{who it was talking to}", out="@{who got paid}") + plate("WHO GOT PAID", "@{who got paid}")),
 S_("We'll get there", live("f90-1", ("wm-aerial-dealer", "@{how the deal used to work}"), srcl="1990 FORD DEALER AD · " + WMTW, fb=K("s-vintage-driveway")),
    over=plate("FIRST · HOW THE DEAL USED TO WORK", "@{how the deal used to work}", size=40)),
 
@@ -206,8 +207,8 @@ S_("And the average full-size pickup", live("wm-aerial2", ("cbs-lot-aerial", "@{
 S_("Between 1990 and 2023", sfx=[],
    el=doc("ws-f150", [("231", "five times faster")], source="WOLF STREET · 2023",
           fb=updown(("NEW-CAR PRICES (CPI) · 1990→2023", "+43%"), ("FORD F-150 XLT", "+231%"), "@{five times faster}"))),
-S_("So the truck didn't just keep up", stock=K("s-truck-sunset"), sfx=[('ep06-pop:0.25', '@{And then waved}')],
-   el=plate("IT LAPPED INFLATION", "@{it lapped it}", out="@{And then waved}") + plate("…AND THEN WAVED", "@{And then waved}") + src(ILL, "0.3")),
+S_("So the truck didn't just keep up", live("fox13-3", srcl="FOX 13", fb=K("s-truck-sunset")), sfx=[('ep06-pop:0.25', '@{And then waved}')],
+   over=plate("IT LAPPED INFLATION", "@{it lapped it}", out="@{And then waved}") + plate("…AND THEN WAVED", "@{And then waved}")),
 S_("Somewhere along the way", stock=K("s-highway-sunset"), alt=(K("s-man-car-bw"), "Remember it"),
    el=plate("THE DEAL FLIPPED", "@{the deal flipped}", out="@{comes with one sentence}") + plate("ONE SENTENCE · REMEMBER IT", "@{comes with one sentence}") + src(ILL, "0.3")),
 S_("Sometimes, you can make more", sfx=[('t02-paper:0.3', '0.05')],
@@ -219,23 +220,22 @@ S_("It sounds like advice from a fortune cookie", stock=K("s-calc-money"), sfx=[
    el=plate("FORTUNE-COOKIE ADVICE?", "0.1", out="@{business plan}") + plate("A BUSINESS PLAN", "@{business plan}", size=56) + src(ILL, "0.3")),
 
 # ======================= 3 · ПОЧЕМУ СТАЛО ТРУДНО (4:05–6:12) =======================
-S_("So who flipped the deal", tag=C3, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')], stock=K("s-factory-pedestal"),
+S_("So who flipped the deal", tag=C3, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')], stock=K("s-factory-pedestal"), alt=(K("s-lot-dolly"), "It started with a decision"),
    el=plate("NOT A VILLAIN · A DECISION", "@{It didn't start}") + src(ILL, "0.3")),
-S_("To be fair, nobody at a car company", live("chi-1", srcl="CBS CHICAGO · 2018", fb=K("s-factory-auto")),
+S_("To be fair, nobody at a car company", live("chi-2", srcl="CBS CHICAGO · 2018", fb=K("s-factory-auto")),
    over=plate("TO BE FAIR", "0.1")),
-S_("In 2018, Ford looked at its sales", live("chi-2", ("scripps-1", "@{not sedans}"), srcl="CBS CHICAGO · SCRIPPS · 2018", fb=K("s-factory-pedestal")),
+S_("In 2018, Ford looked at its sales", live("chi-4", ("scripps-1", "@{not sedans}"), srcl="CBS CHICAGO · NEWSY · 2018", fb=K("s-factory-pedestal")),
    over=plate("2018 · AMERICANS BUY TRUCKS AND SUVS", "@{saw Americans buying}", size=40, out="@{not sedans}") + plate("NOT SEDANS", "@{not sedans}")),
 S_("So it announced it would stop",
-   el=doc("npr-ford2018", [("Mustang", "regular cars")], source="NPR · APRIL 2018",
-          fb=doc("tc-ford2018", [("Mustang", "regular cars")], source="TECHCRUNCH · APRIL 2018", fb=L("scripps-2") + plate("FORD STOPS ITS REGULAR CARS", "0.2")))),
+   el=L("chi-1", srcl="CBS CHICAGO · APRIL 2018")),
 S_("Fiesta, Focus, Fusion, Taurus", stock=K("p-fiesta"), alt=[(K("p-fusion"), "Fusion"), (K("p-taurus"), "Taurus")],
    sfx=[('ep06-stamp:0.25', '@{Fusion}'), ('ep06-stamp:0.25', '@{Taurus}'), ('thud:0.3', '@{gone}')],
    el=plate("FIESTA · FOCUS", "0.05", out="@{Fusion}") + plate("FUSION", "@{Fusion}", out="@{Taurus}") + plate("TAURUS", "@{Taurus}", out="@{gone}") + plate("GONE", "@{gone}", size=64) + WM("CC BY 2.0 · CC BY-SA 4.0 · CC BY 4.0")),
 S_("Of its classic cars, only the Mustang", stock=K("p-mustang"),
    el=plate("ONLY THE MUSTANG SURVIVED", "@{only the Mustang}") + WM("CC BY-SA 4.0", "2024 Ford Mustang · ")),
-S_("Ford said demand was falling", stock=K("s-lot-dolly"), alt=(K("p-bronco-sport"), "Within a couple of years"),
-   el=plate("FORD: DEMAND FALLING · NOT PROFITABLE ENOUGH", "0.2", size=36, out="@{Within a couple}") +
-      big("90%", "TRUCKS · SUVS · WORK VANS", at="@{ninety percent}") + src("NPR · TechCrunch · 2018", "@{ninety percent}")),
+S_("Ford said demand was falling", live("chi-5", ("chi-3", "@{Within a couple}"), srcl="CBS CHICAGO · 2018", fb=K("s-lot-dolly")),
+   over=plate("FORD: DEMAND FALLING · NOT PROFITABLE ENOUGH", "0.2", size=36, out="@{ninety percent}") +
+      plate("~90% · TRUCKS · SUVS · WORK VANS", "@{ninety percent}", size=48) + src("NPR · TechCrunch · 2018", "@{ninety percent}")),
 S_("Fair enough", live("wbz-show", srcl=WBZ, fb=K("s-man-showroom")), over=plate("FAIR ENOUGH · PEOPLE WERE BUYING TRUCKS", "0.1", size=40)),
 S_("But notice what disappeared", stock=K("p-ford-dealer-tx"),
    el=plate("WHAT DISAPPEARED WITH THE SEDANS?", "0.1", out="@{The cheapest way}") + plate("THE CHEAPEST WAY INTO A NEW FORD", "@{The cheapest way}") + WM("CC BY-SA 3.0", "Ford dealer, Hebbronville TX · ")),
@@ -248,11 +248,11 @@ S_("Steel cost more", stock=K("s-steel-forge"), alt=[(K("s-cargo-port"), "Shippi
    el=plate("STEEL ↑", "0.05", out="@{Shipping cost more}") + plate("SHIPPING ↑", "@{Shipping cost more}", out="@{Every new safety}") + plate("SAFETY SYSTEMS ↑", "@{Every new safety}", out="@{All of that}") + plate("ALL TRUE", "@{All of that}") + src(ILL, "0.3")),
 S_("So, the car companies had a real problem", sfx=[('ep06-pop:0.25', '@{The price}')],
    el=words("Fewer cars + higher costs = ?", hl=["?"], size=104) + '<Center y={760}><In at={@{The price}} from="fade"><Label6 at={@{The price}} size={84} color={C6.accent}>THE PRICE</Label6></In></Center>'),
-S_("Now, here's where most people think", stock=K("s-dealer-man-talk"), alt=(K("s-dealer-talking"), "Prices come back down"),
-   el=plate("SHORTAGE", "@{Shortage}", out="@{Prices jump}") + plate("PRICES JUMP", "@{Prices jump}", out="@{Shortage ends}") + plate("SHORTAGE ENDS", "@{Shortage ends}", out="@{Prices come back}") + plate("PRICES COME BACK DOWN", "@{Prices come back}") + src(ILL, "0.3")),
-S_("That's not what happened", stock=K("s-dealer-couple"), sfx=[('thud:0.3', '0.1')],
-   el=plate("THAT'S NOT WHAT HAPPENED", "0.1", out="@{What happened was}") + plate("MUCH SMARTER · FOR YOU, MUCH WORSE", "@{What happened was}", size=40) + src(ILL, "0.3")),
-S_("And we don't have to guess", stock=K("s-factory-robots"),
+S_("Now, here's where most people think", live("abc7-4", ("nbc4-4", "@{Shortage ends}"), srcl="ABC7 CHICAGO · NBC4", fb=K("s-dealer-man-talk")),
+   over=plate("SHORTAGE", "@{Shortage}", out="@{Prices jump}") + plate("PRICES JUMP", "@{Prices jump}", out="@{Shortage ends}") + plate("SHORTAGE ENDS", "@{Shortage ends}", out="@{Prices come back}") + plate("PRICES COME BACK DOWN", "@{Prices come back}")),
+S_("That's not what happened", live("cbc-3", ("abc7-6", "@{What happened was}"), srcl="CBC NEWS · ABC7", fb=K("s-dealer-couple")), sfx=[('thud:0.3', '0.1')],
+   over=plate("THAT'S NOT WHAT HAPPENED", "0.1", out="@{What happened was}") + plate("MUCH SMARTER · FOR YOU, MUCH WORSE", "@{What happened was}", size=40)),
+S_("And we don't have to guess", stock=K("s-factory-robots"), alt=(K("s-factory-auto"), "In his own words"),
    el=plate("FORD'S CEO TOLD A MAGAZINE", "@{The man who runs Ford}", out="@{In his own words}") + plate("IN HIS OWN WORDS", "@{In his own words}") + src(ILL, "0.3")),
 
 # ======================= 4 · РАЗВОРОТ (6:12–7:55) =======================
@@ -263,17 +263,17 @@ S_("Think about that", live("nbc4-3", ("abc7-3", "@{You walked in}"), srcl="NBC4
    over=plate("THE STICKER WAS WHERE HAGGLING STARTED", "@{the sticker was where}", size=38, out="@{You walked in}") + plate("YOU WALKED OUT A COUPLE THOUSAND UNDER", "@{you walked out}", size=38)),
 S_("In 2022, the sticker became the floor", sfx=[('ep06-stamp:0.3', '@{Market adjustment}')],
    el=sticker([("MSRP", "THE FLOOR", "@{became the floor}"), ("MARKET ADJUSTMENT", "+ $ $ $", "@{Market adjustment}", True)], model="NEW VEHICLE", year="2022")),
-S_("And 2022 turned out to be the worst",
+S_("And 2022 turned out to be the worst", stock=K("s-lot-empty-aerial"), alt=(K("s-lot-aerial-full2"), "the fewest since"), dim=0.6,
    el=doc("wral-profits", [("2011", "the fewest since")], source="CNN VIA WRAL · JANUARY 2023",
           fb=big("13.7M", "2022 SALES · FEWEST SINCE 2011", at="@{thirteen point seven}"))),
-S_("And at the very same time", stock=K("s-counting-money"), alt=(K("s-factory-auto"), "Dealers reported"),
+S_("And at the very same time", live("scripps-4", ("jax-5", "@{Dealers reported}"), srcl="NEWSY · NEWS4JAX", fb=K("s-counting-money")),
    sfx=[('ep06-kaching:0.25', '@{biggest profits}')],
-   el=plate("CARMAKERS · BIGGEST PROFITS SINCE 2016", "@{biggest profits}", size=40, out="@{Dealers reported}") + plate("DEALERS · RECORD PROFITS", "@{Dealers reported}") + src("CNN via WRAL · 2023", "@{biggest profits}")),
+   over=plate("CARMAKERS · BIGGEST PROFITS SINCE 2016", "@{biggest profits}", size=40, out="@{Dealers reported}") + plate("DEALERS · RECORD PROFITS", "@{Dealers reported}") + src("CNN via WRAL · 2023", "@{biggest profits}")),
 S_("Worst sales in a decade", sfx=[('ep06-pop:0.25', '@{Best profits}')],
    el=words("Worst sales in a decade.", hl=["Worst"], size=96, y=400) + '<Center y={640}><In at={@{Best profits}} from="fade"><Words text="Best profits in years." at={@{Best profits}} size={96} hl={["Best"]} /></In></Center>'),
 S_("Remember the sentence", sfx=[('t02-paper:0.3', '0.05')],
    el=quote("Make more by making less.", "THERE IT IS · IN REAL LIFE", "AXIOS · JANUARY 2023", w=1200)),
-S_("And this year, the head of Ford", stock=K("s-factory-auto"),
+S_("And this year, the head of Ford", stock=K("s-factory-pedestal"), alt=(K("s-dealer-talking"), "Jim Farley"),
    el=plate("FORD CEO JIM FARLEY · CAR AND DRIVER", "@{Jim Farley}", size=40) + src(ILL, "0.3")),
 S_("If you could build a vehicle", sfx=[('t02-paper:0.3', '0.05')],
    el=quote("If you could build a vehicle, you were going to sell it basically at 30 or 40 percent higher prices than before COVID.", "JIM FARLEY · FORD CEO", "CAR AND DRIVER · 2026", w=1500)),
@@ -290,11 +290,11 @@ S_("The prices didn't", sfx=[('ep06-stamp:0.3', '0.5')],
 
 # ======================= 5 · ЦЕНА «МЕНЬШЕГО» (7:55–10:20) =======================
 S_("Remember the cheap car", tag=C5, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
-   el=L("cnbc-1", ("cnbc-2", "@{three new cars}"), srcl="CNBC · 2026"), stock=K("p-versa2"),
+   el=L("cnbc-1", ("cnbc-5", "@{three new cars}"), srcl="CNBC · 2026"),
    over=plate("2024 · THREE NEW CARS UNDER $20,000", "@{three new cars}", size=40)),
-S_("Then Mitsubishi pulled the Mirage", stock=K("p-versa"), sfx=[('ep06-stamp:0.3', '@{cancelled the Versa}')],
+S_("Then Mitsubishi pulled the Mirage", stock=K("p-versa2"), alt=(K("p-versa"), "Then Nissan"), sfx=[('ep06-stamp:0.3', '@{cancelled the Versa}')],
    el=plate("MITSUBISHI MIRAGE · PULLED", "0.1", out="@{Then Nissan}") + plate("NISSAN VERSA · $17,390 · CANCELED", "@{cancelled the Versa}", size=40) + WM("CC BY-SA 4.0", "2020 Nissan Versa · ")),
-S_("Today, the number is", sfx=[('impact:0.4', '@{Zero}')],
+S_("Today, the number is", stock=K("s-lot-empty-aerial"), dim=0.65, sfx=[('impact:0.4', '@{Zero}')],
    el=big("0", "NEW CARS UNDER $20,000", at="@{Zero}", size=320) + src("CNN via KRDO · Carscoops · KBB", "@{Zero}")),
 S_("The cheapest new vehicle on sale", stock=K("p-venue"), sfx=[('ep06-kaching:0.25', '@{twenty-two thousand}')],
    el=plate("CHEAPEST NEW VEHICLE · HYUNDAI VENUE", "0.1", size=40, out="@{twenty-two thousand}") + plate("$22,150", "@{twenty-two thousand}", size=64) + WM("CC BY-SA 4.0", "2023 Hyundai Venue · ")),
@@ -302,13 +302,13 @@ S_("And that's before tax", sfx=[('ep06-pop:0.25', '@{calls protection}')],
    el=sticker([("BASE PRICE", "$22,150", "0.05"), ("TAX", "+", "@{tax}"), ("TITLE", "+", "@{title}"), ("“PROTECTION”", "+ ???", "@{calls protection}", True)], model="HYUNDAI VENUE", year="2026")),
 S_("So people did what people always do", stock=K("s-couple-kitchen-bills"), alt=(K("s-couple-kitchen-bills2"), "They stretched"),
    el=plate("THEY STRETCHED", "@{They stretched}", size=56) + src(ILL, "0.3")),
-S_("This fall, the average payment", sfx=[('ep06-kaching:0.25', '@{seven hundred}')],
+S_("This fall, the average payment", stock=K("s-calc-money"), dim=0.6, sfx=[('ep06-kaching:0.25', '@{seven hundred}')],
    el=doc("edmunds-q3", [("787", "seven hundred")], source="EDMUNDS · Q3 2026",
           fb=big("$787", "AVERAGE NEW-CAR PAYMENT · RECORD", at="@{seven hundred}"))),
 S_("And among buyers paying a thousand", stock=K("s-elderly-expenses"), sfx=[('impact:0.3', '@{sixty-nine percent}')],
    el=big("69%", "OF $1,000+ BUYERS · LOANS OF 6+ YEARS", at="@{sixty-nine percent}", size=200) + src("Edmunds · Q3 2026", "@{sixty-nine percent}")),
-S_("Six years", stock=K("s-mechanic-under"), alt=[(K("s-mechanic-repair"), "new brakes"), (K("s-engine-start"), "new battery")],
-   el=plate("6 YEARS", "0.05", size=60, out="@{Plenty of those}") + plate("NEW TIRES", "@{new tires}", out="@{new brakes}") + plate("NEW BRAKES", "@{new brakes}", out="@{new battery}") + plate("NEW BATTERY · STILL PAYING", "@{new battery}") + src(ILL, "0.3")),
+S_("Six years", live("wm-engine", ("wbz-hood", "@{new brakes}"), ("jax-6", "@{new battery}"), srcl=WMTW + " · " + WBZ + " · NEWS4JAX", fb=K("s-mechanic-under")),
+   over=plate("6 YEARS", "0.05", size=60, out="@{Plenty of those}") + plate("NEW TIRES", "@{new tires}", out="@{new brakes}") + plate("NEW BRAKES", "@{new brakes}", out="@{new battery}") + plate("NEW BATTERY · STILL PAYING", "@{new battery}")),
 S_("Remember Melissa",
    el=doc("be-melissa", [("1,100", "Remember Melissa")], source="BLACK ENTERPRISE · VIA CNN",
           fb=L("wm-used-price") + plate("MELISSA · $1,100 A MONTH · USED SUV", "0.2", size=40))),
@@ -318,31 +318,31 @@ S_("And with the car payment and the rent", stock=K("s-card-reader"), alt=(K("s-
    el=plate("CAR PAYMENT ↑ · RENT ↑", "0.2", out="@{food and utility}") + plate("FOOD AND UTILITIES · ON CREDIT CARDS", "@{food and utility}", size=40) + src(ILL, "0.3")),
 S_("Six years of payments", live("wm-used-price", srcl=WMTW, fb=K("s-man-car-bw")),
    over=plate("6 YEARS OF PAYMENTS · FOR A CAR ALREADY USED", "0.2", size=38)),
-S_("And early this year, almost one in three", live("atl-1", ("wthr-1", "@{So that old debt}"), srcl="ATLANTA NEWS FIRST · WTHR", fb=K("s-dealer-man-buying")),
+S_("And early this year, almost one in three", live("atl-1", ("atl-3", "@{still owed more}"), ("wthr-1", "@{So that old debt}"), srcl="ATLANTA NEWS FIRST · WTHR", fb=K("s-dealer-man-buying")),
    sfx=[('ep06-pop:0.25', '@{one in three}')],
    over=plate("1 IN 3 TRADE-INS · OWED MORE THAN IT WAS WORTH", "@{one in three}", size=36, out="@{So that old debt}") + plate("ROLLED INTO THE NEW LOAN · RECORD", "@{So that old debt}", size=40) + src("Edmunds · Q1 2026", "@{one in three}")),
-S_("You don't drive off the lot", stock=K("s-man-driving"), alt=(K("s-truck-stopsign"), "You drive off with"),
-   el=plate("NOT A NEW TRUCK…", "0.1", out="@{You drive off with}") + plate("YOUR OLD TRUCK'S DEBT · IN THE BACKSEAT", "@{You drive off with}", size=40) + src(ILL, "0.3")),
+S_("You don't drive off the lot", live("wthr-2", ("atl-2", "@{You drive off with}"), srcl="WTHR · ATLANTA NEWS FIRST", fb=K("s-man-driving")),
+   over=plate("NOT A NEW TRUCK…", "0.1", out="@{You drive off with}") + plate("YOUR OLD TRUCK'S DEBT · IN THE BACKSEAT", "@{You drive off with}", size=40)),
 S_("For some families", live("repo-1", ("repo-2", "@{were repossessed}"), srcl="CBS 8 SAN DIEGO · WCCO", fb=K("s-tow-suv-flatbed")),
    sfx=[('impact:0.3', '@{one point seven three}')],
    over=plate("2024 · 1.73 MILLION REPOSSESSED", "@{one point seven three}", size=48, out="@{the most since}") + plate("THE MOST SINCE 2009", "@{the most since}") + src("Cox Automotive via CBT News", "@{one point seven three}")),
-S_("Make more by making less. Turns out", live("repo-3", srcl="CBS 8 SAN DIEGO", fb=K("s-tow-residential")), alt=(K("s-old-truck-towed"), "It's your neighbor"),
+S_("Make more by making less. Turns out", live("repo-3", ("repo-4", "@{It's your neighbor}"), srcl="CBS 8 SAN DIEGO", fb=K("s-tow-residential")), alt=(K("s-old-truck-towed"), "It's your neighbor"),
    over=plate("“LESS” HAS A FACE", "@{less has a face}", out="@{It's your neighbor}") + plate("YOUR NEIGHBOR · HIS TRUCK ON A HOOK", "@{It's your neighbor}", size=40)),
-S_("And while all of that was going on", stock=K("s-car-interior"), alt=(K("s-gps-traffic"), "I promised you"),
-   el=plate("SOMETHING ELSE WAS HAPPENING", "0.2", out="@{I promised you}") + plate("WHAT YOUR CAR DID AFTER YOU DROVE IT HOME", "@{I promised you}", size=38) + src(ILL, "0.3")),
+S_("And while all of that was going on", live("abc7-2", ("onstar-5", "@{I promised you}"), srcl="ABC7 · 6ABC", fb=K("s-car-interior")),
+   over=plate("SOMETHING ELSE WAS HAPPENING", "0.2", out="@{I promised you}") + plate("WHAT YOUR CAR DID AFTER YOU DROVE IT HOME", "@{I promised you}", size=38)),
 
 # ======================= 6 · МАШИНА, КОТОРАЯ ТЕБЯ ПРОДАЛА (10:20–12:15) =======================
 S_("Picture an ordinary GM car", tag=C6x, hard=True, stock=K("p-chevy-dealer-tx"), alt=(K("p-rencen"), "Cadillac"), sfx=[('ep06-whoosh:0.2', '0.05')],
    el=plate("CHEVY · GMC · BUICK · CADILLAC", "@{Chevy}") + WM("CC BY-SA 3.0 · public domain")),
 S_("You drive to work", stock=K("s-traffic-jam"), alt=[(K("s-steering-close"), "You brake a little hard"), (K("s-highway-busy"), "You go a few miles")],
    el=plate("HARD BRAKE AT A YELLOW LIGHT", "@{You brake a little}", out="@{You go a few}") + plate("A FEW MILES OVER", "@{You go a few}") + src(ILL, "0.3")),
-S_("Your car was writing it all down", stock=K("s-gps-traffic"), dim=0.5, sfx=[('click:0.3', '@{When each trip}'), ('click:0.3', '@{every hard}'), ('click:0.3', '@{every fast}'), ('click:0.3', '@{every time you went}')],
+S_("Your car was writing it all down", stock=K("s-gps-traffic"), alt=(K("s-car-interior"), "every fast"), dim=0.5, sfx=[('click:0.3', '@{When each trip}'), ('click:0.3', '@{every hard}'), ('click:0.3', '@{every fast}'), ('click:0.3', '@{every time you went}')],
    el='<Center y={500}><Col gap={22}>' +
       ''.join(f'<In at={{@{{{ph}}}}} from="left"><Label6 at={{@{{{ph}}}}} size={{52}} color={{C6.ink}}>{t}</Label6></In>' for t, ph in [("✔ TRIP START · TRIP END", "When each trip"), ("✔ EVERY HARD BRAKE", "every hard"), ("✔ EVERY FAST START", "every fast"), ("✔ EVERY TIME OVER THE LIMIT", "every time you went")]) +
       '</Col></Center>' + plate("YOUR CAR WAS WRITING IT ALL DOWN", "0.1", size=40) + src(ILL, "0.3")),
 S_("And according to attorneys general", sfx=[('ep06-whoosh:0.2', '@{data brokers}'), ('ep06-whoosh:0.2', '@{insurance companies}'), ('impact:0.3', '@{raising them}')],
    el='<Center y={520}><DataChain title="ACCORDING TO ATTORNEYS GENERAL FROM 36 STATES" nodes={[{ text: "YOUR CAR", sub: "GM", at: 0.2 }, { text: "DATA BROKERS", sub: "SOLD TO", at: @{data brokers} }, { text: "INSURERS", sub: "RESOLD TO", at: @{insurance companies} }, { text: "YOUR RATE", sub: "SOMETIMES RAISED", at: @{raising them} }]} /></Center>' + src("State attorneys general · Oct 2026", "0.4")),
-S_("So you paid fifty thousand", live("onstar-1", ("onstar-2", "@{went behind your back}"), srcl="6ABC PHILADELPHIA", fb=K("s-insurance-policy")),
+S_("So you paid fifty thousand", live("onstar-3", ("onstar-1", "@{went behind your back}"), srcl="6ABC PHILADELPHIA", fb=K("s-insurance-policy")),
    over=plate("YOU PAID ~$50,000 FOR THE CAR", "0.2", out="@{went behind your back}") + plate("IT HELPED RAISE YOUR INSURANCE", "@{went behind your back}")),
 S_("That's not a vehicle", stock=K("s-man-car-bw"), sfx=[('ep06-scratch:0.3', '@{a snitch}')],
    el=words("A snitch with a tow hitch.", at="@{a snitch}", hl=["snitch"], size=110) + src(ILL, "0.3")),
@@ -353,20 +353,20 @@ S_("This October, GM agreed to pay", sfx=[('ep06-kaching:0.25', '@{two hundred a
    el=doc("tc-gm220", [("220", "two hundred and twenty")], source="TECHCRUNCH · OCT 29, 2026",
           fb=doc("cbt-gm", [("220", "two hundred and twenty")], source="CBT NEWS · OCT 2026", fb=big("$220M", "GM SETTLEMENT · OCTOBER 2026", at="@{two hundred and twenty}"))) +
       plate("NO ADMISSION OF WRONGDOING", "@{did not admit}", y=930, size=36, out="@{From now on}") + plate("NOW: A DRIVER'S CLEAR PERMISSION FIRST", "@{From now on}", y=930, size=36)),
-S_("And GM wasn't the only one", live("bmw-1", ("bmw-2", "@{BMW started charging}"), srcl="KTLA 5 · FOX 11", fb=K("s-seat-leather")),
+S_("And GM wasn't the only one", live("bmw-1", ("bmw-2", "@{BMW started charging}"), srcl="FOX 11 LOS ANGELES", fb=K("s-seat-leather")),
    sfx=[('ep06-kaching:0.25', '@{eighteen dollars}')],
    over=plate("BMW · BRITAIN · GERMANY · SOUTH KOREA", "@{In several countries}", size=40, out="@{eighteen dollars}") + plate("HEATED SEATS · ~$18 A MONTH", "@{eighteen dollars}")),
 S_("Seats that were already built", stock=K("s-seat-leather"),
    el=plate("ALREADY BUILT IN · ALREADY PAID FOR", "0.2") + src(ILL, "0.3")),
-S_("Drivers were furious", sfx=[('ep06-stamp:0.3', '@{BMW gave up}')],
+S_("Drivers were furious", stock=K("s-car-interior"), dim=0.4, sfx=[('ep06-stamp:0.3', '@{BMW gave up}')],
    el=doc("tc-bmw", [("heated seat", "Drivers were furious")], source="TECHCRUNCH · SEPT 2023",
-          fb=L("bmw-3", srcl="KTLA 5") + plate("2023 · BMW GAVE UP", "@{BMW gave up}"))),
-S_("Remember that one", live("bmw-3", ("wbz-crowd", "@{the buyers said no}"), srcl="KTLA 5 · " + WBZ, fb=K("s-man-showroom")),
+          fb=L("bmw-3", srcl="FOX 11") + plate("2023 · BMW GAVE UP", "@{BMW gave up}"))),
+S_("Remember that one", live("bmw-3", ("wbz-crowd", "@{the buyers said no}"), srcl="FOX 11 · " + WBZ, fb=K("s-man-showroom")),
    over=plate("THE FIRST TIME BUYERS SAID NO", "@{the buyers said no}", out="@{the company blinked}") + plate("…AND THE COMPANY BLINKED", "@{the company blinked}")),
 
 # ======================= 7 · ТИХОЕ «НЕТ» (12:15–13:23) =======================
-S_("Here in America, buyers were saying", tag=C7, hard=True, stock=K("s-old-truck"), alt=(K("s-old-rusty-pickup"), "They just stopped"), sfx=[('ep06-whoosh:0.2', '0.05')],
-   el=plate("JUST MORE QUIETLY", "@{just more quietly}", out="@{They just stopped}") + plate("THEY JUST STOPPED", "@{They just stopped}", size=56) + src(ILL, "0.3")),
+S_("Here in America, buyers were saying", live("old-3", ("wcco-1", "@{Everyone who wasn't}"), ("old-2", "@{They just stopped}"), srcl="THE NATIONAL DESK · WCCO", fb=K("s-old-truck")), tag=C7, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
+   over=plate("JUST MORE QUIETLY", "@{just more quietly}", out="@{They just stopped}") + plate("THEY JUST STOPPED", "@{They just stopped}", size=56) + src("The National Desk · WCCO", "0.3")),
 S_("They kept the old car", live("old-1", ("old-2", "@{around thirteen years}"), srcl="THE NATIONAL DESK", fb=K("s-truck-stopsign")),
    sfx=[('impact:0.3', '@{around thirteen years}')],
    over=plate("AVERAGE CAR ON THE ROAD · ~13 YEARS OLD", "@{around thirteen years}", size=40, out="@{they're not done}") + plate("A RECORD", "@{a record}") + src("S&P Global · KBB", "@{around thirteen years}")),
@@ -375,20 +375,19 @@ S_("In a survey this September",
           fb=big("4 IN 10", "DRIVERS 35+ · WILL KEEP THEIR CAR LONGER", at="@{more than four in ten}"))),
 S_("A few years ago, a mechanic", stock=K("s-mechanic-hood"), alt=(K("s-mechanic-repair"), "two hundred fifty thousand"),
    el=plate("MECHANIC · ANN ARBOR, MICHIGAN", "@{Ann Arbor}", out="@{two hundred fifty thousand}") + plate("250,000 · 300,000 MILES · ALL THE TIME", "@{two hundred fifty thousand}", size=40) + src("Associated Press · 2023", "@{Associated Press}")),
-S_("And a grocery worker in Grand Rapids", stock=K("s-old-rusty-pickup"),
+S_("And a grocery worker in Grand Rapids", stock=K("s-old-rusty-pickup"), alt=(K("s-truck-stopsign"), "summed up"),
    el=plate("GROCERY WORKER · GRAND RAPIDS · 9-YEAR-OLD CHEVY", "0.2", size=36) + src("Associated Press via PBS · 2023", "0.3")),
 S_("You're not going to get one", sfx=[('t02-paper:0.3', '0.05')],
    el=quote("You're not going to get one for a price you can afford.", "GROCERY WORKER · GRAND RAPIDS", "ASSOCIATED PRESS · 2023") +
       plate("SO HE KEPT THE CHEVY", "@{So he kept}", y=930, size=40)),
-S_("Millions of Americans did the same math", stock=K("s-town-summer"), alt=[(K("s-vintage-driveway"), "here's the part"), (K("s-lot-aerial-full"), "a new truck that never")],
-   el=plate("MILLIONS DID THE SAME MATH", "0.2", out="@{here's the part}") + plate("OLD TRUCK IN THE DRIVEWAY = A NEW TRUCK NEVER SOLD", "@{Every old truck}", size=36) + src(ILL, "0.3")),
+S_("Millions of Americans did the same math", live("wthr-3", ("cnbc-6", "@{Every old truck}"), srcl="WTHR · CNBC", fb=K("s-town-summer")),
+   over=plate("MILLIONS DID THE SAME MATH", "0.2", out="@{here's the part}") + plate("OLD TRUCK IN THE DRIVEWAY = A NEW TRUCK NEVER SOLD", "@{Every old truck}", size=36)),
 
 # ======================= 8 · РАЗГАДКА И ФИНАЛ (13:23–15:11) =======================
 S_("Which brings us back", live("fb-storage", ("fb-stacked", "@{Here's what was behind}"), srcl=FB, fb=K("s-lot-storage-drone")), tag=C8, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
    over=plate("THE PRICE STOPPED CLIMBING · SALES FELL", "@{Last month}", size=40)),
 S_("By the end of November", sfx=[('impact:0.3', '@{three million}')],
-   el=doc("carpro-nov", [("8%", "By the end of November")], source="CARPRO · DEC 2026", fb="") +
-      big("3,000,000+", "NEW VEHICLES SITTING ON DEALER LOTS", at="@{three million}", size=170, y=470) +
+   el=L("wm-aerial2", ("fb-lot-aerial", "@{Empty lots}"), srcl=WMTW + " · " + FB) + big("3,000,000+", "NEW VEHICLES SITTING ON DEALER LOTS", at="@{three million}", size=170, y=470) +
       plate("EMPTY LOTS? NOT ANYMORE", "@{Empty lots}", y=930, size=40)),
 S_("Make more by making less. That trick", sfx=[('t02-paper:0.3', '0.05'), ('ep06-stamp:0.3', '@{the buyer did have}')],
    el=quote("Make more by making less.", "ONLY WORKS IF THE BUYER HAS NO CHOICE", "AXIOS · JANUARY 2023", w=1200, y=460) +
@@ -397,7 +396,7 @@ S_("Keep the old truck", stock=K("s-old-truck"), alt=[(K("s-mechanic-look-under"
    el=plate("KEEP THE OLD TRUCK", "0.05", out="@{fix the brakes}") + plate("FIX THE BRAKES", "@{fix the brakes}", out="@{drive it another}") + plate("DRIVE IT ANOTHER FIVE YEARS", "@{drive it another}", out="@{And millions}") + plate("MILLIONS MADE THAT CHOICE", "@{And millions}") + src(ILL, "0.3")),
 S_("So listen to how the car companies", stock=K("p-maverick2024"), alt=(K("p-bronco-sport"), "two models under"),
    el=plate("FORD TODAY · 2 MODELS UNDER $40,000", "@{two models under}", size=40) + WM("CC BY-SA 4.0", "Ford Maverick · Bronco Sport · ")),
-S_("It now says it wants five",
+S_("It now says it wants five", stock=K("s-lot-aerial-full"), dim=0.6,
    el=doc("aw-ford5", [("40,000", "wants five")], source="AUTOMOTIVE WORLD · 2026",
           fb=big("5 BY 2030", "FORD MODELS UNDER $40,000 · THE PLAN", at="@{wants five}", size=170)) +
       plate("“NOT EVERY AMERICAN CAN AFFORD A NEW FORD”", "@{not every American}", y=930, size=36)),
@@ -415,7 +414,7 @@ S_("Your choice is simpler", stock=K("s-vintage-driveway"), sfx=[('ep06-whoosh:0
 S_("So tell me in the comments", sfx=[('click:0.3', '0.1')],
    el=words("How old is the car in your driveway?", size=92, y=420, hl=["How", "old"]) +
       '<Center y={640}><In at={@{what would it take}} from="fade"><Words text="What would it take to get you into a new one?" at={@{what would it take}} size={64} /></In></Center>'),
-S_("They're counting on you not noticing", stock=K("s-truck-sunset"),
+S_("They're counting on you not noticing", stock=K("s-truck-sunset"), alt=(K("s-highway-sunset"), "Hit subscribe"),
    el='<Subscribe6 at={@{Hit subscribe}} />' + plate("ON A TV? SELECT “SUBSCRIBE” WITH YOUR REMOTE", "@{Watching on a TV}", y=880, size=38) + src(ILL, "0.3")),
 ]
 
