@@ -208,7 +208,7 @@ rep_ = [used[i] for i in range(1, len(used)) if used[i] == used[i - 1]]
 #   (в начале сцены, в середине между плашками, в конце). Улики и сток кадр не оставляют пустым.
 empty = []
 for k, bt in enumerate(beats):
-    if "back: null" not in bt or "<Evidence" in bt: continue
+    if "back: null" not in bt or "<Evidence" in bt or "<LiveSeq" in bt: continue
     d_ = ends[k] - times[k]
     iv = []; rest = bt
     for m in re.finditer(r"<In at=\{([\d.]+)\}(?: out=\{([\d.+\-]+)\})?", bt):
