@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.cnbc.com/2019/08/27/popeyes-has-sold-out-of-its-chicken-sandwich-in-less-than-a-month.html",
+ "host": "cnbc.com",
+ "frame": "screen",
+ "finds": {
+  "sold out": [
+   1282,
+   596,
+   114,
+   38
+  ]
+ }
+}

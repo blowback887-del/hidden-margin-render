@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.nbcnewyork.com/news/business/money-report/how-raising-canes-overtook-kfc-to-become-the-no-3-chicken-chain-in-the-u-s/6320193/",
+ "host": "nbcnewyork.com",
+ "frame": "screen",
+ "finds": {
+  "5.1 billion": [
+   1462,
+   600,
+   146,
+   40
+  ]
+ }
+}

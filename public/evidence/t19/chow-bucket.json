@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.chowhound.com/2182175/how-much-kfc-chicken-cost-1960s-vs-2026/",
+ "host": "chowhound.com",
+ "frame": "screen",
+ "finds": {
+  "3.75": [
+   1594,
+   1002,
+   76,
+   42
+  ],
+  "3.49": [
+   1612,
+   1384,
+   80,
+   42
+  ]
+ }
+}

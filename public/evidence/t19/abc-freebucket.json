@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://abcnews.com/food/story/kfc-free-bucket-fried-chicken-comeback-era/?id=123735035",
+ "host": "abcnews.com",
+ "frame": "screen",
+ "finds": {
+  "come back": [
+   519,
+   652,
+   175,
+   52
+  ]
+ }
+}
