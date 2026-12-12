@@ -125,3 +125,30 @@ export const TwoChains: React.FC<{ at?: number; a: { name: string; rest: string;
     </div>
   );
 };
+
+/** Два числа «было → стало» без стрелок вверх-вниз (UpDown T17 рисует ↑/↓ под цены — здесь вводило в заблуждение).
+ *  bad — b красным (потеря), good — зелёным, иначе жёлтым. */
+export const TwoNums: React.FC<{ at?: number; a: { label: string; value: string }; b: { label: string; value: string; at: number }; tone?: "bad" | "good" | "neutral"; note?: string; noteAt?: number }> = ({ at = 0.05, a, b, tone = "neutral", note, noteAt }) => {
+  const { p } = useT();
+  const ka = p(at, at + 0.4, easeBack);
+  const kb = p(b.at, b.at + 0.4, easeBack);
+  const kar = p(b.at - 0.15, b.at + 0.25);
+  const kn = note && noteAt !== undefined ? p(noteAt, noteAt + 0.35) : 0;
+  const col = tone === "bad" ? "#FF6B5B" : tone === "good" ? "#5BE49B" : C6.accent;
+  const box = (c: { label: string; value: string }, k: number, color: string) => (
+    <div style={{ width: 600, height: 300, borderRadius: 20, background: "rgba(4,32,42,.92)", border: "2px solid rgba(255,209,102,.35)", boxShadow: "0 20px 50px rgba(0,0,0,.55)", opacity: k, transform: `translateY(${(1 - k) * 26}px)`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 14 }}>
+      <div style={{ fontFamily: SERIF, fontSize: 130, lineHeight: 1, color }}>{c.value}</div>
+      <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 28, letterSpacing: "0.12em", color: C6.mint, textAlign: "center", maxWidth: 540 }}>{c.label}</div>
+    </div>
+  );
+  return (
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 30 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 30 }}>
+        {box(a, ka, C6.ink)}
+        <svg width={90} height={60} style={{ opacity: kar }}><path d="M 6 30 L 80 30 M 60 10 L 84 30 L 60 50" stroke={C6.accent} strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        {box(b, kb, col)}
+      </div>
+      {note && <div style={{ opacity: kn, fontFamily: SANS, fontWeight: 700, fontSize: 26, letterSpacing: "0.18em", color: C6.mint }}>{note}</div>}
+    </div>
+  );
+};
