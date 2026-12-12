@@ -1,14 +1,15 @@
 # T19 — KFC Got Greedy. Now America Is Done With It.
 Формат A (история одной сети). Окраска: детектив-драма, сухие колкости (3–6). Большая петля: «как самая известная курица мира теряет страну, где её придумали?» (открыта к 0:40, закрыта на ~85 %). Средние петли: «самое наглое — то, что они перестали рассказывать» (анонс до 1:00, раскрытие на ~⅔); «Полковник сам всё это предсказал» (анонс ~2:30, возвраты дважды). Талисман: ведро на кухонном столе в воскресенье. Семечко: «двенадцать минут — шесть лишних».
-Длина: 2455 слов голоса, около 16 минут 20 секунд при 150 словах в минуту, 6 пауз. Тайминги в заголовках — расчётные.
+Длина: 2536 слов голоса, около 16 минут 55 секунд при 150 словах в минуту, 6 пауз. Тайминги в заголовках — расчётные.
 
-## ЗАГАДКА (0:00–1:00)
+## ЗАГАДКА (0:00–1:10)
 [see: живые кадры — закрытый KFC, вывески сняты, окна заклеены бумагой]
-This week, a KFC in Salt Lake City turned up closed.
-[see: крупно — бумажные листы на окнах, без цитаты текста; адрес 3900 S. State на карте]
-The signs came down. Brown paper went up over the windows. And paper signs on the windows sent customers to a different KFC across town.
-[see: карта Солт-Лейк-Сити, район Sugar House]
+This month, a KFC in Salt Lake City turned up closed.
+[see: крупно — бумажные листы на окнах, без цитаты текста; закрытая точка: Sugar House, 2045 S. 1300 East]
+The signs came down. Brown paper went up over the windows. And paper signs on the windows sent customers to another KFC, over on State Street.
+[see: карта Солт-Лейк-Сити: Sugar House → стрелка на 3900 S. State]
 Nobody's said why it closed. Restaurants close every day. But look at the name on the land. It belongs to the company of Pete Harman. In 1952, right here in Salt Lake, Pete Harman bought the very first Kentucky Fried Chicken franchise in America.
+Many histories put that very first restaurant on State Street. The same street those paper signs now send you to.
 [see: глобус, по всему миру вспыхивают красные точки]
 Meanwhile, around the world, KFC opens close to ten new restaurants a day.
 [see: карта США, точки гаснут]
@@ -17,7 +18,7 @@ So how does the most famous chicken on Earth lose the one country that invented 
 [see: заголовок: «Tasty Chick'n files for bankruptcy» — 75 KFC]
 Last month, a company running seventy-five KFCs filed for bankruptcy. KFC's owners stopped giving their American business its own detailed report. And the man who started it all said this would happen, fifty years ago.
 
-## СЕГОДНЯ (1:00–3:00)
+## СЕГОДНЯ (1:10–3:05)
 [see: живой кадр — очередь у KFC в 1980-х; потом пустая стойка сегодня]
 Start at the counter.
 [see: меню-борд, ведро 16 кусков — ~$37, крупно]
@@ -48,7 +49,7 @@ And remember that report KFC's owners stopped giving. We'll get to why.
 [see: портрет Полковника, медленный наезд]
 But first, the man in the white suit. Because fifty years ago, he walked into a kitchen with his face on the sign and saw all of this coming.
 
-## ЗА ЧТО ЛЮБИЛИ (3:00–5:05)
+## ЗА ЧТО ЛЮБИЛИ (3:05–5:10)
 [see: архив — заправка Shell 1930-х, трасса US 25, Кентукки]
 His name was Harland Sanders. And before he was a logo, he was a guy running a gas station in Corbin, Kentucky.
 [see: архив — маленький обеденный зал при заправке]
@@ -78,7 +79,7 @@ And the Colonel did not take it quietly. In 1974, he sued the company that owned
 They settled the next year. He got one million.
 The recipe was the same. The man in the suit was the same. The people counting the money were not.
 
-## СЕМЕЧКО (5:05–5:50)
+## СЕМЕЧКО (5:10–5:55)
 [see: Манхэттен, 1976, архивная улица]
 September 1976. A New York Times food critic named Mimi Sheraton takes the Colonel to a KFC in Manhattan.
 [see: реконструкция — дверь на кухню, жаровни]
@@ -94,7 +95,7 @@ He said the company "doesn't know what it's doing."
 He got sued over that gravy line. The case went nowhere. The Colonel kept talking.
 Remember those twelve minutes.
 
-## ПОЧЕМУ СТАЛО ТРУДНО (5:50–8:20)
+## ПОЧЕМУ СТАЛО ТРУДНО (5:55–8:25)
 [see: нарезка вывесок: Chick-fil-A, Popeyes, Raising Cane's, Wingstop]
 Now, KFC had real problems. The chicken business got brutal.
 [see: живые кадры 2019: очереди за сэндвичем Popeyes]
@@ -112,8 +113,8 @@ The customers didn't disappear. They just went somewhere else.
 And inside the company, America had become the small part. About eighty-six percent of KFC's business is now outside the United States.
 [see: Taco Bell, логотип растёт; Yum! U.S. profit — 82 % Taco Bell]
 At home, KFC's parent company, Yum Brands, makes most of its American money from Taco Bell. Eighty-two percent of its U.S. profit.
-[see: «$185 million» и календарь, листается десять лет]
-According to Bloomberg, the last big investment in KFC's American restaurants was about ten years ago. A hundred and eighty-five million dollars for ads and equipment. And then, not much.
+[see: календарь, листается десять лет]
+According to Bloomberg, the last big investment in KFC's American restaurants came about ten years ago. Then, not much.
 [see: «~300 KFC closed / 412 Taco Bell opened», 2023 – конец 2025]
 Between 2023 and late 2025, about three hundred KFCs closed. In the same stretch, four hundred twelve Taco Bells opened.
 [see: живые кадры — офис KFC в Луисвилле, грузовик для переезда]
@@ -128,7 +129,7 @@ When a company is in that spot and won't invest, there's really only one lever l
 [see: тот же рычаг медленно опускается]
 And most people assume they pulled the first one.
 
-## РАЗВОРОТ (8:20–9:40)
+## РАЗВОРОТ (8:25–9:50)
 [see: ведро 1957 «$3.50», рядом надпись «1957»]
 So check it. Remember Pete Harman's first bucket? Fourteen pieces, five rolls, a pint of gravy. Three fifty.
 [see: калькулятор инфляции: $3.50 (1957) → ~$40 (2026)]
@@ -154,7 +155,7 @@ And a family that grew up on that bucket can feel the difference, even if they c
 [see: Полковник на кухне 1976, стоп-кадр]
 The Colonel could put a word on it. He called it embarrassing. In 1976.
 
-## ПОСЛЕДСТВИЯ (9:40–13:00)
+## ПОСЛЕДСТВИЯ (9:50–13:30)
 [see: график доли KFC в курином фастфуде: 15 % (2019) → 9,4 % (2024)]
 So what did America do? It answered with its feet.
 In 2019, KFC had about fifteen percent of all fast-food chicken sales in America. By 2024, it was down to nine point four.
@@ -168,9 +169,7 @@ Then Raising Cane's passed it too. A chain that sells chicken fingers, fries, to
 Keep this number. In 2024, Raising Cane's did about five point one billion dollars in sales with a little over nine hundred restaurants.
 KFC brings in about five billion with around thirty-five hundred.
 Same money. Almost four times the restaurants.
-[see: три столбика: Chick-fil-A $9.3M / Cane's $6.6M / KFC ~$1.4M]
-Put it per restaurant. An average Raising Cane's brings in about six point six million dollars a year. An average Chick-fil-A, about nine point three million. Divide KFC's sales by its restaurants, and you get roughly one point four.
-Same country. Same customers. A fifth of the money through the door.
+Same country. Same customers.
 [see: график same-store sales KFC U.S. 2024: −7 %, −5 %]
 [see: график: семь отрицательных кварталов подряд]
 And fewer people walked in. Seven quarters in a row, sales at existing KFCs went down. In 2025, KFC dropped out of the top twenty restaurant chains in America.
@@ -178,13 +177,15 @@ And fewer people walked in. Seven quarters in a row, sales at existing KFCs went
 Then it showed up in the buildings. That year, KFC opened fifteen new restaurants in America. And closed a hundred and sixty-one.
 [see: счётчик: 10 закрытий на одно открытие]
 More than ten closings for every opening.
-[see: карта США, 312 гаснущих точек; Калифорния −44]
-One store tracker counted three hundred twelve American KFCs gone between July 2025 and July 2026. California alone lost forty-four.
+[see: карта США, 312 гаснущих точек]
+One store tracker counted three hundred twelve American KFCs gone between July 2025 and July 2026.
+[see: фото 1970 из сюжета WCAX: Полковник на празднике в Барре, Вермонт → закрытый KFC на Barre-Montpelier Road]
+In April, the KFC on the Barre-Montpelier Road in Vermont closed. Staff clearing out the building said it was because business had dropped off. That town once got a visit from the man himself. In 1970, Colonel Sanders came to the Barre Heritage Festival. Judie Copping was eleven, and met him at the parade. "You didn't know if the guy was real," Copping told local TV news. "You only see him on TV, and we didn't have KFC around." Fifty-six years later, that KFC is gone.
 [see: таблица продаж с затемнённой строкой «U.S.» — та же, что в начале]
 Remember that report KFC's owners stopped giving? Here's why.
 [see: квартальный отчёт Yum!, строка «KFC U.S.» исчезает]
 For years, Yum Brands reported KFC's American results in detail, quarter after quarter, right there for investors to see.
-In 2026, the detailed American report stopped. KFC U.S. got folded into a bigger table, and same-store sales for America stopped showing up on their own.
+In 2026, the detailed American report stopped. KFC U.S. got folded into a bigger table. And same-store sales for America, the number that shows whether regulars keep coming back, stopped showing up on their own.
 [see: цитата CFO Ranjith Roy: «materially less than 5% of Yum! operating profit ex Pizza Hut»]
 When an analyst asked about it, the company's finance chief explained that KFC in America is now "materially less than five percent" of Yum's operating profit, not counting Pizza Hut.
 [PAUSE]
@@ -206,10 +207,11 @@ Its profits had fallen almost sixteen percent since 2023. Forty-four of its rest
 [PAUSE]
 These weren't strangers. These were the people paying KFC to carry the Colonel's name.
 
-## РАЗВЯЗКА (13:00–15:10)
+## РАЗВЯЗКА (13:30–15:50)
 [see: рекламный ролик «Kentucky Fried Comeback» без звука, Полковник крупно]
 Now, KFC knows all of this. And in 2025, it did something big companies almost never do.
 It admitted it.
+But the way it's trying to win you back might be the strangest part of this whole story.
 [see: заголовок «KFC Begins its Comeback Era»; «Free bucket»]
 The company launched what it called the Kentucky Fried Comeback. A free bucket with an online order of fifteen dollars or more. The Colonel back front and center.
 [see: цитата Тан-Гиллеспи: «If people can give their ex a million second chances, I hope our fans can give us one.»]
@@ -229,9 +231,9 @@ Tenders and sauces. Sound familiar? To win America back, the Colonel's chicken i
 [see: график same-store: +2 %, +1 %, +1 %]
 And for a moment, it worked. Sales at existing restaurants went up two percent. Then one percent. Then one percent again.
 [see: график Q3 2026: KFC U.S. system sales −6 %]
-But then the closings kept coming. In the third quarter of 2026, KFC's total U.S. sales were down six percent.
+But then the closings kept coming. Yum still reports one number for KFC in America: total sales. In the third quarter of 2026, that number was down six percent.
 [see: Sugar House, заклеенные окна, снова]
-And this week, the lights went out in Pete Harman's old neighborhood.
+And this month, the lights went out in Pete Harman's old neighborhood.
 [see: Полковник в 1976, стоп-кадр; потом пустой зал]
 So how does the most famous chicken on Earth lose its own country? Americans are eating more chicken than ever.
 [PAUSE]
@@ -240,7 +242,7 @@ America got tired of being taken for granted.
 The owners figured the name and your memories would keep selling the chicken. Even if it waited under a lamp. Even if the rolls cost extra.
 And the Colonel warned them. Fifty years ago, in a kitchen with his face on the sign.
 
-## СПОКОЙНЫЙ ФИНАЛ (15:10–16:15)
+## СПОКОЙНЫЙ ФИНАЛ (15:50–16:55)
 [see: KFC в мире: Токио, Лагос, Шанхай — полные залы]
 KFC isn't dying. Around the world, it has more than thirty-five thousand restaurants.
 [see: вывеска KFC в маленьком американском городке, вечер]
