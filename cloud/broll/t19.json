@@ -1,0 +1,325 @@
+{
+ "out": "public/broll/t19",
+ "sheet": "public/research/t19-sheet.jpg",
+ "max_sec": 12,
+ "clips": [
+  {
+   "name": "01-s-chicken-oil",
+   "id": 34438330,
+   "url": "https://videos.pexels.com/video-files/34438330/14592143_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "02-s-fryer-man",
+   "id": 7878258,
+   "url": "https://videos.pexels.com/video-files/7878258/7878258-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "03-s-fryer-basket",
+   "id": 4983695,
+   "url": "https://videos.pexels.com/video-files/4983695/4983695-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "04-s-counter",
+   "id": 3371015,
+   "url": "https://videos.pexels.com/video-files/3371015/3371015-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "05-s-kitchen-chicken",
+   "id": 39443917,
+   "url": "https://videos.pexels.com/video-files/39443917/16798120_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "06-s-family-dinner",
+   "id": 8481275,
+   "url": "https://videos.pexels.com/video-files/8481275/8481275-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "07-s-family-eating",
+   "id": 8481274,
+   "url": "https://videos.pexels.com/video-files/8481274/8481274-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "08-s-family-table",
+   "id": 4298650,
+   "url": "https://videos.pexels.com/video-files/4298650/4298650-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "09-s-empty-rest",
+   "id": 7320541,
+   "url": "https://videos.pexels.com/video-files/7320541/7320541-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "10-s-empty-tables",
+   "id": 12153352,
+   "url": "https://videos.pexels.com/video-files/12153352/12153352-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "11-s-closed-sign",
+   "id": 5896118,
+   "url": "https://videos.pexels.com/video-files/5896118/5896118-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "12-s-closed-door",
+   "id": 5404704,
+   "url": "https://videos.pexels.com/video-files/5404704/5404704-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "13-s-receipt",
+   "id": 7546415,
+   "url": "https://videos.pexels.com/video-files/7546415/7546415-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "14-s-counting",
+   "id": 5466769,
+   "url": "https://videos.pexels.com/video-files/5466769/5466769-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "15-s-calc",
+   "id": 7688068,
+   "url": "https://videos.pexels.com/video-files/7688068/7688068-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "16-s-calc2",
+   "id": 7593891,
+   "url": "https://videos.pexels.com/video-files/7593891/7593891-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "17-s-night-car",
+   "id": 33931911,
+   "url": "https://videos.pexels.com/video-files/33931911/14399098_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "18-s-night-bw",
+   "id": 40712350,
+   "url": "https://videos.pexels.com/video-files/40712350/17391407_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "19-s-gavel",
+   "id": 6699964,
+   "url": "https://videos.pexels.com/video-files/6699964/6699964-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "20-s-courthouse",
+   "id": 40903701,
+   "url": "https://videos.pexels.com/video-files/40903701/17486538_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "21-s-globe",
+   "id": 29838686,
+   "url": "https://videos.pexels.com/video-files/29838686/12814051_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "22-s-moving-office",
+   "id": 7581306,
+   "url": "https://videos.pexels.com/video-files/7581306/7581306-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "23-s-boxes",
+   "id": 7205591,
+   "url": "https://videos.pexels.com/video-files/7205591/7205591-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "24-s-nyc-taxi",
+   "id": 5834233,
+   "url": "https://videos.pexels.com/video-files/5834233/5834233-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "25-s-drive-thru",
+   "id": 6529448,
+   "url": "https://videos.pexels.com/video-files/6529448/6529448-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "26-s-drive-order",
+   "id": 6529451,
+   "url": "https://videos.pexels.com/video-files/6529451/6529451-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "27-s-dallas",
+   "id": 30532019,
+   "url": "https://videos.pexels.com/video-files/30532019/13077468_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "28-s-printing",
+   "id": 38826405,
+   "url": "https://videos.pexels.com/video-files/38826405/16503971_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "29-s-chicken-skillet",
+   "id": 41581286,
+   "url": "https://videos.pexels.com/video-files/41581286/17830910_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "30-s-stockchart",
+   "id": 38736274,
+   "url": "https://videos.pexels.com/video-files/38736274/16457004_1920_1080_50fps.mp4"
+  },
+  {
+   "name": "31-p-sugar1",
+   "url": "https://www.sltrib.com/resizer/v2/G6573PYUSNHF7NSQUEW7GY4BAY.jpg?auth=6b59a716262fe1099c773d09c6b1456f464b5a3644b41847362d3eff4d2c8596&width=1920&quality=90",
+   "photo": true,
+   "id": "p-sugar1"
+  },
+  {
+   "name": "32-p-sugar2",
+   "url": "https://www.sltrib.com/resizer/v2/CRX52RKS7ZDGLKQIHBO2ARKVTI.jpg?auth=cfe891362cd74cf07d5b30894c4f121d2371c463aa333dba7066dd0df45bf7d4&width=1920&quality=90",
+   "photo": true,
+   "id": "p-sugar2"
+  },
+  {
+   "name": "33-p-sugar3",
+   "url": "https://www.sltrib.com/resizer/v2/OGXOH34XDFAVPKXHHCWBE2Z2OA.jpg?auth=d6d0c15ee29a39933cf6bf05b5eb7fed58682d2361fd6b798d6223672f41942c&width=1920&quality=90",
+   "photo": true,
+   "id": "p-sugar3"
+  },
+  {
+   "name": "34-p-wcax-thumb",
+   "url": "https://gray-wcax-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F04-09-2026%2Ft_f066b0dc548a4bf08a418a987b4021f2_name_file_1280x720_2000_v3_1_.jpg?auth=05dbc7ef5e8079f7e905b69d52a1068ff343dc19faaeae49793959405ef03fbd&width=1920",
+   "photo": true,
+   "id": "p-wcax-thumb"
+  },
+  {
+   "name": "35-p-sanders1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Harland_sanders_1.jpg",
+   "photo": true,
+   "id": "p-sanders1"
+  },
+  {
+   "name": "36-p-sanders2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Harland_sanders_2.jpg",
+   "photo": true,
+   "id": "p-sanders2"
+  },
+  {
+   "name": "37-p-sanders-katz",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Manfred_Katz_together_with_Colonel_Harland_David_Sanders_%28founder_of_KFC%29.jpg/1920px-Manfred_Katz_together_with_Colonel_Harland_David_Sanders_%28founder_of_KFC%29.jpg",
+   "photo": true,
+   "id": "p-sanders-katz"
+  },
+  {
+   "name": "38-p-cafe-corbin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Harland_Sanders_Cafe_in_Corbin%2C_Kentucky_%2825552587963%29.png/1920px-Harland_Sanders_Cafe_in_Corbin%2C_Kentucky_%2825552587963%29.png",
+   "photo": true,
+   "id": "p-cafe-corbin"
+  },
+  {
+   "name": "39-p-home-kfc",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/The_Home_of_Kentucky_Fried_Chicken_%2853247186898%29.jpg/1920px-The_Home_of_Kentucky_Fried_Chicken_%2853247186898%29.jpg",
+   "photo": true,
+   "id": "p-home-kfc"
+  },
+  {
+   "name": "40-p-card",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Colonel_Sanders%27_business_card%2C_c._late_1940s.jpg/1920px-Colonel_Sanders%27_business_card%2C_c._late_1940s.jpg",
+   "photo": true,
+   "id": "p-card"
+  },
+  {
+   "name": "41-p-harman-cafe",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Harman_Cafe_%28World%27s_First_KFC%29.jpg/1920px-Harman_Cafe_%28World%27s_First_KFC%29.jpg",
+   "photo": true,
+   "id": "p-harman-cafe"
+  },
+  {
+   "name": "42-p-first-kfc",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/The_first_KFC_in_the_world.jpg/1920px-The_first_KFC_in_the_world.jpg",
+   "photo": true,
+   "id": "p-first-kfc"
+  },
+  {
+   "name": "43-p-bucket-top",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Looking_down_into_KFC_bucket_of_fried_chicken_%2834956588243%29.jpg",
+   "photo": true,
+   "id": "p-bucket-top"
+  },
+  {
+   "name": "44-p-bucket-2026",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/KFC_Bucket_-_March_2026_-_Sarah_Stierch.jpg/1920px-KFC_Bucket_-_March_2026_-_Sarah_Stierch.jpg",
+   "photo": true,
+   "id": "p-bucket-2026"
+  },
+  {
+   "name": "45-p-bishop-bucket",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/KFC_Restaurant_with_a_spinning_bucket_-_Bishop_California_%2835954825520%29.jpg/1920px-KFC_Restaurant_with_a_spinning_bucket_-_Bishop_California_%2835954825520%29.jpg",
+   "photo": true,
+   "id": "p-bishop-bucket"
+  },
+  {
+   "name": "46-p-kfc-spanishfork",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/KFC_restaurant_in_Spanish_Fork%2C_Utah.JPG/1920px-KFC_restaurant_in_Spanish_Fork%2C_Utah.JPG",
+   "photo": true,
+   "id": "p-kfc-spanishfork"
+  },
+  {
+   "name": "47-p-kfc-indy",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/KFC_Restaurant_9899_E_Washington_St_Indianapolis.jpg/1920px-KFC_Restaurant_9899_E_Washington_St_Indianapolis.jpg",
+   "photo": true,
+   "id": "p-kfc-indy"
+  },
+  {
+   "name": "48-p-kfc-murphy",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_modern_KFC_restaurant_in_Murphy%2C_North_Carolina.jpg/1920px-A_modern_KFC_restaurant_in_Murphy%2C_North_Carolina.jpg",
+   "photo": true,
+   "id": "p-kfc-murphy"
+  },
+  {
+   "name": "49-p-kfc-tb-miami",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/KFC_Taco_Bell_Combo_Miami_FL%2C_September_2023_-_1.jpg/1920px-KFC_Taco_Bell_Combo_Miami_FL%2C_September_2023_-_1.jpg",
+   "photo": true,
+   "id": "p-kfc-tb-miami"
+  },
+  {
+   "name": "50-p-kfc-tb-silver",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Taco_Bell_%26_KFC_-_Silver_Spring%2C_Maryland.jpg/1920px-Taco_Bell_%26_KFC_-_Silver_Spring%2C_Maryland.jpg",
+   "photo": true,
+   "id": "p-kfc-tb-silver"
+  },
+  {
+   "name": "51-p-canes-union",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Raising_Cane%27s_Chicken_Fingers_restaurant_at_Union_Station_in_Washington%2C_D.C._01.jpg/1920px-Raising_Cane%27s_Chicken_Fingers_restaurant_at_Union_Station_in_Washington%2C_D.C._01.jpg",
+   "photo": true,
+   "id": "p-canes-union"
+  },
+  {
+   "name": "52-p-canes-combo",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Raising_Cane%27s_3_Finger_Combo.jpg/1920px-Raising_Cane%27s_3_Finger_Combo.jpg",
+   "photo": true,
+   "id": "p-canes-combo"
+  },
+  {
+   "name": "53-p-popeyes",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Popeyes_Louisiana_Kitchen_%2851195358373%29.jpg/1920px-Popeyes_Louisiana_Kitchen_%2851195358373%29.jpg",
+   "photo": true,
+   "id": "p-popeyes"
+  },
+  {
+   "name": "54-p-cfa",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Restaurant_Chick-Fil-A_in_Sugar_House_SLC.JPG/1920px-Restaurant_Chick-Fil-A_in_Sugar_House_SLC.JPG",
+   "photo": true,
+   "id": "p-cfa"
+  },
+  {
+   "name": "55-p-tacobell",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/A_modern_Taco_Bell_restaurant_in_Hiawassee%2C_Georgia.jpg/1920px-A_modern_Taco_Bell_restaurant_in_Hiawassee%2C_Georgia.jpg",
+   "photo": true,
+   "id": "p-tacobell"
+  },
+  {
+   "name": "56-p-kfc-products",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Kentucky_Fried_Chicken_products.jpg/1920px-Kentucky_Fried_Chicken_products.jpg",
+   "photo": true,
+   "id": "p-kfc-products"
+  },
+  {
+   "name": "57-p-wingstop",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wingstop_storefront%2C_Springfield%2C_Virginia.jpg/1920px-Wingstop_storefront%2C_Springfield%2C_Virginia.jpg",
+   "photo": true,
+   "id": "p-wingstop"
+  },
+  {
+   "name": "58-p-yum-center",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/KFC_Yum_Center.jpg/1920px-KFC_Yum_Center.jpg",
+   "photo": true,
+   "id": "p-yum-center"
+  }
+ ]
+}

@@ -85,7 +85,8 @@ for c in cfg["clips"]:
         try: raw = ytdl_section(c)
         except BaseException as ex: print(f"clip {c['name']}: FAILED — {ex}"); continue   # один упавший кусок не роняет набор
     else:
-        run(["curl", "-sSfL", "-A", "Mozilla/5.0 (HiddenMarginBot; stock fetch)", "-o", raw, c["url"]])
+        try: run(["curl", "-sSfL", "-A", "Mozilla/5.0 (HiddenMarginBot; stock fetch)", "-o", raw, c["url"]])
+        except BaseException as ex: print(f"clip {c['name']}: FAILED — {ex}"); continue   # один упавший файл не роняет набор (T19)
     photo = ["-loop", "1", "-framerate", "30"] if c.get("photo") else []   # фото → неподвижный клип (наезд даёт Stock6)
     aud = ["-c:a", "aac", "-b:a", "160k", "-ar", "48000"] if c.get("audio") else ["-an"]   # "audio": true — оставить живой звук (реплика из рекламы)
     run(["ffmpeg", "-y", "-v", "error", *photo, "-i", raw, "-t", str(c.get("max_sec", cfg.get("max_sec", 12))), *aud,

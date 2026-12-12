@@ -1,0 +1,221 @@
+{
+ "out": "public/broll/t19ev",
+ "sheet": "public/research/t19-evidence-sheet.jpg",
+ "evidence_out": "public/evidence/t19",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "sltrib-sugar",
+   "url": "https://www.sltrib.com/news/business/2026/12/10/sugar-house-kfc-aw-restaurant/",
+   "find": [
+    "construction paper",
+    "3900 S. State",
+    "Harman Management",
+    "85 degrees"
+   ]
+  },
+  {
+   "name": "chow-closures",
+   "url": "https://www.chowhound.com/2243151/kfc-restaurant-closures-us-rebrand-2028/",
+   "find": [
+    "312"
+   ]
+  },
+  {
+   "name": "chow-bucket",
+   "url": "https://www.chowhound.com/2182175/how-much-kfc-chicken-cost-1960s-vs-2026/",
+   "find": [
+    "3.75",
+    "3.49"
+   ]
+  },
+  {
+   "name": "dailydot-35",
+   "url": "https://dailydot.com/tiktoker-called-out-kfc-after-ordering-50-piece-chicken-popcorn-only-to-get-35",
+   "find": [
+    "35"
+   ]
+  },
+  {
+   "name": "tt-struggle",
+   "url": "https://www.tastingtable.com/2215799/crystal-clear-signs-kfc-struggling-survive/",
+   "find": [
+    "12 minutes"
+   ]
+  },
+  {
+   "name": "tt-fresh",
+   "url": "https://www.tastingtable.com/2104008/can-you-request-fresh-chicken-at-kfc/",
+   "find": [
+    "fresh"
+   ]
+  },
+  {
+   "name": "kottke-colonel",
+   "url": "https://kottke.org/16/08/for-the-colonel-it-was-fingerlickin-bad",
+   "find": [
+    "golden brown",
+    "worst fried chicken"
+   ]
+  },
+  {
+   "name": "wiki-history",
+   "url": "https://en.wikipedia.org/wiki/History_of_KFC",
+   "find": [
+    "wallpaper paste",
+    "doughball"
+   ]
+  },
+  {
+   "name": "justia-1978",
+   "url": "https://supreme.justia.com/cases/kentucky/supreme-court/1978/563-s-w-2d-8-1.html",
+   "find": [
+    "wallpaper paste"
+   ]
+  },
+  {
+   "name": "cnbc-popeyes",
+   "url": "https://www.cnbc.com/2019/08/27/popeyes-has-sold-out-of-its-chicken-sandwich-in-less-than-a-month.html",
+   "find": [
+    "sold out"
+   ]
+  },
+  {
+   "name": "inq-bloomberg",
+   "url": "https://www.inquirer.com/business/kfc-chicken-boneless-chick-fil-a-popeyes-raising-canes-20251108.html",
+   "find": [
+    "American icon",
+    "82%"
+   ]
+  },
+  {
+   "name": "fortune-hq",
+   "url": "https://fortune.com/2025/02/20/kentucky-fried-chicken-moves-hq-to-texas/",
+   "find": [
+    "Plano"
+   ]
+  },
+  {
+   "name": "sherwood-76",
+   "url": "https://www.sherwood.news/business/kfc-ranked-worst-out-of-76-restaurant-chains-per-new-market-share-analysis/",
+   "find": [
+    "9.4%"
+   ]
+  },
+  {
+   "name": "cnbc-overtake",
+   "url": "https://www.cnbc.com/2023/10/04/popeyes-overtakes-kfc-as-no-2-chicken-chain-chick-fil-a-stays-on-top.html",
+   "find": [
+    "Popeyes"
+   ]
+  },
+  {
+   "name": "nbc-canes",
+   "url": "https://www.nbcnewyork.com/news/business/money-report/how-raising-canes-overtook-kfc-to-become-the-no-3-chicken-chain-in-the-u-s/6320193/",
+   "find": [
+    "5.1 billion"
+   ]
+  },
+  {
+   "name": "fool-q1",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/yum-yum-q1-2026-earnings-transcript/",
+   "find": [
+    "materially less than 5%",
+    "dissatisfied with the trajectory"
+   ]
+  },
+  {
+   "name": "nrn-pizzahut",
+   "url": "https://www.nrn.com/restaurant-finance/pizza-hut-s-sale-to-longrange-capital-is-complete",
+   "find": [
+    "LongRange"
+   ]
+  },
+  {
+   "name": "newsweek-tasty",
+   "url": "https://newsweek.com/kfc-stores-closing-after-franchisee-bankruptcy-list-of-locations-impacted-12735694",
+   "find": [
+    "15.6 million"
+   ]
+  },
+  {
+   "name": "fox-tasty",
+   "url": "https://www.foxbusiness.com/economy/major-kfc-franchisee-files-bankruptcy-84-restaurants-sale",
+   "find": [
+    "Tasty Chick"
+   ]
+  },
+  {
+   "name": "nrn-tasty",
+   "url": "https://www.nrn.com/quick-service/kfc-franchisee-tasty-chick-n-files-for-chapter-11-bankruptcy",
+   "find": [
+    "Chapter 11"
+   ]
+  },
+  {
+   "name": "abc-freebucket",
+   "url": "https://abcnews.com/food/story/kfc-free-bucket-fried-chicken-comeback-era/?id=123735035",
+   "find": [
+    "come back"
+   ]
+  },
+  {
+   "name": "ent-ex",
+   "url": "https://www.entrepreneur.com/buying-a-franchise/kfc-went-from-seven-straight-losing-quarters-to-three-straight-winning-ones",
+   "find": [
+    "second chances"
+   ]
+  },
+  {
+   "name": "bw-acsi",
+   "url": "https://www.businesswire.com/news/home/20260616077149/en/",
+   "find": [
+    "KFC"
+   ]
+  },
+  {
+   "name": "wcax-berlin",
+   "url": "https://www.wcax.com/2026/04/09/kfc-closes-berlin-ending-decades-long-run/",
+   "find": [
+    "declining business",
+    "Heritage Festival"
+   ]
+  },
+  {
+   "name": "kfc-global",
+   "url": "https://global.kfc.com/press-releases/kfc-launches-its-next-chapter-globally-complete-with-new-menu-innovation-modern-restaurant-design-and-fresh-branding",
+   "find": [
+    "tenders"
+   ]
+  },
+  {
+   "name": "benz-q3",
+   "url": "https://www.benzinga.com/node/62812957",
+   "find": [
+    "878"
+   ]
+  },
+  {
+   "name": "complex-161",
+   "url": "https://www.complex.com/life/a/bernadette-giacomazzo/kfc-shuttered-200-restaurants",
+   "find": [
+    "161"
+   ]
+  },
+  {
+   "name": "abc7-tasty",
+   "url": "https://abc7chicago.com/post/kfc-store-closures-list-franchisee-files-bankruptcy/20055466/",
+   "find": [
+    "Tasty Chick"
+   ]
+  },
+  {
+   "name": "yum-units-2025",
+   "url": "https://s2.q4cdn.com/890585342/files/doc_financials/2025/q4/Q4-2025-Unit-Count-Cause-of-Change-YTD_Final-01-29-26.pdf",
+   "page": 1,
+   "find": [
+    "161"
+   ]
+  }
+ ]
+}
