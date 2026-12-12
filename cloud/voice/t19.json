@@ -1,0 +1,40 @@
+{
+ "episode": "t19",
+ "lang": "en",
+ "words_out": "src/videos/t19-kfc-words.json",
+ "audio_out": "public/audio/t19-voiceover.mp3",
+ "pause_sec": 1.2,
+ "note": "Format A KFC. part1: mystery+today | part2: history+seed | part3: why hard | part4: reversal+consequences+Barre | part5: report+Tasty Chick'n | part6: comeback+answer+finish. Raw wpm [179, 174, 164, 162, 159, 167] -> tempo (floor 0.86). eleven_v4 Haven Sands, 7533 credits.",
+ "parts": [
+  {
+   "part": 1,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/oDiX7hMEPiWS4ftxFIE5/JgYKzFVX4xYC8IRImigc/content.mp3?Expires=1797087600&KeyName=assets-cdn-key-1&Signature=az-t5ewN4vuDd-UyM90TzyKNxDY=",
+   "tempo": 0.86
+  },
+  {
+   "part": 2,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/BVLQK2Od6J8KU1suat1W/VfTnTHzl40XO9J74GAOK/content.mp3?Expires=1797087600&KeyName=assets-cdn-key-1&Signature=D5Fg_1wrmP6pjcbm_3UJqJbTfvI=",
+   "tempo": 0.863
+  },
+  {
+   "part": 3,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/nuIoVchFEBil4bFENf3X/e5KtnYCMu0wE5mqRDsIi/content.mp3?Expires=1797087600&KeyName=assets-cdn-key-1&Signature=ue-zUkAgFcZUnu0eIzEnyODih6o=",
+   "tempo": 0.914
+  },
+  {
+   "part": 4,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/v9aPgVNfT9g5acmtPDUl/OUG4mcMhsQKDv96MI2Fg/content.mp3?Expires=1797087600&KeyName=assets-cdn-key-1&Signature=sfziXBfPaRpElTjz6FY9z8ASRKs=",
+   "tempo": 0.928
+  },
+  {
+   "part": 5,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/xyCXZhPqMHTZnLtyDB5w/3IOVrkjiD1GGR564uT9S/content.mp3?Expires=1797087600&KeyName=assets-cdn-key-1&Signature=a34HBFqVXoD8aqyt5z75Suebi5g=",
+   "tempo": 0.944
+  },
+  {
+   "part": 6,
+   "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/EWflC8Q8hEyrZVQ1ddQ5/nrA6hBeFN8Qr09sWl3lq/content.mp3?Expires=1797087600&KeyName=assets-cdn-key-1&Signature=Xy6E3PU2fdyi2pcBM24GRiA_6xQ=",
+   "tempo": 0.897
+  }
+ ]
+}
