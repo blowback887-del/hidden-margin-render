@@ -19,6 +19,9 @@ for p in cfg["parts"]:
     wav = f"work/p{p['part']}.wav"
     # trim leading/trailing silence of each take so pauses are exactly pause_sec
     # optional per-part "tempo" (e.g. 0.9): slows speech without changing pitch (atempo)
+    # Narration speed (Pavel, 12.12.2026: "a little slower"): aim for ~145 wpm after tempo
+    # (T17-T19 were ~150). tempo = 145 / raw wpm of the part, floor 0.83 (was 0.86).
+    # Haven Sands on eleven_v4 reads 159-181 wpm raw, so tempo ~0.83-0.91.
     tempo = f",atempo={p['tempo']}" if p.get("tempo") else ""
     run(["ffmpeg", "-y", "-i", raw, "-af",
          "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,"
