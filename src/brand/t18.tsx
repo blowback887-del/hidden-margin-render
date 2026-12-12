@@ -23,7 +23,7 @@ type LClip = { f: string; at?: number; from?: number; len?: number };
 
 /** Живые куски подряд (файлы public/broll/t18live/<f>.mp4, уже обрезаны и 1920×1080). at — секунда смены от начала сцены
  *  (по умолчанию — равные доли dur). Звук выключен; лёгкий наезд; подпись источника справа вверху. */
-export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcAt?: number }> = ({ clips, dur, src, srcAt = 0.3 }) => {
+export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcAt?: number; dir?: string }> = ({ clips, dur, src, srcAt = 0.3, dir = "t18live" }) => {
   const { t, p } = useT();
   const n = clips.length;
   const starts = clips.map((c, i) => (c.at !== undefined ? c.at : (dur * i) / n));
@@ -42,7 +42,7 @@ export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcA
               const r = Math.max(0.6, Math.min(1, L / Math.max(0.1, b - a)));
               return (
                 <Loop durationInFrames={Math.max(1, Math.floor((L / r) * 30) - 1)}>
-                  <OffthreadVideo src={staticFile(`broll/t18live/${c.f}.mp4`)} startFrom={Math.round((c.from ?? 0) * 30)} playbackRate={r} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z) }} />
+                  <OffthreadVideo src={staticFile(`broll/${dir}/${c.f}.mp4`)} startFrom={Math.round((c.from ?? 0) * 30)} playbackRate={r} muted style={{ width: "100%", height: "100%", objectFit: "cover", scale: String(z) }} />
                 </Loop>
               );
             })()}
