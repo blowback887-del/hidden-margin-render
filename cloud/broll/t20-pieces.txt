@@ -1,0 +1,68 @@
+# name src from dur crop [a]   (src = raw/t20/t20-<src>.mp4 on branch raw-t20; crop: 0.8 = top 80% kept; 0.9c = centered; a = keep sound, loudnorm -16 LUFS)
+# New Jersey, closed On the Border (blogger WallieB26) — no more than 5 pieces in the video
+nj-ext otb-empty-nj 66 3.5 0.9c
+nj-notice otb-empty-nj 85 4 0.9c
+nj-bar otb-empty-nj 132 4 0.9c
+nj-hall otb-empty-nj 182 4 0.9c
+nj-hall2 otb-empty-nj 211 4 0.9c
+# WOOD TV8, On the Border closing, June 2026
+oc-bldg otb-closing 6 5 0.72
+oc-front otb-closing 12 5 0.72
+oc-sign otb-closing 18 5 0.72
+oc-lot otb-closing 24 3 0.72
+# Atlanta News First, On the Border Georgia, March 2025
+og-sign otb-georgia 6 3 0.78
+og-bldg otb-georgia 9 3 0.78
+og-close otb-georgia 21 5 0.78
+# WFAA, Red Lobster, Aug 2024
+rl-bldg redlobster-23 0.5 4.5 0.9c
+rl-lot redlobster-23 6 5 0.9c
+rl-sign redlobster-23 12 5 0.9c
+rl-logo redlobster-23 18 5 0.9c
+rl-bldg2 redlobster-23 25 5 0.9c
+# ABC News, Red Lobster, May 2024
+rc-sign redlobster-close 6 3 0.76
+rc-notice redlobster-close 9 4 0.76
+rc-map redlobster-close 36 5 0.76
+rc-ext redlobster-close 44 5 0.76
+rc-ext2 redlobster-close 50 5 0.76
+rc-shrimp redlobster-close 63 3 0.76
+# WTOL11, Denny's (other bankruptcy, 2023) — background only, no names
+dw-bldg dennys-worker 40 4 0.8
+dw-bldg2 dennys-worker 55 4 0.8
+dw-chain dennys-worker 65 4 0.8
+dw-lock dennys-worker 80 3 0.8
+# Yahoo Finance, Hooters, Apr 2025 — restaurant shots only
+ho-bar hooters-bankrupt 158 5 0.72
+ho-logo hooters-bankrupt 165.7 2.5 0.72
+# TODAY, McDonald's $3 menu, Mar 12 2026
+m3-food mcd-3dollar 0.5 4 0.85
+m3-wsj mcd-3dollar 12 5 0.85
+m3-sign mcd-3dollar 35 4 0.85
+m3-card mcd-3dollar 40 5 0.85
+m3-bls mcd-3dollar 56 6 0.85
+m3-aerial mcd-3dollar 80 5 0.85
+# TODAY, McDonald's sales dip, July 2024
+md-counter mcd-sales-dip 0.5 4 0.85
+md-grill mcd-sales-dip 9 3 0.85
+md-kitchen mcd-sales-dip 14 3 0.85
+md-door mcd-sales-dip 34 3 0.85
+md-deal mcd-sales-dip 55 5 0.85
+# Chili's ads (no music)
+c3-chips chilis-3forme 2 3 0.9c
+c3-burger chilis-3forme 6 4 0.9c
+c3-price chilis-3forme 10.5 4 0.9c
+ca-crispy chilis-ad-2026 2 3 0.9c
+ca-chips chilis-ad-2026 5.5 3 0.9c
+ca-chicken chilis-ad-2026 11 3 0.9c
+ca-price chilis-ad-2026 20 3 0.9c
+ca-3forme chilis-ad-2026 26 3.5 0.9c
+# News 5 Cleveland, Proof Public House, Dec 10 2026
+mf-int mattfish 13 4 0.8
+mf-int2 mattfish 20 4 0.8
+mf-int3 mattfish 28 4 0.8
+mf-menu mattfish 39 3.5 0.8
+mf-ext mattfish 103 3 0.8
+mf-hall mattfish 107 5 0.8
+mf-door mattfish 131 3 0.8
+mf-quote mattfish 85.95 3.95 0.8 a

@@ -1,0 +1,204 @@
+{
+ "out": "public/broll/t20ev",
+ "sheet": "public/research/t20-evidence-sheet.jpg",
+ "evidence_out": "public/evidence/t20",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "fox5-gallup",
+   "url": "https://www.fox5atlanta.com/news/americans-ditching-longtime-tradition-restaurant-dining-hits-record-low.amp",
+   "find": [
+    "39%",
+    "Gallup"
+   ]
+  },
+  {
+   "name": "fox-dining",
+   "url": "https://www.foxnews.com/food-drink/americans-abandoning-decades-old-weekly-dining-tradition-new-poll-finds",
+   "find": [
+    "fewer people coming in",
+    "remember your restaurant"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "vin-21",
+   "url": "https://www.vinetur.com/en/20261114111060/restaurant-chains-have-lost-21-of-comparable-traffic-since-2018.html",
+   "find": [
+    "21%"
+   ]
+  },
+  {
+   "name": "vin-bb",
+   "url": "https://www.vinetur.com/en/20261204112635/us-restaurant-visits-fell-19-through-early-november-black-box-intelligence-found.html",
+   "find": [
+    "Black Box"
+   ]
+  },
+  {
+   "name": "aol-ellen",
+   "url": "https://www.aol.com/articles/food-prices-too-high-stomach-170552913.html",
+   "find": [
+    "apron",
+    "942"
+   ]
+  },
+  {
+   "name": "aol-hoobler",
+   "url": "https://www.aol.com/articles/eating-getting-more-expensive-americans-130047734.html",
+   "find": [
+    "Hoobler",
+    "62"
+   ]
+  },
+  {
+   "name": "tt-costco",
+   "url": "https://www.tastingtable.com/2198157/costco-rotisserie-chicken-raised-price-recession/",
+   "find": [
+    "4.99",
+    "5.99"
+   ]
+  },
+  {
+   "name": "nrn-eym",
+   "url": "https://www.nrn.com/family-dining/a-30-unit-denny-s-operator-files-for-bankruptcy",
+   "find": [
+    "EYM Diner",
+    "viable restaurants",
+    "Internal Revenue Service"
+   ]
+  },
+  {
+   "name": "aol-fisher",
+   "url": "https://www.aol.com/news/dennys-shutting-down-restaurants-around-192938338.html",
+   "find": [
+    "lack of sales"
+   ]
+  },
+  {
+   "name": "fox-rl",
+   "url": "https://www.foxnews.com/food-drink/longest-running-red-lobster-location-america-closing-56-years.print",
+   "find": [
+    "We hate to see it shut",
+    "56"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "takeout-rl",
+   "url": "https://www.thetakeout.com/2254249/iconic-seafood-chain-red-lobster-closures-2026/",
+   "find": [
+    "36"
+   ]
+  },
+  {
+   "name": "aol-tgi",
+   "url": "https://www.aol.com/articles/tgi-fridays-closure-40-years-110000234.html",
+   "find": [
+    "85"
+   ]
+  },
+  {
+   "name": "wood-otb",
+   "url": "https://www.woodtv.com/news/on-the-border-mexican-grill-abruptly-closing-all-locations-restaurant-employees-say/amp/",
+   "find": [
+    "super disappointed",
+    "unemployed"
+   ]
+  },
+  {
+   "name": "fox9-hooters",
+   "url": "https://www.fox9.com/news/hooters-moa-closing-its-doors-after-33-years",
+   "find": [
+    "33 years"
+   ]
+  },
+  {
+   "name": "fox-hooters",
+   "url": "https://www.foxnews.com/food-drink/hooters-restaurants-keep-closing-even-ceo-says-theres-more-story.print",
+   "find": [
+    "brand strength"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "fsr-thanks",
+   "url": "https://www.fsrmagazine.com/industry-news/popmenu-survey-more-consumers-turn-to-restaurants-for-thanksgiving-as-costs-drive-cutbacks/",
+   "find": [
+    "47%",
+    "selective"
+   ]
+  },
+  {
+   "name": "kptv-mcd",
+   "url": "https://www.kptv.com/2026/11/04/mcdonalds-us-sales-fall-more-customers-struggle-with-high-cost-living/?outputType=amp",
+   "find": [
+    "0.2%",
+    "value proposition"
+   ]
+  },
+  {
+   "name": "fortune-cfo",
+   "url": "https://fortune.com/2026/05/07/american-consumer-fast-food-earnings-economy-taco-bell-mcdonalds-papa-johns/",
+   "find": [
+    "absolutely still declining"
+   ]
+  },
+  {
+   "name": "fox-mcdouble",
+   "url": "https://www.foxnews.com/food-drink/mcdonalds-2-50-mcdouble-sparks-backlash-americans-say-fast-food-no-longer-cheap.print",
+   "find": [
+    "99 cents"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "nrn-tgi3",
+   "url": "https://www.nrn.com/casual-dining/tgi-fridays-joins-the-meal-deal-trend-with-a-new-3-for-all-bundle",
+   "find": [
+    "3 For All"
+   ]
+  },
+  {
+   "name": "brinker",
+   "url": "https://investors.brinker.com/news/news-details/2026/Chilis-10-99-3-For-Me-Menu-Goes-After-Fast-Foods-So-Called-Value-Meals-Once-Again-with-the-Big-Crispy-Chicken-Sandwich/default.aspx",
+   "find": [
+    "rivals and often beats"
+   ]
+  },
+  {
+   "name": "nrn-chilis",
+   "url": "https://www.nrn.com/casual-dining/brinker-s-2027-off-to-a-strong-start-as-chili-s-compounds-year-over-year-sales-growth",
+   "find": [
+    "22"
+   ]
+  },
+  {
+   "name": "news5-fish",
+   "url": "https://www.news5cleveland.com/news/local-news/cleveland-metro/theres-no-money-cleveland-restaurant-shuts-down-after-just-6-months",
+   "find": [
+    "no money to pay the bills",
+    "Proof Public House"
+   ]
+  },
+  {
+   "name": "aol-nra",
+   "url": "https://www.aol.com/articles/why-dining-no-longer-feels-120100461.html",
+   "find": [
+    "35%"
+   ]
+  }
+ ]
+}
