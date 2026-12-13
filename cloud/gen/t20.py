@@ -337,7 +337,7 @@ S_("Then combo meals, fifteen percent off", live("md-door", srcl=T24, fb=K("big-
 S_("This spring, a menu of ten items", live("m3-wsj", srcl=T26 + " · WSJ", fb=K("big-menu-board")), over=plate("10 ITEMS · $3 OR LESS", "@{ten items}", y=900, size=48)),
 S_("And now they're testing cheap bundles", live("m3-food", srcl=T26, fb=K("s-mcd-night")), sfx=[('ep06-kaching:0.25', '@{three fifty}')],
    over=plate("TEST: McCHICKEN + SMALL FRIES · $3.50", "@{Like a McChicken}", size=44)),
-S_("But here's the catch", live("m3-aerial", ("m3-bls", "@{By August}"), srcl=T26, fb=K("dt-night-mcd")), sfx=[('ep06-scratch:0.3', '@{six in ten}')],
+S_("But here's the catch", live("m3-aerial", ("md-grill", "@{By August}"), ("md-counter", 5.1), srcl=T26 + " · " + T24, fb=K("dt-night-mcd")), sfx=[('ep06-scratch:0.3', '@{six in ten}')],
    over=plate("THE CATCH", "0.1", out="@{By August}") + plate("BY AUGUST: ≈ 6 IN 10 OFFERED THE $3 MENU", "@{By August}", size=40)),
 S_("So thousands of franchise owners", live("md-patty", srcl=T24, fb=K("dt-night-mcd")), over=plate("OWNERS BUILT THEIR OWN CHEAP BUNDLES", "0.2", size=42)),
 S_("And then sales turned positive again", live("md-drive", ("md-sign24", 3.6), srcl=T24, fb=K("s-mcd-night")), sfx=[('ep06-pop:0.25', '@{September and October}')],

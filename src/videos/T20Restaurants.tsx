@@ -410,7 +410,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={6.66} src="TODAY · MARCH 2026" clips={[{ f: "m3-food", len: 4.0 }]} /><Center x={960} y={150}><In at={2.58} from="fade"><Plate6 at={2.58}><Label6 at={2.58-0.5} size={44} color={C6.accent}>TEST: McCHICKEN + SMALL FRIES · $3.50</Label6></Plate6></In></Center>
 </>) },
   { from: 826.55, to: 834.77, back: null, el: (<>
-<LiveSeq dir="t20live" dur={8.22} src="TODAY · MARCH 2026" clips={[{ f: "m3-aerial", len: 2.3 }, { f: "m3-bls", len: 6.0, at: 2.18 }]} /><Center x={960} y={150}><In at={0.1} out={2.18} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={42} color={C6.accent}>THE CATCH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.18} from="fade"><Plate6 at={2.18}><Label6 at={2.18-0.5} size={40} color={C6.accent}>BY AUGUST: ≈ 6 IN 10 OFFERED THE $3 MENU</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={8.22} src="TODAY · MARCH 2026 · TODAY · JULY 2024" clips={[{ f: "m3-aerial", len: 2.3 }, { f: "md-grill", len: 3.0, at: 2.18 }, { f: "md-counter", len: 4.0, at: 5.1 }]} /><Center x={960} y={150}><In at={0.1} out={2.18} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={42} color={C6.accent}>THE CATCH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.18} from="fade"><Plate6 at={2.18}><Label6 at={2.18-0.5} size={40} color={C6.accent}>BY AUGUST: ≈ 6 IN 10 OFFERED THE $3 MENU</Label6></Plate6></In></Center>
 </>) },
   { from: 834.77, to: 839.13, back: null, el: (<>
 <LiveSeq dir="t20live" dur={4.36} src="TODAY · JULY 2024" clips={[{ f: "md-patty", len: 3.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={42} color={C6.accent}>OWNERS BUILT THEIR OWN CHEAP BUNDLES</Label6></Plate6></In></Center>
