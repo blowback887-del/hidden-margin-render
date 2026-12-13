@@ -1,0 +1,39 @@
+name: Transcribe clips
+
+# Расшифровка живых кусков с таймкодами слов (faster-whisper), результат — в лог запуска.
+# Пример: ref=raw-t20, files="raw/t20/t20-mattfish.mp4 raw/t20/t20-otb-closing.mp4"
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref: {description: "Branch with the clips", required: true, default: "main"}
+      files: {description: "Space-separated paths", required: true}
+
+run-name: "Transcribe ${{ inputs.files }}"
+
+permissions:
+  contents: read
+
+jobs:
+  tr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: "${{ inputs.ref }}"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q faster-whisper==1.1.1
+      - env: {FILES: "${{ inputs.files }}"}
+        run: |
+          cat > /tmp/tr.py <<'PY'
+          import os, subprocess, numpy as np
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small.en", device="cpu", compute_type="int8")
+          for f in os.environ["FILES"].split():
+              a = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+              segs, _ = m.transcribe(np.frombuffer(a, np.float32), word_timestamps=True)
+              print("=====", f, flush=True)
+              for s in segs:
+                  print(f"{s.start:7.2f}-{s.end:7.2f} {s.text}")
+                  print("   W " + " ".join(f"{w.word.strip()}@{w.start:.2f}" for w in s.words), flush=True)
+          PY
+          python3 /tmp/tr.py
