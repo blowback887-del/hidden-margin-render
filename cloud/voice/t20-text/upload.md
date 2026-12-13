@@ -58,7 +58,7 @@ National Restaurant Association, menu prices: https://restaurant.org/research-an
 Also cited: McKinsey consumer survey (Aug 2025), Kantar, Revenue Management Solutions, The Wall Street Journal (Red Lobster CEO).
 
 Footage
-News reports: News 5 Cleveland, WOOD TV8, Atlanta News First, WFAA, ABC News, WTOL11, Yahoo Finance, TODAY (NBC). On the Border, New Jersey: YouTube channel WallieB26. Chili's TV ads (Brinker International). Short excerpts used for commentary and news reporting.
+News reports: CBS Evening News, News 5 Cleveland, WOOD TV8, THV11, FOX59, Atlanta News First, WFAA, ABC News, CBS Philadelphia, 9NEWS, KMOV, WTOL11, CBS 8 San Diego, KIFI Local News 8, Yahoo Finance, TODAY (NBC). On the Border, New Jersey: YouTube channel WallieB26. Chili's TV ads (Brinker International). Short excerpts used for commentary and news reporting.
 Stock footage: Coverr, Pexels. Some shots are illustrative and are labeled on screen.
 
 ## Теги
