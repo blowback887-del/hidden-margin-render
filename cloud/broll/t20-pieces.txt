@@ -44,7 +44,7 @@ m3-bls mcd-3dollar 56 6 0.85
 m3-aerial mcd-3dollar 80 2.3 0.85
 # TODAY, McDonald's sales dip, July 2024
 md-counter mcd-sales-dip 0.5 4 0.85
-md-grill mcd-sales-dip 9 3 0.85
+md-grill mcd-sales-dip 10 3 0.85
 md-kitchen mcd-sales-dip 14 3 0.85
 md-door mcd-sales-dip 34 3 0.85
 md-deal mcd-sales-dip 57.6 2.6 0.82
