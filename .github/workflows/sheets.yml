@@ -1,0 +1,108 @@
+name: Frame sheets
+
+# Листы кадров для проверки монтажа до рендера: кадр каждые N кадров (60 = 2 с), листы 6×5 с тайм-кодом.
+# Готовое — ветки sheets/<comp>/<i> (jpg-листы), в main ничего не пишется.
+
+on:
+  workflow_dispatch:
+    inputs:
+      entry:
+        description: "Entry file (e.g. src/t20-entry.tsx)"
+        required: true
+      composition:
+        description: "Composition id"
+        required: true
+      every:
+        description: "Every Nth frame"
+        required: false
+        default: "60"
+      parts:
+        description: "Parallel parts"
+        required: false
+        default: "4"
+      ranges:
+        description: "Optional: frame ranges a-b,c-d (only these, one part each)"
+        required: false
+        default: ""
+
+run-name: "Sheets ${{ inputs.composition }} ${{ inputs.ranges }}"
+
+permissions:
+  contents: write
+
+env:
+  COMP: ${{ inputs.composition }}
+  REPO_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - id: p
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          r="${{ inputs.ranges }}".strip(); n=int("${{ inputs.parts }}")
+          if r: m=[{"i":i,"r":x} for i,x in enumerate(r.split(","))]
+          else: m=[{"i":i,"r":f"part{i}of{n}"} for i in range(n)]
+          print("matrix="+json.dumps({"include":m}))
+          PY
+  sheet:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: pip install -q pillow
+      - name: Frames
+        run: |
+          R="${{ matrix.r }}"
+          node --input-type=module -e "
+          import { bundle } from '@remotion/bundler';
+          import { selectComposition } from '@remotion/renderer';
+          import path from 'node:path';
+          const u = await bundle({ entryPoint: path.resolve('${{ inputs.entry }}') });
+          const c = await selectComposition({ serveUrl: u, id: process.env.COMP });
+          console.log(c.durationInFrames);" > total.txt
+          T=$(tail -1 total.txt)
+          if [[ "$R" == part* ]]; then
+            i=${{ matrix.i }}; n=${{ inputs.parts }}; A=$(( T * i / n )); B=$(( T * (i+1) / n - 1 ))
+          else A=${R%-*}; B=${R#*-}; fi
+          rm -rf frames; mkdir frames
+          node cloud/sheet.mjs "${{ inputs.entry }}" "$COMP" frames "${{ inputs.every }}" $A $B
+      - name: Sheets
+        run: |
+          python3 - <<'PY'
+          import os, glob, re
+          from PIL import Image, ImageDraw
+          fs = sorted(glob.glob("frames/*.jpeg") + glob.glob("frames/*.jpg"))
+          os.makedirs("out", exist_ok=True)
+          W, H, C, Rr = 384, 216, 6, 5
+          for k in range(0, len(fs), C * Rr):
+              sh = Image.new("RGB", (W * C, (H + 18) * Rr), "white")
+              for j, f in enumerate(fs[k:k + C * Rr]):
+                  fr = int(re.findall(r"(\d+)", os.path.basename(f))[-1])
+                  im = Image.open(f).convert("RGB").resize((W, H))
+                  x, y = (j % C) * W, (j // C) * (H + 18)
+                  sh.paste(im, (x, y))
+                  s = fr / 30; ImageDraw.Draw(sh).text((x + 4, y + H + 3), f"{int(s//60)}:{s%60:05.2f}  f{fr}", fill="black")
+              t0 = int(re.findall(r"(\d+)", os.path.basename(fs[k]))[-1]) // 30
+              sh.save(f"out/sheet-{t0:05d}.jpg", quality=72)
+          print(len(fs), "frames")
+          PY
+      - name: Push
+        run: |
+          cd out
+          git init -q && git checkout -q -b "sheets/$COMP/${{ matrix.i }}"
+          git config user.name "sheet-bot" && git config user.email "sheet-bot@users.noreply.github.com"
+          git add . && git commit -qm "sheets ${{ matrix.r }}"
+          git push -f "$REPO_URL" "sheets/$COMP/${{ matrix.i }}"
