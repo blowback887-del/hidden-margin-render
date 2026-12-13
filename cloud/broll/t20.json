@@ -1,0 +1,215 @@
+{
+ "out": "public/broll/t20",
+ "sheet": "public/research/t20-sheet.jpg",
+ "max_sec": 12,
+ "clips": [
+  {
+   "name": "01-family-cooking",
+   "url": "https://videos.pexels.com/video-files/8480206/8480206-uhd_2560_1440_25fps.mp4"
+  },
+  {
+   "name": "02-cooking-pan",
+   "url": "https://videos.pexels.com/video-files/854216/854216-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "03-mother-daughter-kitchen",
+   "url": "https://videos.pexels.com/video-files/5495326/5495326-uhd_2732_1440_25fps.mp4"
+  },
+  {
+   "name": "04-spaghetti-home",
+   "url": "https://videos.pexels.com/video-files/12691834/12691834-uhd_2560_1440_60fps.mp4"
+  },
+  {
+   "name": "05-table-setting",
+   "url": "https://videos.pexels.com/video-files/7426384/7426384-uhd_2560_1080_25fps.mp4"
+  },
+  {
+   "name": "06-family-dinner",
+   "url": "https://videos.pexels.com/video-files/6305041/6305041-uhd_2560_1440_25fps.mp4"
+  },
+  {
+   "name": "07-s-family-dinner",
+   "url": "https://videos.pexels.com/video-files/6305041/6305041-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "08-s-family-table",
+   "url": "https://videos.pexels.com/video-files/4298650/4298650-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "09-s-family-eating",
+   "url": "https://videos.pexels.com/video-files/8481274/8481274-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "10-s-kitchen-chicken",
+   "url": "https://videos.pexels.com/video-files/39443917/16798120_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "11-chicken-plate",
+   "url": "https://videos.pexels.com/video-files/34521396/14626228_1920_1080_60fps.mp4"
+  },
+  {
+   "name": "12-grocery-checkout",
+   "url": "https://videos.pexels.com/video-files/39221980/16690550_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "13-cart-aisle",
+   "url": "https://videos.pexels.com/video-files/29068393/12563855_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "14-s-woman-cart",
+   "url": "https://videos.pexels.com/video-files/5100067/5100067-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "15-empty-restaurant",
+   "url": "https://videos.pexels.com/video-files/7320541/7320541-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "16-empty-tables",
+   "url": "https://videos.pexels.com/video-files/12153352/12153352-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "17-empty-dining-warm",
+   "url": "https://videos.pexels.com/video-files/31877279/13578888_2560_1440_30fps.mp4"
+  },
+  {
+   "name": "18-empty-cafe-night",
+   "url": "https://videos.pexels.com/video-files/29562989/12725214_2560_1440_25fps.mp4"
+  },
+  {
+   "name": "19-empty-table-high",
+   "url": "https://videos.pexels.com/video-files/7426384/7426384-hd_2048_864_25fps.mp4"
+  },
+  {
+   "name": "20-drive-thru-night",
+   "url": "https://videos.pexels.com/video-files/34527267/14628731_2048_1080_24fps.mp4"
+  },
+  {
+   "name": "21-s-drive-thru-night",
+   "url": "https://videos.pexels.com/video-files/12753989/12753989-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "22-delivery-bag",
+   "url": "https://videos.pexels.com/video-files/4170498/4170498-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "23-s-delivery-unpack",
+   "url": "https://videos.pexels.com/video-files/6667343/6667343-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "24-couple-pizza-to-go",
+   "url": "https://videos.pexels.com/video-files/6604356/6604356-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "25-diner-night",
+   "url": "https://videos.pexels.com/video-files/36032432/15280589_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "26-s-diner-booth",
+   "url": "https://videos.pexels.com/video-files/6531897/6531897-hd_1366_720_25fps.mp4"
+  },
+  {
+   "name": "27-s-coffee-pot",
+   "url": "https://videos.pexels.com/video-files/5101693/5101693-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "28-s-pancakes-eat",
+   "url": "https://videos.pexels.com/video-files/7015405/7015405-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "29-s-check",
+   "url": "https://videos.pexels.com/video-files/6117602/6117602-hd_1366_720_25fps.mp4"
+  },
+  {
+   "name": "30-s-couple-bill",
+   "url": "https://videos.pexels.com/video-files/6963493/6963493-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "31-s-tip-window",
+   "url": "https://videos.pexels.com/video-files/5780176/5780176-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "32-s-tablet-pay",
+   "url": "https://videos.pexels.com/video-files/4872896/4872896-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "33-s-calc",
+   "url": "https://videos.pexels.com/video-files/6962695/6962695-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "34-calc-receipts",
+   "url": "https://videos.pexels.com/video-files/7710749/7710749-uhd_2732_1440_25fps.mp4"
+  },
+  {
+   "name": "35-dt-night-mcd",
+   "url": "https://videos.pexels.com/video-files/34527267/14628732_2730_1440_24fps.mp4"
+  },
+  {
+   "name": "36-s-mcd-night",
+   "url": "https://videos.pexels.com/video-files/34527267/14628730_1366_720_24fps.mp4"
+  },
+  {
+   "name": "37-s-closed-sign",
+   "url": "https://videos.pexels.com/video-files/5896118/5896118-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "38-closed-sign-flip",
+   "url": "https://videos.pexels.com/video-files/6229611/6229611-uhd_2560_1440_25fps.mp4"
+  },
+  {
+   "name": "39-big-menu-board",
+   "url": "https://videos.pexels.com/video-files/6103527/6103527-hd_1920_1080_30fps.mp4"
+  },
+  {
+   "name": "40-menu-glass",
+   "url": "https://videos.pexels.com/video-files/8428488/8428488-hd_2048_1080_25fps.mp4"
+  },
+  {
+   "name": "41-stacked-plates",
+   "url": "https://videos.pexels.com/video-files/9733000/9733000-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "42-waiter-couple",
+   "url": "https://videos.pexels.com/video-files/6816117/6816117-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "43-steak-plate",
+   "url": "https://videos.pexels.com/video-files/3209765/3209765-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "44-s-chart",
+   "url": "https://videos.pexels.com/video-files/38168755/16204629_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "45-waitress-closing",
+   "url": "https://videos.pexels.com/video-files/8441757/8441757-uhd_2732_1440_25fps.mp4"
+  },
+  {
+   "name": "46-s-elderly-booth",
+   "url": "https://videos.pexels.com/video-files/8870221/8870221-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "47-couple-menu",
+   "url": "https://videos.pexels.com/video-files/5101157/5101157-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "48-woman-receipt-shock",
+   "url": "https://videos.pexels.com/video-files/5981291/5981291-uhd_2732_1440_25fps.mp4"
+  },
+  {
+   "name": "49-s-apron-tired",
+   "url": "https://videos.pexels.com/video-files/6222196/6222196-hd_1920_1080_24fps.mp4"
+  },
+  {
+   "name": "50-s-couple-kitchen-bills",
+   "url": "https://videos.pexels.com/video-files/6963635/6963635-hd_1920_1080_25fps.mp4"
+  },
+  {
+   "name": "51-s-thanksgiving",
+   "url": "https://cdn.coverr.co/videos/coverr-thanksgiving-dinner-9881/1080p.mp4"
+  },
+  {
+   "name": "52-s-soup",
+   "url": "https://cdn.coverr.co/videos/coverr-boiling-vegetable-soup-6177/1080p.mp4"
+  }
+ ]
+}
