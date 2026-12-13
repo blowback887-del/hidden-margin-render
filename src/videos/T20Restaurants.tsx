@@ -23,7 +23,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={5.78} src="VIA YOUTUBE · WALLIEB26 · ON THE BORDER, NJ" clips={[{ f: "nj-hall", len: 4.0 }, { f: "nj-bar", len: 4.0, at: 4.26 }]} /><Center x={960} y={150}><In at={0.2} out={4.26} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.accent}>“I HATED COOKING. NOW I AM WEARING AN APRON.”</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.26} from="fade"><Plate6 at={4.26}><Label6 at={4.26} size={56} color={C6.accent}>“WHO AM I?”</Label6></Plate6></In></Center>
 </>) },
   { from: 5.78, to: 15.04, back: null, el: (<>
-<LiveSeq dir="t20live" dur={9.26} src="VIA YOUTUBE · WALLIEB26 · ON THE BORDER, NJ" clips={[{ f: "nj-hall2", len: 4.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.accent}>ELLEN HORNBERGER · 33 · NEW JERSEY</Label6></Plate6></In></Center><Center x={960} y={850}><In at={3.9} from="fade"><Plate6 at={3.9}><Label6 at={3.9} size={42} color={C6.accent}>≈ $1,000 A MONTH ON TAKEOUT</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={9.26} src="VIA YOUTUBE · WALLIEB26 · ON THE BORDER, NJ" clips={[{ f: "nj-hall2", len: 4.0 }, { f: "nj-ext", len: 3.5, at: 3.9 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.accent}>ELLEN HORNBERGER · 33 · NEW JERSEY</Label6></Plate6></In></Center><Center x={960} y={850}><In at={3.9} from="fade"><Plate6 at={3.9}><Label6 at={3.9} size={42} color={C6.accent}>≈ $1,000 A MONTH ON TAKEOUT</Label6></Plate6></In></Center>
 </>) },
   { from: 15.04, to: 17.2, back: null, el: (<>
 <LiveSeq dir="t20live" dur={2.16} src="VIA YOUTUBE · WALLIEB26 · ON THE BORDER, NJ" clips={[{ f: "nj-notice", len: 4.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>AND SHE ISN'T SORRY</Label6></Plate6></In></Center>
@@ -77,7 +77,7 @@ const BEATS: Beat[] = [
 </>) },
   { from: 105.28, to: 112.44, back: (<><Stock6 n={18} dur={7.16} dim={0} graphics={true} />
 <Stock6 n={27} from={4.74} dur={7.16} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={36} color={C6.accent}>TENESHIA MURRAY BUTLER · T'S BRUNCH BAR · ATLANTA</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={40} color={C6.accent}>T'S BRUNCH BAR · ATLANTA · FOX NEWS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 112.44, to: 114.84, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="It's just fewer people coming in." who="TENESHIA MURRAY BUTLER" src="FOX NEWS" w={1300} /></Center></Drift>
@@ -100,7 +100,8 @@ const BEATS: Beat[] = [
   { from: 149.34, to: 155.48, back: (<><Stock6 n={19} dur={6.14} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={3.34} from="fade"><Plate6 at={3.34}><Label6 at={3.34} size={40} color={C6.accent}>PAYING FOR THE EMPTY BOOTH NEXT TO THEM</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
-  { from: 155.48, to: 167.7, back: (<><Stock6 n={20} dur={12.22} dim={0} graphics={true} />
+  { from: 155.48, to: 167.7, back: (<><Stock6 n={24} dur={12.22} dim={0} graphics={true} />
+<Stock6 n={20} from={9.14} dur={12.22} dim={0} graphics={true} />
 <Stock6 n={23} from={11.0} dur={12.22} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={6.02} from="fade"><Plate6 at={6.02}><Label6 at={6.02} size={46} color={C6.accent}>FAST FOOD: ≈ 80% OF SALES · TO GO</Label6></Plate6></In></Center><Source6 at={0.3}>Black Box Intelligence via Vinetur · ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
@@ -136,8 +137,9 @@ const BEATS: Beat[] = [
   { from: 226.78, to: 231.08, back: (<><Stock6 n={12} dur={4.3} dim={0.4} graphics={true} /></>), el: (<>
 <Center y={480}><Words text="Ellen gave herself a raise." at={0.1} size={96} maxW={1500} hl={["raise"]} /></Center>
 </>) },
-  { from: 231.08, to: 240.71, back: null, el: (<>
-<LiveSeq dir="t20live" dur={9.63} src="TODAY · MARCH 2026 · BLS" clips={[{ f: "m3-bls", len: 6.0 }]} /><Center y={560}><BigNum at={7.92} size={220} color={C6.accent} label="RESTAURANT PRICES · SINCE NOV 2019">+40%</BigNum></Center><Source6 at={7.92}>U.S. Bureau of Labor Statistics CPI · our math</Source6>
+  { from: 231.08, to: 240.71, back: (<><Stock6 n={34} dur={9.63} dim={0} graphics={true} />
+<Stock6 n={12} from={4.9} dur={9.63} dim={0} graphics={true} /></>), el: (<>
+<Center y={560}><BigNum at={7.92} size={220} color={C6.accent} label="RESTAURANT PRICES · SINCE NOV 2019">+40%</BigNum></Center><Source6 at={7.92}>U.S. Bureau of Labor Statistics CPI · our math</Source6>
 </>) },
   { from: 240.71, to: 244.3, back: (<><Stock6 n={13} dur={3.59} dim={0.5} graphics={true} /></>), el: (<>
 <Center y={440}><BigNum at={2.05} size={220} color={C6.accent} label="GROCERIES · SAME PERIOD">+34%</BigNum></Center><Source6 at={2.05}>BLS CPI · our math · ILLUSTRATIVE FOOTAGE</Source6>
@@ -148,7 +150,7 @@ const BEATS: Beat[] = [
 </>) },
   { from: 252.3, to: 268.28, back: (<><Stock6 n={30} dur={15.98} dim={0} graphics={true} />
 <Stock6 n={7} from={8.26} dur={15.98} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={34} color={C6.accent}>JEFF HOOBLER · STEEP RAVINE BREWING · HIGHLAND PARK, ILL.</Label6></Plate6></In></Center>
+<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={38} color={C6.accent}>A BREWERY OWNER · OUTSIDE CHICAGO · FOX NEWS</Label6></Plate6></In></Center>
 </>) },
   { from: 268.28, to: 272.82, back: null, el: (<>
 <Drift><Center y={520}><TwoNums at={0.05} tone="bad" a={{ label: "FAMILY OF 4 · BEFORE COVID", value: "≈ $48" }} b={{ label: "TODAY", value: "≈ $62", at: 2.7 }} note="PLUS DRINKS, TAXES AND TIP" noteAt={0.6} /></Center><Source6 at={0.3}>Jeff Hoobler · Fox News</Source6></Drift>
@@ -158,7 +160,7 @@ const BEATS: Beat[] = [
 <Center x={960} y={150}><In at={0.1} out={3.88} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>PLUS DRINKS · TAXES · TIP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.88} from="fade"><Plate6 at={3.88}><Label6 at={3.88} size={40} color={C6.accent}>MOST MENUS AREN'T THIS HONEST</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 280.18, to: 283.06, back: (<><Stock6 n={9} dur={2.88} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.accent}>ANNIKA ANDRING · 33 · COLORADO</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={44} color={C6.accent}>COLORADO · USA TODAY</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 283.06, to: 289.62, back: null, el: (<>
 <Drift><Center y={520}><TwoNums at={0.05} tone="neutral" a={{ label: "AT HOME · PER PERSON", value: "≈ $10" }} b={{ label: "EATING OUT", value: "$20+", at: 4.94 }} /></Center><Source6 at={0.3}>Annika Andring · USA Today</Source6></Drift>
@@ -188,7 +190,7 @@ const BEATS: Beat[] = [
   { from: 328.52, to: 340.8, back: (<><Stock6 n={52} dur={12.28} dim={0} graphics={true} />
 <Stock6 n={34} from={4.6} dur={12.28} dim={0} graphics={true} />
 <Stock6 n={14} from={9.3} dur={12.28} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} out={4.6} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>ROBERT BELPASSO · 31 · NEW YORK CITY</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.6} from="fade"><Plate6 at={4.6}><Label6 at={4.6} size={44} color={C6.accent}>ONE $10–20 DISH → 4 OR 5 MEALS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+<Center x={960} y={150}><In at={0.2} out={4.6} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>NEW YORK CITY · USA TODAY</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.6} from="fade"><Plate6 at={4.6}><Label6 at={4.6} size={44} color={C6.accent}>ONE $10–20 DISH → 4 OR 5 MEALS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 340.8, to: 344.88, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="I don't overdo the budgeting or think too deeply about it." who="ROBERT BELPASSO" src="USA TODAY" w={1300} /></Center></Drift>
@@ -215,7 +217,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={11.44} src="WTOL11 · FILE" clips={[{ f: "dw-bldg2", len: 4.0 }, { f: "dw-bldg", len: 4.0, at: 6.56 }]} /><Center x={960} y={150}><In at={6.56} from="fade"><Plate6 at={6.56}><Label6 at={6.56} size={44} color={C6.accent}>THE DINER THAT WAS ALWAYS OPEN</Label6></Plate6></In></Center>
 </>) },
   { from: 394.56, to: 399.26, tag: [3, "Denny's", true], hard: true, back: null, el: (<>
-<LiveSeq dir="t20live" dur={4.7} src="WTOL11 · FILE" clips={[{ f: "dw-wide", len: 3.0 }, { f: "dw-front", len: 5.0, at: 2.6 }]} />
+<LiveSeq dir="t20live" dur={4.7} src="WTOL11 · FILE" clips={[{ f: "dw-front", len: 5.0 }]} />
 </>) },
   { from: 399.26, to: 404.46, back: (<><Stock6 n={27} dur={5.2} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={46} color={C6.accent}>2 A.M. · A BOOTH AND A COFFEE</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
@@ -227,14 +229,15 @@ const BEATS: Beat[] = [
   { from: 414.04, to: 423.18, back: null, el: (<>
 <Evidence src="evidence/t20/nrn-eym.png" size={[2880, 1400]} dur={9.14} frame="screen" marks={[{ x: 816, y: 595, w: 174, h: 48, at: 2.76 }]} zoom={0.8} source="NATION'S RESTAURANT NEWS · NOV 5, 2026" url="nrn.com" />
 </>) },
-  { from: 423.18, to: 439.18, back: null, el: (<>
-<LiveSeq dir="t20live" dur={16.0} src="WTOL11 · FILE" clips={[{ f: "dw-bldg", len: 4.0 }, { f: "dw-bldg2", len: 4.0, at: 8.82 }]} /><Center x={960} y={150}><In at={3.02} out={8.82} from="fade"><Plate6 at={3.02}><Label6 at={3.02} size={40} color={C6.accent}>FOUNDER: EX-PRESIDENT, McDONALD'S MEXICO</Label6></Plate6></In></Center><Center x={960} y={150}><In at={8.82} from="fade"><Plate6 at={8.82}><Label6 at={8.82} size={38} color={C6.accent}>SUED BY PIZZA HUT · BURGER KING · PANERA</Label6></Plate6></In></Center>
+  { from: 423.18, to: 439.18, back: (<><Stock6 n={44} dur={16.0} dim={0} graphics={true} />
+<Stock6 n={34} from={8.82} dur={16.0} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={150}><In at={3.02} out={8.82} from="fade"><Plate6 at={3.02}><Label6 at={3.02} size={40} color={C6.accent}>FOUNDER: EX-PRESIDENT, McDONALD'S MEXICO</Label6></Plate6></In></Center><Center x={960} y={150}><In at={8.82} from="fade"><Plate6 at={8.82}><Label6 at={8.82} size={38} color={C6.accent}>SUED BY PIZZA HUT · BURGER KING · PANERA</Label6></Plate6></In></Center>
 </>) },
   { from: 439.18, to: 453.96, back: null, el: (<>
-<LiveSeq dir="t20live" dur={14.78} src="WTOL11 · FILE" clips={[{ f: "dw-lock", len: 3.0 }]} /><Center x={960} y={150}><In at={8.06} out={10.14} from="fade"><Plate6 at={8.06}><Label6 at={8.06} size={56} color={C6.accent}>CREDITOR #1: THE IRS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={10.14} from="fade"><Plate6 at={10.14}><Label6 at={10.14} size={46} color={C6.accent}>≈ $3.5M · UNPAID PAYROLL TAXES</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={14.78} src="WTOL11 · FILE" clips={[{ f: "dw-lock", len: 3.0 }, { f: "dw-bldg2", len: 4.0, at: 10.14 }]} /><Center x={960} y={150}><In at={8.06} out={10.14} from="fade"><Plate6 at={8.06}><Label6 at={8.06} size={56} color={C6.accent}>CREDITOR #1: THE IRS</Label6></Plate6></In></Center><Center x={960} y={150}><In at={10.14} from="fade"><Plate6 at={10.14}><Label6 at={10.14} size={46} color={C6.accent}>≈ $3.5M · UNPAID PAYROLL TAXES</Label6></Plate6></In></Center>
 </>) },
   { from: 453.96, to: 459.26, back: null, el: (<>
-<LiveSeq dir="t20live" dur={5.3} src="WTOL11 · FILE" clips={[{ f: "dw-lock", len: 3.0 }]} /><Center x={960} y={150}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={42} color={C6.accent}>THE PANCAKES ARE THE LEAST OF IT</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={5.3} src="WTOL11 · FILE" clips={[{ f: "dw-chair", len: 3.0 }]} /><Center x={960} y={150}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={42} color={C6.accent}>THE PANCAKES ARE THE LEAST OF IT</Label6></Plate6></In></Center>
 </>) },
   { from: 459.26, to: 464.66, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="There are viable restaurants in this group." who="MARK BURGESS · DENNY'S" src="NATION'S RESTAURANT NEWS" w={1300} /></Center></Drift>
@@ -243,17 +246,17 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={3.2} src="WTOL11 · FILE" clips={[{ f: "dw-chain", len: 4.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={46} color={C6.accent}>TRANSLATION: SOME STILL WORK</Label6></Plate6></In></Center>
 </>) },
   { from: 467.86, to: 471.08, back: null, el: (<>
-<LiveSeq dir="t20live" dur={3.22} src="WTOL11 · FILE" clips={[{ f: "dw-door", len: 3.0 }]} /><Center y={440}><BigNum at={0.1} size={240} color={C6.accent} label="ALREADY CLOSED">8+</BigNum></Center>
+<LiveSeq dir="t20live" dur={3.22} src="WTOL11 · FILE" clips={[{ f: "dw-door", len: 2.2 }]} /><Center y={440}><BigNum at={0.1} size={240} color={C6.accent} label="ALREADY CLOSED">8+</BigNum></Center>
 </>) },
   { from: 471.08, to: 481.46, back: (<><Stock6 n={15} dur={10.38} dim={0} graphics={true} />
 <Stock6 n={37} from={7.96} dur={10.38} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={5.74} from="fade"><Plate6 at={5.74}><Label6 at={5.74} size={32} color={C6.accent}>ASHLEE FISHER · FORMER DENNY'S MANAGER · NORTH PLATTE, NEB.</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+<Center x={960} y={150}><In at={5.74} from="fade"><Plate6 at={5.74}><Label6 at={5.74} size={38} color={C6.accent}>A DENNY'S MANAGER · NORTH PLATTE, NEB.</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 481.46, to: 485.88, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="They said they decided to shut us down due to a lack of sales." who="ASHLEE FISHER" src="AOL" w={1300} /></Center></Drift>
 </>) },
   { from: 485.88, to: 491.88, back: null, el: (<>
-<LiveSeq dir="t20live" dur={6.0} src="WTOL11 · FILE" clips={[{ f: "dw-win", len: 3.0 }, { f: "dw-wall", len: 3.0, at: 3.0 }]} /><Center x={960} y={150}><In at={2.16} from="fade"><Plate6 at={2.16}><Label6 at={2.16} size={48} color={C6.accent}>= THE PEOPLE STOPPED COMING</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={6.0} src="WTOL11 · FILE" clips={[{ f: "dw-win", len: 2.5 }, { f: "dw-wall", len: 2.4, at: 3.0 }]} /><Center x={960} y={150}><In at={2.16} from="fade"><Plate6 at={2.16}><Label6 at={2.16} size={48} color={C6.accent}>= THE PEOPLE STOPPED COMING</Label6></Plate6></In></Center>
 </>) },
   { from: 491.88, to: 496.48, back: (<><Stock6 n={44} dur={4.6} dim={0.5} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={2.22} from="fade"><Plate6 at={2.22}><Label6 at={2.22} size={50} color={C6.accent}>DENNY'S · TAKEN PRIVATE · 2026</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
@@ -319,7 +322,7 @@ const BEATS: Beat[] = [
 <Center x={960} y={150}><In at={2.64} from="fade"><Plate6 at={2.64}><Label6 at={2.64} size={44} color={C6.accent}>THE SENTENCE TRANSLATES ITSELF</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 629.51, to: 636.31, tag: [5, "Why Nobody Misses It", true], hard: true, back: null, el: (<>
-<LiveSeq dir="t20live" dur={6.8} src="VIA YOUTUBE · WALLIEB26 · ON THE BORDER, NJ" clips={[{ f: "nj-ext", len: 3.5 }]} /><Center x={960} y={150}><In at={0.3} out={4.42} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={42} color={C6.accent}>WHERE DID EVERYBODY GO?</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.42} from="fade"><Plate6 at={4.42}><Label6 at={4.42} size={42} color={C6.accent}>WHY DOESN'T ANYBODY MISS IT?</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={6.8} src="ATLANTA NEWS FIRST · 2025 · FILE" clips={[{ f: "og-sign", len: 3.0 }]} /><Center x={960} y={150}><In at={0.3} out={4.42} from="fade"><Plate6 at={0.3}><Label6 at={0.3} size={42} color={C6.accent}>WHERE DID EVERYBODY GO?</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.42} from="fade"><Plate6 at={4.42}><Label6 at={4.42} size={42} color={C6.accent}>WHY DOESN'T ANYBODY MISS IT?</Label6></Plate6></In></Center>
 </>) },
   { from: 636.31, to: 641.93, back: (<><Stock6 n={1} dur={5.62} dim={0} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={1.5} out={1.8} from="fade"><Plate6 at={1.5}><Label6 at={1.5} size={60} color={C6.accent}>HOME</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.8} from="fade"><Plate6 at={1.8}><Label6 at={1.8} size={44} color={C6.accent}>THE SURPRISE: WHY THEY STAY</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
@@ -389,7 +392,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={1.82} src="TODAY · MARCH 2026" clips={[{ f: "m3-sign", len: 4.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={50} color={C6.accent}>WATCH THE DEALS</Label6></Plate6></In></Center>
 </>) },
   { from: 807.95, to: 812.43, back: null, el: (<>
-<LiveSeq dir="t20live" dur={4.48} src="TODAY · JULY 2024" clips={[{ f: "md-deal", len: 5.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={48} color={C6.accent}>JUNE 2024 · $5 MEAL DEAL</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={4.48} src="TODAY · JULY 2024" clips={[{ f: "md-deal", len: 2.6 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={48} color={C6.accent}>JUNE 2024 · $5 MEAL DEAL</Label6></Plate6></In></Center>
 </>) },
   { from: 812.43, to: 815.55, back: null, el: (<>
 <LiveSeq dir="t20live" dur={3.12} src="TODAY · JULY 2024" clips={[{ f: "md-door", len: 3.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={52} color={C6.accent}>COMBOS · 15% OFF</Label6></Plate6></In></Center>
@@ -413,7 +416,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={1.64} src="TODAY · JULY 2024" clips={[{ f: "md-nuggets", len: 3.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={50} color={C6.accent}>FUNNY HOW THAT WORKS</Label6></Plate6></In></Center>
 </>) },
   { from: 847.95, to: 854.07, back: null, el: (<>
-<LiveSeq dir="t20live" dur={6.12} src="TODAY · MARCH 2026" clips={[{ f: "m3-taco", len: 5.0 }]} /><Center x={960} y={150}><In at={2.36} from="fade"><Plate6 at={2.36}><Label6 at={2.36} size={46} color={C6.accent}>TACO BELL · 10 ITEMS · $3 OR LESS</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={6.12} src="TODAY · MARCH 2026" clips={[{ f: "m3-taco", len: 3.5 }]} /><Center x={960} y={150}><In at={2.36} from="fade"><Plate6 at={2.36}><Label6 at={2.36} size={46} color={C6.accent}>TACO BELL · 10 ITEMS · $3 OR LESS</Label6></Plate6></In></Center>
 </>) },
   { from: 854.07, to: 858.75, back: null, el: (<>
 <Evidence src="evidence/t20/nrn-tgi3.png" size={[2880, 1400]} dur={4.68} frame="screen" zoom={0.8} source="NATION'S RESTAURANT NEWS · 2026" url="nrn.com" />
@@ -425,7 +428,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t20live" dur={2.5} src="TODAY · MARCH 2026" clips={[{ f: "m3-wendy", len: 4.5 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={48} color={C6.accent}>NOW THEY MAKE THE OFFERS</Label6></Plate6></In></Center>
 </>) },
   { from: 866.97, to: 870.55, back: null, el: (<>
-<LiveSeq dir="t20live" dur={3.58} src="TODAY · JULY 2024" clips={[{ f: "md-5deal", len: 3.0 }]} /><Center y={760}><BigNum at={0.1} size={200} color={C6.accent} label="DEALS SINCE SUMMER 2024">4</BigNum></Center>
+<LiveSeq dir="t20live" dur={3.58} src="TODAY · JULY 2024" clips={[{ f: "md-5deal", len: 3.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={56} color={C6.accent}>4 DEALS SINCE SUMMER 2024</Label6></Plate6></In></Center>
 </>) },
   { from: 870.55, to: 876.31, back: null, el: (<>
 <LiveSeq dir="t20live" dur={5.76} src="TODAY · MARCH 2026" clips={[{ f: "m3-fries", len: 3.0 }]} /><Center x={960} y={820}><In at={4.3} from="fade"><Plate6 at={4.3}><Label6 at={4.3} size={44} color={C6.accent}>IT ISN'T LEADING · IT'S CHASING</Label6></Plate6></In></Center>
@@ -510,7 +513,7 @@ const BEATS: Beat[] = [
 <Center y={420}><Words text="A price is just a question." at={0.05} size={92} maxW={1500} hl={[]} /></Center><Center y={620}><In at={2.16} from="fade"><Words text="Millions of us finally answered it." at={2.16} size={80} hl={["answered"]} /></In></Center>
 </>) },
   { from: 1055.46, to: 1063.78, back: null, el: (<>
-<LiveSeq dir="t20live" dur={8.32} src="YAHOO FINANCE · 2025 · CHILI'S TV AD" clips={[{ f: "ho-bar", len: 5.0 }, { f: "ca-chips", len: 3.0, at: 3.5 }]} /><Center x={960} y={150}><In at={0.1} out={1.92} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>RESTAURANTS AREN'T DYING</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.92} out={3.5} from="fade"><Plate6 at={1.92}><Label6 at={1.92} size={42} color={C6.accent}>THE GOOD ONES ARE FULL</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.5} from="fade"><Plate6 at={3.5}><Label6 at={3.5} size={36} color={C6.accent}>A NIGHT OUT · A BOOTH · SOMEONE ELSE DOES THE DISHES</Label6></Plate6></In></Center>
+<LiveSeq dir="t20live" dur={8.32} src="CHILI'S TV AD" clips={[{ f: "ca-chicken", len: 3.0 }, { f: "ca-chips", len: 3.0, at: 3.5 }]} /><Center x={960} y={150}><In at={0.1} out={1.92} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>RESTAURANTS AREN'T DYING</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.92} out={3.5} from="fade"><Plate6 at={1.92}><Label6 at={1.92} size={42} color={C6.accent}>THE GOOD ONES ARE FULL</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.5} from="fade"><Plate6 at={3.5}><Label6 at={3.5} size={36} color={C6.accent}>A NIGHT OUT · A BOOTH · SOMEONE ELSE DOES THE DISHES</Label6></Plate6></In></Center>
 </>) },
   { from: 1063.78, to: 1071.1, back: (<><Stock6 n={51} dur={7.32} dim={0} graphics={true} />
 <Stock6 n={8} from={4.68} dur={7.32} dim={0} graphics={true} /></>), el: (<>

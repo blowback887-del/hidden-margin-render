@@ -47,7 +47,7 @@ md-counter mcd-sales-dip 0.5 4 0.85
 md-grill mcd-sales-dip 9 3 0.85
 md-kitchen mcd-sales-dip 14 3 0.85
 md-door mcd-sales-dip 34 3 0.85
-md-deal mcd-sales-dip 55 5 0.85
+md-deal mcd-sales-dip 57.6 2.6 0.82
 # Chili's ads (no music)
 c3-chips chilis-3forme 2 3 0.9c
 c3-burger chilis-3forme 6 4 0.9c
@@ -68,7 +68,7 @@ mf-door mattfish 131 3 0.8
 mf-quote mattfish 85.95 3.95 0.8 a
 # Round 3 (13.12): more live to cut stock share — TODAY clips (no sound), WTOL Denny's (background only, no names)
 m3-collage mcd-3dollar 88 3.5 0.82
-m3-taco mcd-3dollar 97 5 0.82
+m3-taco mcd-3dollar 98.5 3.5 0.82
 m3-wendy mcd-3dollar 103.2 4.5 0.82
 m3-fries mcd-3dollar 115 3 0.82
 md-5deal mcd-sales-dip 60.3 3 0.82
@@ -76,9 +76,9 @@ md-sign24 mcd-sales-dip 63.2 3 0.82
 md-nuggets mcd-sales-dip 78.2 3 0.82
 md-patty mcd-sales-dip 81 3 0.82
 md-drive mcd-sales-dip 105 3 0.82
-dw-wall dennys-worker 91 3 0.8
-dw-win dennys-worker 94 3 0.8
-dw-door dennys-worker 100 3 0.8
+dw-wall dennys-worker 92 2.4 0.8
+dw-win dennys-worker 93.5 2.5 0.8
+dw-door dennys-worker 102.3 2.2 0.8
 dw-chair dennys-worker 103 3 0.8
 dw-wide dennys-worker 115 3 0.8
 dw-front dennys-worker 124 5 0.8
