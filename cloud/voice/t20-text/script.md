@@ -1,27 +1,24 @@
 # T20 — Americans Stopped Eating Out. Now Restaurants Are PANICKING.
-Формат: широкий ролик, главы по сетям и сценам. Окраска: спокойное удовлетворение, сухие колкости (одна на 60–90 с). Большая петля: «куда делись люди и почему никто не скучает?» (открыта к 0:50, закрыта на 10:43, ~58 %). Средние петли: «момент, когда моргнул McDonald's» (анонс на ~0:55, раскрытие 12:28, ~68 %); «одна сеть наполняет залы, пока остальные пустеют» (анонс ~3:15, раскрытие 14:57). Талисман: курица-гриль на кухонном столе. Семечко: «еда отличная, а зал пустой».
-Длина: 2652 слова голоса, ~18:25 при 145 слов в минуту, 6 пауз. Тайминги в заголовках — расчётные.
-Живые люди: Matt Fish и Jessica Starr (0:00), Teneshia Murray Butler (~1:40), Ellen Hornberger, Jeff Hoobler, Annika Andring, Robert Belpasso (3:24–6:50), Ashlee Fisher (~8:00), Darren Burrus, Bryan McClain, Twany Nelson (~9:40), Brandy Rand (~11:40), анонимный покупатель онлайн (~13:30), руководители: Kempczinski, Hochman. Источники — research.md.
+Формат: широкий ролик, главы по сетям и сценам. Окраска: спокойное удовлетворение, сухие колкости (одна на 60–90 с). Большая петля: «куда делись люди и почему никто не скучает?» (открыта к 0:50, закрыта на 10:35, ~58 %). Средние петли: «момент, когда моргнул McDonald's» (анонс на ~0:50, раскрытие 12:20, ~67 %); «одна сеть наполняет залы, пока остальные пустеют» (анонс ~3:10, раскрытие 14:50). Талисман: курица-гриль на кухонном столе. Семечко: фартук Ellen (начало → кухня → разворот).
+Длина: 2650 слов голоса, ~18:22 при 145 слов в минуту, 6 пауз. Тайминги в заголовках — расчётные.
+Живые люди: Ellen Hornberger (0:00 и ~3:30), Teneshia Murray Butler (~1:40), Jeff Hoobler, Annika Andring, Robert Belpasso (3:19–6:42), Ashlee Fisher (~8:00), Darren Burrus, Bryan McClain, Twany Nelson (~9:40), Brandy Rand (~11:40), Matt Fish (~16:05, честный противовес), анонимный покупатель онлайн (~13:30), руководители: Kempczinski, Hochman. Источники — research.md.
 
-## ЗАГАДКА (0:00–1:03)
-[see: тёмный пустой зал бара; крупная цитата на экране: «There's no money. There's no money to pay the bills.» — Matt Fish, Proof Public House, Cleveland]
-"There's no money. There's no money to pay the bills."
-That's Matt Fish. He owns a restaurant in Cleveland called Proof Public House. This month, he told the local news it closes on December twenty-third.
-It opened six months ago.
-[see: его слова на экране: «The food is fantastic. The atmosphere is great. The staff could not be better.»]
-And here's the strange part. He says the food is fantastic. The atmosphere is great. The staff could not be better.
-Good food. Nice people. Empty room.
-[see: плашка: Jessica Starr, head chef]
-His head chef, Jessica Starr, took it hard. "I definitely think I went through the five stages of grief."
-Six months. Five stages.
-[see: пустые кабинки сетевого ресторана, вечер пятницы; крупно одна цифра: 1 из 5]
-And it isn't just Cleveland. Since 2018, the typical restaurant chain in America has lost about one visit in five. And yet the money it takes in per visit keeps going up.
-So where did everybody go? And why does nobody seem to miss it?
-[see: золотые арки в сумерках, потом ценник «$3.50»]
-Stick around. Because later, you'll see the moment the biggest burger chain in America blinked.
+## ЗАГАДКА (0:00–0:58)
+[see: кухня, фартук на крючке; плашка: Ellen Hornberger, 33, New Jersey]
+"I hated cooking. Now I am wearing an apron. Who am I?"
+That's Ellen Hornberger, from New Jersey. She used to spend nearly a thousand dollars a month on takeout. Then she just stopped.
+And she isn't sorry.
+[see: пустые кабинки сетевого ресторана, вечер пятницы; одна крупная цифра: 1 из 5]
+Millions of Americans did the same thing. Since 2018, the typical restaurant chain in America has lost about one visit in five.
+[see: золотые арки в сумерках, ценник «$3.50»]
+And the restaurants noticed. The biggest burger chain in America is now testing bundles like a chicken sandwich and small fries for three fifty.
+[see: судебный документ EYM Diner, Chapter 11]
+A company that ran thirty Denny's just went bankrupt. Wait till you see who it owes money to first.
+So where did everybody go? Why does nobody seem to miss it? And how did McDonald's end up chasing you with a three-fifty meal?
+Stick around. Because later, you'll see the exact moment it blinked.
 [PAUSE]
 
-## ПУСТОЙ ЗАЛ (1:03–3:24)
+## ПУСТОЙ ЗАЛ (0:58–3:19)
 [see: график Gallup, столбики 2019 / 2022 / 2026, одна крупная цифра: 39 %]
 Gallup asks Americans how often they eat at a restaurant.
 In 2019, more than half of us went at least once a week. This year, it's thirty-nine percent.
@@ -50,15 +47,14 @@ Not because they gave up on eating well.
 [see: тизер: красная вывеска Chili's, полный зал, лицо не видно]
 And keep this in mind. One big chain is filling its dining rooms while almost everyone else empties out. Stay for that one. It's not the one you'd guess.
 
-## КУХНЯ ПОБЕДИЛА (3:24–6:50)
+## КУХНЯ ПОБЕДИЛА (3:19–6:42)
 [see: кухня, фартук на крючке]
 So where did everybody go?
 A lot of them went somewhere you'd never expect a restaurant to lose to. Their own kitchen.
 [see: плашка: Ellen Hornberger, 33, New Jersey; цифра $942 в месяц]
-Ellen Hornberger lives in New Jersey. She told USA Today she used to spend nine hundred and forty-two dollars a month on takeout. That was about three quarters of her whole food budget.
+Remember Ellen, in New Jersey? Here's how she got there. She told USA Today she used to spend nine hundred and forty-two dollars a month on takeout. That was about three quarters of her whole food budget.
 "I used to just do what's easy, even if it was a little more expensive."
-Then she stopped. And she said something every restaurant owner should hear.
-"I hated cooking. Now I am wearing an apron. Who am I?"
+So one day she quit takeout. She started cooking, and she kept going.
 [PAUSE]
 Ellen, you're somebody who just gave herself a raise.
 [see: таблица цен правительства, сразу одна крупная цифра: +40 % в ресторане]
@@ -91,7 +87,7 @@ Hold on to that chicken. It comes back at the end.
 [see: вывеска Denny's ночью, неон мигает]
 But going home is only half the story. The other half is what happened to the places we left. And it starts at the diner that was always open.
 
-## DENNY'S (6:50–8:44)
+## DENNY'S (6:42–8:36)
 [see: Denny's в 2 часа ночи, одинокий посетитель за стойкой]
 For generations, Denny's was the place that never closed. Two in the morning, after the late shift, there was always a booth and a coffee.
 Truckers. Nurses. Kids after prom. Nobody went to Denny's for a special night. That was the point. It was just always there.
@@ -113,7 +109,7 @@ And Denny's itself was sold and taken off the stock market this year.
 Denny's is smaller now. But it's still standing.
 Some of the names you grew up with didn't get that far.
 
-## ИМЕНА, КОТОРЫХ БОЛЬШЕ НЕТ (8:44–10:43)
+## ИМЕНА, КОТОРЫХ БОЛЬШЕ НЕТ (8:36–10:35)
 [see: архивное фото Red Lobster в Таллахасси; потом закрытые двери]
 In May, the oldest Red Lobster in America closed its doors in Tallahassee, Florida. Fifty-six years.
 The acting manager told reporters, "We hate to see it shut."
@@ -138,8 +134,8 @@ Hooters went bankrupt in March of 2025. This year, the last Hooters in Jacksonvi
 And the CEO told Fox News, "These store closures are not an indication of brand strength."
 When a CEO has to say that out loud, the sentence translates itself.
 
-## РАЗВОРОТ: ПОЧЕМУ НИКТО НЕ СКУЧАЕТ (10:43–12:28)
-[see: снова пустой зал Proof Public House]
+## РАЗВОРОТ: ПОЧЕМУ НИКТО НЕ СКУЧАЕТ (10:35–12:20)
+[see: пустой зал сетевого ресторана, вечер]
 So, back to the question from the start. Where did everybody go? And why doesn't anybody miss it?
 We know where. Home. The surprise is why they're staying there.
 [see: опрос McKinsey, одна строка: больше половины — качество и порция]
@@ -160,7 +156,7 @@ The chains thought we couldn't live without them. Then we tried.
 [see: золотые арки, ночь]
 And the industry noticed. Remember the moment from the start? This is where the biggest burger chain in America blinks.
 
-## McDONALD'S МОРГНУЛ (12:28–14:57)
+## McDONALD'S МОРГНУЛ (12:20–14:50)
 [see: заголовок AP: McDonald's U.S. sales fall]
 In November, McDonald's reported its summer numbers. Sales at its established American restaurants slipped. Only by a fifth of a percent. But it was the first drop since early 2025.
 Across all of fast food, foot traffic fell about two and a half percent that summer.
@@ -193,7 +189,7 @@ Four different deals since the summer of 2024. When a company changes its offer 
 [see: красная вывеска Chili's]
 But one chain didn't have to panic at all. And it tells you exactly what Americans wanted the whole time.
 
-## ИСКЛЮЧЕНИЕ: CHILI'S (14:57–16:10)
+## ИСКЛЮЧЕНИЕ: CHILI'S (14:50–16:04)
 [see: Chili's, полный зал, вечер]
 It's Chili's.
 [see: тарелка 3 For Me, ценник $10.99]
@@ -207,14 +203,14 @@ People kept telling the CEO it couldn't last. It kept lasting.
 [see: плашка: Kevin Hochman, CEO, Chili's]
 Chili's CEO, Kevin Hochman, put it simply. "The weak get weaker and strong get stronger."
 In plain English: Americans never quit restaurants. They quit being overcharged. Give people a fair price and a booth, and they show up.
-To be fair, Chili's isn't a charity. It's a business that figured out we can count.
+Now, Chili's isn't a charity. It's a business that figured out we can count.
 
-## РАЗВЯЗКА (16:10–17:44)
-[see: снова Кливленд, Proof Public House, табличка с датой 23 декабря]
-Back to Cleveland. Matt Fish isn't a villain. He said himself, "The restaurant industry is tough these days."
-He was counting on one thing. "Bringing the people in from the suburbs is what this neighborhood needs."
-The suburbs stayed home.
-To be fair, the costs are real. The National Restaurant Association says food costs and labor costs at the average restaurant are each up about thirty-five percent in five years. Running a restaurant got harder.
+## РАЗВЯЗКА (16:04–17:44)
+[see: Кливленд, Proof Public House, табличка с датой 23 декабря; плашка: Matt Fish]
+To be fair, not every empty dining room is a greedy one. In Cleveland, Matt Fish opened a bar called Proof Public House six months ago. He says the food is fantastic. It closes on December twenty-third.
+"There's no money. There's no money to pay the bills."
+He was counting on people from the suburbs. The suburbs stayed home.
+And the costs are real. The National Restaurant Association says food costs and labor costs at the average restaurant are each up about thirty-five percent in five years. Running a restaurant got harder.
 [see: меню-борд, цены переписываются вверх; порция уменьшается]
 But the big chains had a choice. Some made the meal better and kept the price fair. Too many raised the price and let the plate shrink.
 And they figured we'd keep coming, out of habit.

@@ -1,0 +1,50 @@
+{
+  "episode": "t20",
+  "lang": "en",
+  "words_out": "src/videos/t20-restaurants-words.json",
+  "audio_out": "public/audio/t20-voiceover.mp3",
+  "pause_sec": 1.2,
+  "note": "T20 empty restaurants; Haven Sands eleven_v4; 8 parts split by [PAUSE]/size; tempo=145/raw wpm, floor 0.83",
+  "parts": [
+    {
+      "part": 1,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/dFOEht7A9FOnXkGdf3r9/N7qJiqBcO9BWtgZQcH91/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=xOcwQVskrZsjufPdKRzR7H-z8NM=",
+      "tempo": 0.857
+    },
+    {
+      "part": 2,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/PbmuEvlw8ZtqAPxvxe8c/11HcvEMO66OueD7yJ5cx/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=gA6EieJtx4tPPFqvl7d1quHTNlo=",
+      "tempo": 0.83
+    },
+    {
+      "part": 3,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/Wfd6BKkO3G5NRP4J3KUz/GORz5VFEuvX47UPQj4a3/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=jlccS33pAS9RUjaNHnAyJgXTsO4=",
+      "tempo": 0.835
+    },
+    {
+      "part": 4,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/rlpG05Q7sV1IRo8bNi8D/i0b74n6DmQcqOgL76nwO/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=DI4wTuksH_7pesFnBY8XXdx12C4=",
+      "tempo": 0.837
+    },
+    {
+      "part": 5,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/TE7PsxuMq1qk8Qz6BjgI/BtpypwwBwPTgrrchAdAQ/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=zQg03nIeuPbVMzVZgwwdwySoX3I=",
+      "tempo": 0.868
+    },
+    {
+      "part": 6,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/gij3A6G77RsUB573CAeH/XEYolLzBpkjZIfBcFGeG/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=1UG7gEnMJbW_Ae99xqxfFbQMuTQ=",
+      "tempo": 0.858
+    },
+    {
+      "part": 7,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/DR0ppnrW9aRLmcDZgJlm/3m5SJLQ7IORBdqbgrdwG/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=aR5HyPWu-YYIhG13qY7QYWjHy0g=",
+      "tempo": 0.83
+    },
+    {
+      "part": 8,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/Y0fVQkavEnqYWPxoGYkN/UzieQS8tLpqVTiUHInML/content.mp3?Expires=1797163200&KeyName=assets-cdn-key-1&Signature=E1LUErNN6Kj73UMpPXkhKDpgxRc=",
+      "tempo": 0.83
+    }
+  ]
+}
