@@ -65,18 +65,24 @@ INS = []
 for q in EP.get("inserts", []):
     i = find(q["before"])
     c = round((TOK[i - 1]["e"] + TOK[i]["s"]) / 2, 2) if i else 0.0
-    INS.append(dict(cut=c, dur=q["dur"]))
+    sk = 0.0
+    if q.get("skip"):  # T20: живой кусок ЗАМЕНЯЕТ слова рассказчика (фраза before выпадает из голоса)
+        j = i + len(tk(q["before"])) - 1
+        sk = round((TOK[j]["e"] + TOK[j + 1]["s"]) / 2, 2) - c
+    INS.append(dict(cut=c, dur=q["dur"], skip=sk))
 INS.sort(key=lambda x: x["cut"])
 shift = 0.0
 for q in INS:
-    q["at"] = round(q["cut"] + shift, 2); shift += q["dur"]
+    q["at"] = round(q["cut"] + shift, 2); shift += q["dur"] - q["skip"]
 def vshift(v):
-    return v + sum(q["dur"] for q in INS if v >= q["cut"])
+    for q in INS:
+        if q["skip"] and q["cut"] <= v < q["cut"] + q["skip"]: return q["at"] + (v - q["cut"]) * q["dur"] / q["skip"]
+    return v + sum(q["dur"] - q["skip"] for q in INS if v >= q["cut"] + q["skip"])
 for t in TOK: t["s"] = round(vshift(t["s"]), 2); t["e"] = round(vshift(t["e"]), 2)
 VSEG = []  # (voice_from, voice_to, video_from)
 prev = 0.0
 for q in INS:
-    VSEG.append((prev, q["cut"], round(vshift(prev), 2))); prev = q["cut"]
+    VSEG.append((prev, q["cut"], round(vshift(prev), 2))); prev = q["cut"] + q["skip"]
 VSEG.append((prev, None, round(vshift(prev), 2)))
 
 # ---------- build ----------
