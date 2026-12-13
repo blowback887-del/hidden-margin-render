@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.woodtv.com/news/on-the-border-mexican-grill-abruptly-closing-all-locations-restaurant-employees-say/amp/",
+ "host": "woodtv.com",
+ "frame": "screen",
+ "finds": {
+  "super disappointed": [
+   632,
+   604,
+   1472,
+   90
+  ],
+  "unemployed": [
+   932,
+   1068,
+   158,
+   34
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.foxnews.com/food-drink/longest-running-red-lobster-location-america-closing-56-years.print",
+ "host": "foxnews.com",
+ "frame": "screen",
+ "finds": {
+  "We hate to see it shut": [
+   498,
+   599,
+   270,
+   32
+  ]
+ }
+}

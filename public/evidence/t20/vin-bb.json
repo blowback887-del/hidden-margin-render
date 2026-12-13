@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.vinetur.com/en/20261204112635/us-restaurant-visits-fell-19-through-early-november-black-box-intelligence-found.html",
+ "host": "vinetur.com",
+ "frame": "screen",
+ "finds": {
+  "Black Box": [
+   499,
+   329,
+   1249,
+   231
+  ]
+ }
+}

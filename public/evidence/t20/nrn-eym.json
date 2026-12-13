@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.nrn.com/family-dining/a-30-unit-denny-s-operator-files-for-bankruptcy",
+ "host": "nrn.com",
+ "frame": "screen",
+ "finds": {
+  "EYM Diner": [
+   816,
+   595,
+   174,
+   48
+  ]
+ }
+}

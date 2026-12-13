@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://fortune.com/2026/05/07/american-consumer-fast-food-earnings-economy-taco-bell-mcdonalds-papa-johns/",
+ "host": "fortune.com",
+ "frame": "screen",
+ "finds": {
+  "absolutely still declining": [
+   397,
+   742,
+   366,
+   40
+  ]
+ }
+}
