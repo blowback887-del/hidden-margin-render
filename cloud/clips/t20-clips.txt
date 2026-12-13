@@ -1,0 +1,16 @@
+# T20 «пустые рестораны» — куски для СКАЧАТЬ.bat (строка: имя ссылка от до). Окна широкие: точные секунды Claude выберет после скачивания.
+# Со звуком — только живые люди (On the Border: Darren Burrus, Bryan McClain, Twany Nelson; Matt Fish). Остальное — картинка без звука.
+t20-otb-closing https://www.youtube.com/watch?v=9ptwq9MEg8g 0:00 3:00
+t20-otb-georgia https://www.youtube.com/watch?v=wo3Z1Atwa7s 0:00 2:00
+t20-otb-empty-nj https://www.youtube.com/watch?v=T9WgbrWzUpc 0:00 2:00
+t20-otb-columbus https://www.youtube.com/watch?v=oHY2kgdExLg 0:00 1:30
+t20-mattfish https://www.youtube.com/watch?v=7DyjFPEeVME 0:00 3:00
+t20-mattfish-short https://www.youtube.com/shorts/CDzVr0db9DY 0:00 1:00
+t20-redlobster-close https://www.youtube.com/watch?v=ImiN0HzE4ZA 0:00 2:30
+t20-redlobster-23 https://www.youtube.com/watch?v=5TlZvJXRZHU 0:00 2:00
+t20-dennys-worker https://www.youtube.com/watch?v=I1T6KNxtYcg 0:00 2:30
+t20-hooters-bankrupt https://www.youtube.com/watch?v=iC-HG1d7OM0 0:00 2:00
+t20-mcd-sales-dip https://www.youtube.com/watch?v=wMXNws9epnk 0:00 2:30
+t20-mcd-3dollar https://www.youtube.com/watch?v=-1murwij-RA 0:00 2:00
+t20-chilis-3forme https://www.youtube.com/watch?v=tz8Mm84kC5M 0:00 0:40
+t20-chilis-ad-2026 https://www.youtube.com/watch?v=uFqKf7gfeoA 0:00 0:40
