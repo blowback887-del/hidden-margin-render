@@ -66,3 +66,19 @@ mf-ext mattfish 103 3 0.8
 mf-hall mattfish 107 5 0.8
 mf-door mattfish 131 3 0.8
 mf-quote mattfish 85.95 3.95 0.8 a
+# Round 3 (13.12): more live to cut stock share — TODAY clips (no sound), WTOL Denny's (background only, no names)
+m3-collage mcd-3dollar 88 3.5 0.82
+m3-taco mcd-3dollar 97 5 0.82
+m3-wendy mcd-3dollar 103.2 4.5 0.82
+m3-fries mcd-3dollar 115 3 0.82
+md-5deal mcd-sales-dip 60.3 3 0.82
+md-sign24 mcd-sales-dip 63.2 3 0.82
+md-nuggets mcd-sales-dip 78.2 3 0.82
+md-patty mcd-sales-dip 81 3 0.82
+md-drive mcd-sales-dip 105 3 0.82
+dw-wall dennys-worker 91 3 0.8
+dw-win dennys-worker 94 3 0.8
+dw-door dennys-worker 100 3 0.8
+dw-chair dennys-worker 103 3 0.8
+dw-wide dennys-worker 115 3 0.8
+dw-front dennys-worker 124 5 0.8

@@ -214,9 +214,11 @@ const BEATS: Beat[] = [
   { from: 383.12, to: 394.56, back: null, el: (<>
 <LiveSeq dir="t20live" dur={11.44} src="WTOL11 · FILE" clips={[{ f: "dw-bldg2", len: 4.0 }, { f: "dw-bldg", len: 4.0, at: 6.56 }]} /><Center x={960} y={150}><In at={6.56} from="fade"><Plate6 at={6.56}><Label6 at={6.56} size={44} color={C6.accent}>THE DINER THAT WAS ALWAYS OPEN</Label6></Plate6></In></Center>
 </>) },
-  { from: 394.56, to: 404.46, tag: [3, "Denny's", true], hard: true, back: (<><Stock6 n={25} dur={9.9} dim={0} graphics={true} />
-<Stock6 n={27} from={4.72} dur={9.9} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={4.72} from="fade"><Plate6 at={4.72}><Label6 at={4.72} size={46} color={C6.accent}>2 A.M. · A BOOTH AND A COFFEE</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 394.56, to: 399.26, tag: [3, "Denny's", true], hard: true, back: null, el: (<>
+<LiveSeq dir="t20live" dur={4.7} src="WTOL11 · FILE" clips={[{ f: "dw-wide", len: 3.0 }, { f: "dw-front", len: 5.0, at: 2.6 }]} />
+</>) },
+  { from: 399.26, to: 404.46, back: (<><Stock6 n={27} dur={5.2} dim={0} graphics={true} /></>), el: (<>
+<Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={46} color={C6.accent}>2 A.M. · A BOOTH AND A COFFEE</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 404.46, to: 414.04, back: (<><Stock6 n={26} dur={9.58} dim={0} graphics={true} />
 <Stock6 n={28} from={3.46} dur={9.58} dim={0} graphics={true} /></>), el: (<>
@@ -240,8 +242,8 @@ const BEATS: Beat[] = [
   { from: 464.66, to: 467.86, back: null, el: (<>
 <LiveSeq dir="t20live" dur={3.2} src="WTOL11 · FILE" clips={[{ f: "dw-chain", len: 4.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={46} color={C6.accent}>TRANSLATION: SOME STILL WORK</Label6></Plate6></In></Center>
 </>) },
-  { from: 467.86, to: 471.08, back: (<><Stock6 n={38} dur={3.22} dim={0.5} graphics={true} /></>), el: (<>
-<Center y={440}><BigNum at={0.1} size={240} color={C6.accent} label="ALREADY CLOSED">8+</BigNum></Center><Source6 at={0.3}>Nation's Restaurant News · ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 467.86, to: 471.08, back: null, el: (<>
+<LiveSeq dir="t20live" dur={3.22} src="WTOL11 · FILE" clips={[{ f: "dw-door", len: 3.0 }]} /><Center y={440}><BigNum at={0.1} size={240} color={C6.accent} label="ALREADY CLOSED">8+</BigNum></Center>
 </>) },
   { from: 471.08, to: 481.46, back: (<><Stock6 n={15} dur={10.38} dim={0} graphics={true} />
 <Stock6 n={37} from={7.96} dur={10.38} dim={0} graphics={true} /></>), el: (<>
@@ -250,8 +252,8 @@ const BEATS: Beat[] = [
   { from: 481.46, to: 485.88, back: null, el: (<>
 <Drift><Center y={520}><PaperQuote at={0.05} text="They said they decided to shut us down due to a lack of sales." who="ASHLEE FISHER" src="AOL" w={1300} /></Center></Drift>
 </>) },
-  { from: 485.88, to: 491.88, back: (<><Stock6 n={16} dur={6.0} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={2.16} from="fade"><Plate6 at={2.16}><Label6 at={2.16} size={48} color={C6.accent}>= THE PEOPLE STOPPED COMING</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 485.88, to: 491.88, back: null, el: (<>
+<LiveSeq dir="t20live" dur={6.0} src="WTOL11 · FILE" clips={[{ f: "dw-win", len: 3.0 }, { f: "dw-wall", len: 3.0, at: 3.0 }]} /><Center x={960} y={150}><In at={2.16} from="fade"><Plate6 at={2.16}><Label6 at={2.16} size={48} color={C6.accent}>= THE PEOPLE STOPPED COMING</Label6></Plate6></In></Center>
 </>) },
   { from: 491.88, to: 496.48, back: (<><Stock6 n={44} dur={4.6} dim={0.5} graphics={true} /></>), el: (<>
 <Center x={960} y={150}><In at={2.22} from="fade"><Plate6 at={2.22}><Label6 at={2.22} size={50} color={C6.accent}>DENNY'S · TAKEN PRIVATE · 2026</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
@@ -401,32 +403,32 @@ const BEATS: Beat[] = [
   { from: 826.55, to: 834.77, back: null, el: (<>
 <LiveSeq dir="t20live" dur={8.22} src="TODAY · MARCH 2026" clips={[{ f: "m3-aerial", len: 5.0 }]} /><Center x={960} y={150}><In at={0.1} out={2.18} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={42} color={C6.accent}>THE CATCH</Label6></Plate6></In></Center><Center x={960} y={150}><In at={2.18} from="fade"><Plate6 at={2.18}><Label6 at={2.18} size={40} color={C6.accent}>BY AUGUST: ≈ 6 IN 10 OFFERED THE $3 MENU</Label6></Plate6></In></Center>
 </>) },
-  { from: 834.77, to: 839.13, back: (<><Stock6 n={35} dur={4.36} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>OWNERS BUILT THEIR OWN CHEAP BUNDLES</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 834.77, to: 839.13, back: null, el: (<>
+<LiveSeq dir="t20live" dur={4.36} src="TODAY · JULY 2024" clips={[{ f: "md-patty", len: 3.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>OWNERS BUILT THEIR OWN CHEAP BUNDLES</Label6></Plate6></In></Center>
 </>) },
-  { from: 839.13, to: 846.31, back: (<><Stock6 n={36} dur={7.18} dim={0} graphics={true} />
-<Stock6 n={35} from={4.22} dur={7.18} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={2.98} out={4.22} from="fade"><Plate6 at={2.98}><Label6 at={2.98} size={48} color={C6.accent}>SEPT · OCT: SALES BACK UP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.22} from="fade"><Plate6 at={4.22}><Label6 at={4.22} size={44} color={C6.accent}>LOWER PRICES → PEOPLE CAME BACK</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 839.13, to: 846.31, back: null, el: (<>
+<LiveSeq dir="t20live" dur={7.18} src="TODAY · JULY 2024" clips={[{ f: "md-drive", len: 3.0 }, { f: "md-sign24", len: 3.0, at: 3.6 }]} /><Center x={960} y={150}><In at={2.98} out={4.22} from="fade"><Plate6 at={2.98}><Label6 at={2.98} size={48} color={C6.accent}>SEPT · OCT: SALES BACK UP</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.22} from="fade"><Plate6 at={4.22}><Label6 at={4.22} size={44} color={C6.accent}>LOWER PRICES → PEOPLE CAME BACK</Label6></Plate6></In></Center>
 </>) },
-  { from: 846.31, to: 847.95, back: (<><Stock6 n={39} dur={1.64} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={50} color={C6.accent}>FUNNY HOW THAT WORKS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 846.31, to: 847.95, back: null, el: (<>
+<LiveSeq dir="t20live" dur={1.64} src="TODAY · JULY 2024" clips={[{ f: "md-nuggets", len: 3.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={50} color={C6.accent}>FUNNY HOW THAT WORKS</Label6></Plate6></In></Center>
 </>) },
-  { from: 847.95, to: 854.07, back: (<><Stock6 n={21} dur={6.12} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={2.36} from="fade"><Plate6 at={2.36}><Label6 at={2.36} size={46} color={C6.accent}>TACO BELL · 10 ITEMS · $3 OR LESS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 847.95, to: 854.07, back: null, el: (<>
+<LiveSeq dir="t20live" dur={6.12} src="TODAY · MARCH 2026" clips={[{ f: "m3-taco", len: 5.0 }]} /><Center x={960} y={150}><In at={2.36} from="fade"><Plate6 at={2.36}><Label6 at={2.36} size={46} color={C6.accent}>TACO BELL · 10 ITEMS · $3 OR LESS</Label6></Plate6></In></Center>
 </>) },
   { from: 854.07, to: 858.75, back: null, el: (<>
 <Evidence src="evidence/t20/nrn-tgi3.png" size={[2880, 1400]} dur={4.68} frame="screen" zoom={0.8} source="NATION'S RESTAURANT NEWS · 2026" url="nrn.com" />
 </>) },
-  { from: 858.75, to: 864.47, back: (<><Stock6 n={38} dur={5.72} dim={0} graphics={true} />
-<Stock6 n={16} from={4.18} dur={5.72} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={2.54} out={4.18} from="fade"><Plate6 at={2.54}><Label6 at={2.54} size={42} color={C6.accent}>THEY DARED US TO LEAVE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.18} from="fade"><Plate6 at={4.18}><Label6 at={4.18} size={64} color={C6.accent}>WE LEFT</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 858.75, to: 864.47, back: null, el: (<>
+<LiveSeq dir="t20live" dur={5.72} src="TODAY · MARCH 2026" clips={[{ f: "m3-collage", len: 3.5 }]} /><Center x={960} y={150}><In at={2.54} out={4.18} from="fade"><Plate6 at={2.54}><Label6 at={2.54} size={42} color={C6.accent}>THEY DARED US TO LEAVE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={4.18} from="fade"><Plate6 at={4.18}><Label6 at={4.18} size={64} color={C6.accent}>WE LEFT</Label6></Plate6></In></Center>
 </>) },
-  { from: 864.47, to: 866.97, back: (<><Stock6 n={20} dur={2.5} dim={0} graphics={true} /></>), el: (<>
-<Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={48} color={C6.accent}>NOW THEY MAKE THE OFFERS</Label6></Plate6></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
+  { from: 864.47, to: 866.97, back: null, el: (<>
+<LiveSeq dir="t20live" dur={2.5} src="TODAY · MARCH 2026" clips={[{ f: "m3-wendy", len: 4.5 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1} size={48} color={C6.accent}>NOW THEY MAKE THE OFFERS</Label6></Plate6></In></Center>
 </>) },
-  { from: 866.97, to: 876.31, back: (<><Stock6 n={36} dur={9.34} dim={0.5} graphics={true} />
-<Stock6 n={39} from={3.6} dur={9.34} dim={0.5} graphics={true} /></>), el: (<>
-<Center y={420}><BigNum at={0.1} size={260} color={C6.accent} label="DEALS SINCE SUMMER 2024">4</BigNum></Center><Center x={960} y={820}><In at={7.88} from="fade"><Plate6 at={7.88}><Label6 at={7.88} size={44} color={C6.accent}>IT ISN'T LEADING · IT'S CHASING</Label6></Plate6></In></Center>
+  { from: 866.97, to: 870.55, back: null, el: (<>
+<LiveSeq dir="t20live" dur={3.58} src="TODAY · JULY 2024" clips={[{ f: "md-5deal", len: 3.0 }]} /><Center y={760}><BigNum at={0.1} size={200} color={C6.accent} label="DEALS SINCE SUMMER 2024">4</BigNum></Center>
+</>) },
+  { from: 870.55, to: 876.31, back: null, el: (<>
+<LiveSeq dir="t20live" dur={5.76} src="TODAY · MARCH 2026" clips={[{ f: "m3-fries", len: 3.0 }]} /><Center x={960} y={820}><In at={4.3} from="fade"><Plate6 at={4.3}><Label6 at={4.3} size={44} color={C6.accent}>IT ISN'T LEADING · IT'S CHASING</Label6></Plate6></In></Center>
 </>) },
   { from: 876.31, to: 883.47, back: null, el: (<>
 <LiveSeq dir="t20live" dur={7.16} src="CHILI'S TV AD" clips={[{ f: "c3-chips", len: 3.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2} size={42} color={C6.accent}>ONE CHAIN DIDN'T PANIC</Label6></Plate6></In></Center>
