@@ -136,7 +136,7 @@ S_("A company that ran thirty Denny's", sfx=[('ep06-stamp:0.3', '@{just went ban
    el=doc("nrn-eym", [("EYM Diner", "thirty Denny's")], source="NATION'S RESTAURANT NEWS · NOV 5, 2026", zoom=0.8,
           fb=L("dw-bldg", srcl=WTOL) + plate("30 DENNY'S · CHAPTER 11", "@{just went bankrupt}", size=48))),
 S_("Wait till you see who it owes", live("dw-chain", srcl=WTOL, fb=K("s-closed-sign")), over=plate("FIRST IN LINE: ?", "0.1", size=56)),
-S_("So where did everybody go", live("nj-hall2", ("rc-notice", "@{Why does nobody}"), ("m3-food", "@{And how did McDonald's}"), srcl=NJ + " · " + ABCN + " · " + T26, fb=K("empty-dining-warm")),
+S_("So where did everybody go", live("rc-ext", ("rc-notice", "@{Why does nobody}"), ("m3-food", "@{And how did McDonald's}"), srcl=ABCN + " · " + T26, fb=K("empty-dining-warm")),
    over=plate("WHERE DID EVERYBODY GO?", "0.1", out="@{Why does nobody}") + plate("WHY DOES NOBODY MISS IT?", "@{Why does nobody}", out="@{And how did McDonald's}") + plate("$3.50 TO GET YOU BACK?", "@{And how did McDonald's}")),
 S_("Stick around", live("oc-sign", ("m3-sign", "@{the exact moment}"), srcl=WOOD + " · " + T26, fb=K("s-mcd-night")),
    over=plate("THE MOMENT IT BLINKED", "@{the exact moment}", size=50)),
