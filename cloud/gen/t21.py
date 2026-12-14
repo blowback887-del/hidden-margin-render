@@ -97,7 +97,7 @@ def L(*clips):
         items.append("{ f: %s, len: %s%s }" % (jd(f), LLEN.get(f, 3), f", at: {a}" if a is not None and items else ""))
     if not items: return ""
     s = ILL + " · " + " · ".join(chans[:2])
-    return '<LiveSeq dir="t21live" dur={DUR} src="' + s + '" clips={[' + ", ".join(items) + "]} />"
+    return '<LiveSeq dir="t21live" srcSize={27} dur={DUR} src="' + s + '" clips={[' + ", ".join(items) + "]} />"
 
 
 def quote(text, who, srcq, at="0.05", size=72, w=1500, y=520):
@@ -133,6 +133,9 @@ def menu_side(name, crop_from, mark, mark_at, label, tag, tag_at, tag_color="C6.
     if not m or crop_from not in m["finds"] or (mark and mark not in m["finds"]): MISSING.append(name + ":" + str(mark)); return None
     W_, H_ = m["size"]
     cx, cy, cw, ch = m["finds"][crop_from]
+    if mark:  # окно — на обеих фразах, чтобы маркер не уходил за край
+        bx, by, bw, bh = m["finds"][mark]
+        x1, y1 = max(cx + cw, bx + bw), max(cy + ch, by + bh); cx, cy = min(cx, bx), min(cy, by); cw, ch = x1 - cx, y1 - cy
     w = max(MW, cw + 2 * pad[0]); h = round(w * MH / MW)
     x = max(0, min(W_ - w, cx + cw / 2 - w / 2)); y = max(0, min(H_ - h, cy + ch / 2 - h / 2))
     s = f'{{ src: "evidence/t21/{name}.png", size: [{W_}, {H_}], crop: {{ x: {round(x)}, y: {round(y)}, w: {round(w)}, h: {round(h)} }}'
@@ -166,6 +169,8 @@ C1, C2, C3, C4, C5, C6_, C7, C8 = (1, "The Blank Line"), (2, "Daniel's"), (3, "F
 # Сноски меню для двойного кадра (маркер — на строке «куда идут деньги»)
 DAN_KEEP = lambda at, tag_at: menu_side("daniels", "100% of this service charge", "retained by Schwartz Brothers", at, DANI, "→ KEPT BY THE COMPANY", tag_at, "C6.loss")
 FIRN_GIVE = lambda at, tag_at: menu_side("firn", "distributed to our associates", "distributed to our associates", at, FIRNI, "→ PAID TO THE STAFF", tag_at, "C6.money")
+DAN_20 = lambda at, tag_at: menu_side("daniels", "20% service charge is included", "20% service charge is included", at, DANI, "20% · INCLUDED", tag_at)
+FIRN_20 = lambda at, tag_at: menu_side("firn", "added to all checks", "added to all checks", at, FIRNI, "20% · ADDED TO ALL CHECKS", tag_at)
 DAN_TIP = lambda at, tag_at: menu_side("daniels", "purely optional", "purely optional", at, DANI, "TIP: “PURELY OPTIONAL”", tag_at)
 FIRN_TIP = lambda at, tag_at: menu_side("firn", "not expected", "not expected", at, FIRNI, "TIP: “NOT EXPECTED”", tag_at)
 
@@ -177,7 +182,9 @@ S_("Dinner for two comes to a hundred dollars", hard=True, tag=C1,
    over=check([("DINNER FOR TWO", "$100.00", "0.2"), ("SERVICE CHARGE 20%", "+$20.00", "@{The restaurant adds}"), ("NOW", "$120.00", "@{Now it's a hundred}"),
                ("TIP", "", "@{Under that}", {"blank": True, "fill": ("+$20", "@{Another twenty}")})], total=("$140.00", "@{you've paid}"))),
 S_("I opened two restaurant menus in Seattle", el=L("sl-patio", ("sl-food", 1.7)), over=plate("TWO SEATTLE MENUS", "0.2", size=50)),
-S_("Same twenty percent fee at both", el=L("rb-table"), over=plate("SAME 20% SERVICE CHARGE", "0.1", size=48)),
+S_("Same twenty percent fee at both",
+   el=two_menus(DAN_20("@{twenty percent fee}", "@{twenty percent fee}"), FIRN_20("@{twenty percent fee}", "@{at both}"), "0.35",
+                fb=L("rb-table")) + plate("SAME 20% SERVICE CHARGE", "0.1", size=48)),
 S_("At one, every dollar of it", sfx=[('ep06-pop:0.25', '@{stays with the company}')],
    el=two_menus(DAN_KEEP("@{stays with the company}", "@{stays with the company}"), FIRN_GIVE("@{goes to the people}", "@{goes to the people}"), "@{At the other}",
                 fb=L("tb-white", ("ds-men", 3.0)) + plate("SAME 20% FEE AT BOTH", "0.2", size=48)) +
@@ -191,14 +198,14 @@ S_("that one of them prints", sfx=[('ep06-stamp:0.3', '@{keeps every dollar}')],
 S_("Why would a restaurant admit that", el=L("tb-white2"), over=plate("WHY ADMIT IT?", "0.1", size=56)),
 
 # ======================= 1 · КАК ЭТО ОЩУЩАЕТСЯ (0:50–1:30) =======================
-S_("Here's how that line feels", el=L("at-insert", ("tf-tap", 1.2)), over=plate("HOW IT FEELS AT THE TABLE", "0.2", size=44)),
+S_("Here's how that line feels", el=L("tb-check", ("tf-tap", 1.2)), over=plate("HOW IT FEELS AT THE TABLE", "0.2", size=44)),
 S_("This summer, a TV reporter in Orlando", el=L("at-patio", ("tb-older", "@{asked a customer}")), over=plate("SUMMER 2026 · ORLANDO · SPECTRUM NEWS 13", "0.2", size=38)),
 S_("His name is Jayson Angelet",
    el=doc("angelet", [("Angelet", "Jayson Angelet")], source="SPECTRUM NEWS 13 · ORLANDO · 2026", focus=(460, 640, 1940, 330), zoom=0.9,
           fb=L("hs-spike", ("at-cash", "@{he was just picking up}")) + plate("JAYSON ANGELET · PICKING UP HIS FOOD", "0.2", size=40))),
 S_("If there's no notification",
    el=L("dd-glass", ("tb-wine", 3.3)) + DIM + quote("If there's no notification and there's nothing, then yeah, it comes a bit of a shock.", "JAYSON ANGELET · CUSTOMER", "SPECTRUM NEWS 13 · ORLANDO · 2026", size=64)),
-S_("He also said that if a place is upfront", el=L("cb-menus", ("cb-crowd", "@{it's your choice}")), over=plate("UPFRONT = YOUR CHOICE", "@{it's your choice}", size=50)),
+S_("He also said that if a place is upfront", el=L("tb-reader", ("cb-crowd", "@{it's your choice}")), over=plate("UPFRONT = YOUR CHOICE", "@{it's your choice}", size=50)),
 S_("Most people can live with a price", el=L("cb-patio", ("tb-couple", "@{People mind a price}"), ("ww-printer", "@{for the first time}"), ("tb-older", "@{on the way out}")),
    over=plate("A PRICE · FINE", "0.1", out="@{People mind a price}") + plate("A SURPRISE AT THE DOOR · NOT FINE", "@{People mind a price}", size=44)),
 S_("So let's meet that price earlier", el=L("cb-laugh", ("jb-pad", "@{Let's read the menu}")), over=plate("LET'S READ THE MENU", "@{Let's read the menu}", size=50)),
@@ -206,7 +213,7 @@ S_("So let's meet that price earlier", el=L("cb-laugh", ("jb-pad", "@{Let's read
 # ======================= 2 · DANIEL'S (1:30–2:33) =======================
 S_("First stop: Daniel's Broiler", tag=C2, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
    el=doc("daniels", [], source=DAN, zoom=0.75, fb=L("dd-street") + plate("DANIEL'S BROILER · SEATTLE", "0.2", size=46))),
-S_("a steakhouse on the second floor", el=L("dd-street", ("dd-room", 2.0)), over=plate("A STEAKHOUSE · 2ND FLOOR · HYATT REGENCY", "0.1", size=38)),
+S_("a steakhouse on the second floor", el=L("dd-street", ("dd-room", 2.0)), over=""),
 S_("On its menu page, in capital letters", el=doc("daniels-foot", [], source=DAN, zoom=0.75)),
 S_("it says a twenty percent service charge",
    el=doc("daniels-foot", [("20% service charge is included", "twenty percent service charge is included")], source=DAN, zoom=1.1, focus="20% service charge is included",
@@ -261,7 +268,7 @@ S_("A chef in Oakland named Geoff Davis",
       + plate("GEOFF DAVIS · CHEF · OAKLAND", "0.2", y=900, size=44, out="@{after his own}") + plate("HIS 20% CHARGE → ANGRY REVIEWS", "@{after his own}", y=900, size=44)),
 S_("People want tips so they can not tip", stock=K("kitchen-slowmo"), dim=0.7,
    el=quote("People want tips so they can not tip. But we have to pay for the labor somewhere.", "GEOFF DAVIS · CHEF · OAKLAND", "LOS ANGELES TIMES · 2026", size=66)),
-S_("He has a point", stock=K("chefs-kitchen"), dim=0.4, el=plate("THE LABOR GETS PAID · ONE WAY OR ANOTHER", "0.2", size=40) + src(ILL, "0.3")),
+S_("He has a point", stock=K("kitchen-grill"), dim=0.4, el=plate("THE LABOR GETS PAID · ONE WAY OR ANOTHER", "0.2", size=40) + src(ILL, "0.3")),
 S_("The real question is whether", stock=K("menu-hands"), dim=0.55, el=words("Does anybody tell you how?", at="@{whether anybody}", size=96, hl=["tell"])),
 
 # ======================= 5 · ВАШИНГТОН (4:11–5:06) =======================
@@ -275,27 +282,27 @@ S_("Washington state law says",
 S_("what percentage of it goes directly",
    el=doc("rcw-foot", [("percentage of the automatic service charge", "what percentage"), ("directly to the employee", "goes directly")], source="RCW 49.46.160 · WASHINGTON STATE LAW", zoom=1.1, fb=plate("MENU + RECEIPT: WHAT % GOES TO STAFF", "0.2", size=40))),
 S_("Seattle's labor office repeats it",
-   el=doc("ols-p2" if has("ols-p2", "The disclosure must appear") else "ols-p1", [("The disclosure must appear", "The disclosure must appear")], source="SEATTLE OFFICE OF LABOR STANDARDS", zoom=0.9,
+   el=doc("ols-p2" if has("ols-p2", "The disclosure must appear") else "ols-p1", [("The disclosure must appear", "The disclosure must appear")], source="SEATTLE OFFICE OF LABOR STANDARDS", zoom=1.3, focus="The disclosure must appear",
           fb=plate("SEATTLE OFFICE OF LABOR STANDARDS", "0.2", size=42) + plate("“…ON ITEMIZED RECEIPTS AND ON ANY MENUS”", "@{The disclosure must}", y=880, size=38))),
 S_("That's most likely why Daniel's spells out", sfx=[('ep06-pop:0.25', '@{keeps one hundred}')],
    el=doc("daniels-foot", [("100% of this service charge", "keeps one hundred")], source=DAN, zoom=1.1, fb=plate("WHY DANIEL'S SAYS “100% RETAINED”", "0.2", size=40))),
 S_("In Washington, you get to read that number", el=L("cb-hand", ("tb-reader", 2.4)), over=plate("YOU READ IT BEFORE YOU PAY", "0.3", size=48)),
 S_("Not every state asks for that", stock=K("magnifier-bill"), dim=0.5, el=words("Not every state asks.", at="0.05", size=100)),
-S_("Then the pushback started", el=L("cb-red", ("hs-receipt2", "@{Some of it from guests}"), ("at-dining", "@{Some of it from inspectors}")),
+S_("Then the pushback started", el=L("cb-red", ("tb-older", "@{Some of it from guests}"), ("at-dining", "@{Some of it from inspectors}")),
    over=plate("THE PUSHBACK", "0.1", out="@{Some of it from guests}") + plate("FROM GUESTS", "@{Some of it from guests}", out="@{Some of it from inspectors}") + plate("FROM INSPECTORS", "@{Some of it from inspectors}")),
 
 # ======================= 6 · ФЛОРИДА (5:06–6:37) =======================
 S_("Florida. Duffy's Sports Grill", tag=C6_, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')], stock=K("restaurant-night"), dim=0.62,
-   el=words("Duffy's Sports Grill", at="0.1", size=110, y=440) + later("FLORIDA", "0.8", size=64, y=600) + src("FOX NEWS · 2026")),
+   el=words("Duffy's Sports Grill", at="0.1", size=110, y=440) + later("FLORIDA", "0.8", size=64, y=600) + src("SOURCE: FOX NEWS · 2026 · STOCK IMAGE")),
 S_("According to Fox News, Duffy's had been adding",
-   stock=K("card-terminal"), dim=0.62, el=words("3% “operations fee”", at="@{operations fee}", size=104, hl=["3%"]) + src("FOX NEWS · 2026")),
-S_("In October, a state restaurant inspection",
-   el=L("at-patio2") + plate("OCTOBER · STATE INSPECTION", "0.2", size=42) + src("FOX NEWS · 2026", at="0.4")),
-S_("The charge and its purpose were on the menu", el=L("dd-receipt", ("tb-total", 1.8), ("tf-reader", 4.0)),
+   stock=K("card-terminal"), dim=0.62, el=words("3% “operations fee”", at="@{operations fee}", size=104, hl=["3%"]) + src("SOURCE: FOX NEWS · 2026 · STOCK IMAGE")),
+S_("In October, a state restaurant inspection", stock=K("pos-restaurant"), dim=0.6,
+   el=words("October: a state inspection", at="0.1", size=92) + src("SOURCE: FOX NEWS · 2026 · STOCK IMAGE")),
+S_("The charge and its purpose were on the menu", el=L("tf-reader", ("jb-pad", 2.4)),
    over=plate("ON THE MENU ✓", "0.2", out="@{but it didn't appear}") + plate("ON THE RECEIPT · NOT PROPERLY", "@{but it didn't appear}", size=46)),
 S_("Three percent is a lot smaller than twenty", sfx=[('ep06-pop:0.25', '@{than twenty}')],
    el=updown(("DUFFY'S", "3%"), ("SEATTLE", "20%"), "@{than twenty}", note="THE INSPECTOR LOOKED AT WHERE, NOT HOW BIG", noteAt="@{But notice}")),
-S_("Duffy's has since announced it ended the fee", el=L("tb-patio", ("pe-patio", "@{Fox doesn't say}"), ("tb-man", "@{So we won't guess}")),
+S_("Duffy's has since announced it ended the fee", el=L("dd-glass", ("dd-espresso", "@{Why, exactly}"), ("rb-cash", "@{So we won't guess}")),
    over=plate("DUFFY'S: FEE ENDED", "0.1", out="@{Why, exactly}") + plate("WHY? FOX DOESN'T SAY", "@{Why, exactly}", out="@{So we won't guess}") + plate("SO WE WON'T GUESS", "@{So we won't guess}")),
 S_("What we do know is the rule", el=L("jb-pos"), over=plate("THE RULE DUFFY'S WAS UNDER", "0.1", size=46)),
 S_("Since July first of this year", sfx=[('ep06-stamp:0.3', '0.1')],
@@ -308,21 +315,21 @@ S_("And on the receipt, the tip and the fee", el=L("hs-receipt", ("cb-sign", 2.6
 S_("Florida didn't ban the fees", stock=K("s-check"), dim=0.55, sfx=[('thud:0.3', '0.05')],
    el=words("Florida didn't ban the fees.", at="0.05", size=92, y=420) + later("It moved them to the front of the meal.", "@{It moved them}", size=74, hl=["front"])),
 S_("Colorado did something similar",
-   el=doc("co-bill", [("service charge", "mandatory service charge"), ("distributed", "is distributed")], source="COLORADO HB25-1090", zoom=0.9,
+   el=doc("co-bill", [("service charge", "mandatory service charge"), ("distributed", "is distributed")], source="COLORADO HB25-1090", zoom=1.3, focus="service charge",
           fb=L("pe-dining") + plate("COLORADO · JANUARY 2026", "0.2", size=46) + plate("SERVICE CHARGE + WHERE THE MONEY GOES", "@{along with how}", y=880, size=40))),
 S_("None of these three states banned the fees", el=L("cb-patio2", ("ww-patio", "@{They just made them}")),
    over=plate("WA · FL · CO: NOT BANNED", "0.1", out="@{They just made them}") + plate("JUST HARDER TO HIDE", "@{They just made them}", size=52)),
 
 # ======================= 7 · КТО ПЛАТИТ (6:37–7:24) =======================
 S_("Vicki Parmelee owns Jumby Bay Island Grill", tag=C7, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')], stock=K("waitress-wipe"), dim=0.66,
-   el=words("Vicki Parmelee", at="0.1", size=104, y=400) + later("Jumby Bay Island Grill · Jupiter, Fla.", "0.9", size=58, y=540) + src("FOX NEWS · 2026")),
+   el=words("Vicki Parmelee", at="0.1", size=104, y=400) + later("Jumby Bay Island Grill · Jupiter, Fla.", "0.9", size=58, y=540) + src("SOURCE: FOX NEWS · 2026 · STOCK IMAGE")),
 S_("She told Fox News", el=L("hs-taco", ("hs-burger", 1.75), ("dd-pitcher", "@{than add a fee}")),
    over=plate("RAISE MENU PRICES", "@{she'd rather raise}", size=50, out="@{than add a fee}") + plate("RATHER THAN A FEE AT THE END", "@{than add a fee}", size=46)),
-S_("Here's why. People see that as a gotcha", stock=K("s-couple-bill"), dim=0.7,
+S_("Here's why. People see that as a gotcha", stock=K("magnifier-bill"), dim=0.7,
    el=quote("People see that as a gotcha, and that last impression is what they remember and share online.", "VICKI PARMELEE · JUMBY BAY ISLAND GRILL", "FOX NEWS · 2026", size=62)),
 S_("And she said that when the fee shows up",
-   stock=K("couple-surprised"), dim=0.62,
-   el=words("“Nickel and dimed”", at="@{nickel and dimed}", size=104, y=430) + later("→ they tip less", "@{they tip less}", size=80, y=600, hl=["less"]) + src("FOX NEWS · 2026")),
+   stock=K("cash-tip-bar"), dim=0.62,
+   el=words("“Nickel and dimed”", at="@{nickel and dimed}", size=104, y=430) + later("→ they tip less", "@{they tip less}", size=80, y=600, hl=["less"]) + src("SOURCE: FOX NEWS · 2026 · STOCK IMAGE")),
 S_("Think about who that hurts", el=L("ds-men", ("ww-kitchen", "@{At a place like Firn}")),
    over=plate("WHO DOES THAT HURT?", "0.1", out="@{At a place like Firn}") + plate("THAT FEE ALREADY PAYS SERVER + COOK", "@{At a place like Firn}", size=40)),
 S_("At a place that keeps the fee", el=L("at-dining2", ("cash-tip", "@{comes out of}")) if "cash-tip" in _LIVE else L("at-dining2", ("at-cash", "@{comes out of}")),
@@ -332,7 +339,7 @@ S_("Same surprise", stock=K("s-waiter"), dim=0.55, sfx=[('impact:0.3', '0.05')],
 
 # ======================= 8 · ЧТО Я БЫ ИСКАЛ (7:24–9:02) =======================
 S_("So let's go back to that hundred dollar dinner", tag=C8, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
-   el=L("tb-wine", ("tb-total", "@{There's a blank line}")),
+   el=L("tb-wine", ("tb-white", 2.75), ("rb-table", "@{There's a blank line}")),
    over=check([("DINNER FOR TWO", "$100.00", "0.2"), ("SERVICE CHARGE 20%", "+$20.00", "0.4"), ("NOW", "$120.00", "@{The check says}"),
                ("TIP", "", "@{There's a blank line}", {"blank": True})]) + plate("WHAT DO YOU DO?", "@{What do you do}", x=560, size=50)),
 S_("Here's what I'd look for", stock=K("menu-hands"), dim=0.35, el=plate("3 THINGS · ABOUT 10 SECONDS", "0.2", size=50) + src(ILL, "0.3")),
@@ -344,7 +351,7 @@ S_("and in Florida it now has to be posted",
 S_("Service charge, operations fee", stock=K("pen-paper"), alt=(K("magnifier-bill"), "Whatever it's called"), dim=0.6,
    el=words("Service charge · Operations fee · Admin fee · Living wage surcharge", at="0.05", size=66, y=470) +
       later("Read the sentence next to it.", "@{read the sentence}", size=64, y=760, hl=["Read"]) + src(ILL, "0.3")),
-S_("Second, who keeps it", el=L("tf-tap", ("at-insert", "@{Somewhere else}"), ("cb-red", "@{Asking is allowed}")),
+S_("Second, who keeps it", el=L("tf-tap", ("tf-pos3", "@{Somewhere else}"), ("cb-red", "@{Asking is allowed}")),
    over=plate("2 · WHO KEEPS IT?", "0.1", size=56, out="@{Somewhere else}") + plate("ELSEWHERE: A FOOTNOTE · OR ASK", "@{Somewhere else}", out="@{Asking is allowed}") + plate("ASKING IS ALLOWED", "@{Asking is allowed}", size=56)),
 S_("Third, the sentence about tipping on top", el=L("tf-reader", ("cb-hand", 2.2)), over=plate("3 · THE SENTENCE ABOUT TIPPING", "0.1", size=46)),
 S_("Both Seattle menus say it plainly",
@@ -359,7 +366,7 @@ S_("This isn't legal advice", stock=K("pen-paper"), alt=(K("couple-menu"), "But 
    el=plate("NOT LEGAL ADVICE · RULES DIFFER BY STATE", "0.2", size=40, out="@{But the menu is a document}") +
       words("The menu is a document.", at="@{But the menu is a document}", size=92, y=440) + later("Read it before you order.", "@{you're allowed to read}", size=74, hl=["before"]) + src(ILL, "0.3")),
 S_("If you want to know what's going on", stock=K("restaurant-night"), alt=(K("dining-room"), "On your TV"), dim=0.35,
-   el='<Subscribe6 at={@{subscribe}} />' + plate("WHAT'S GOING ON WITH YOUR RESTAURANT BILL", "0.2", size=38, out="@{subscribe}") + plate("ON A TV? SELECT “SUBSCRIBE” WITH YOUR REMOTE", "@{On your TV}", y=880, size=38)),
+   el=plate("WHAT'S GOING ON WITH YOUR RESTAURANT BILL", "0.2", size=38, out="@{subscribe}") + plate("ON A TV? SELECT “SUBSCRIBE” WITH YOUR REMOTE", "@{On your TV}", y=150, size=38)),
 ]
 
 EP["music_at"] = [

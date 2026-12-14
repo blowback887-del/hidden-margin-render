@@ -1,6 +1,6 @@
 // Фирменный стиль канала. Меняйте значения здесь — поменяется во всех роликах.
 export const BRAND = {
-  name: "THEY SAW YOU COMING",
+  name: "BEN MONROE", // имя канала на YouTube с 12.2026 (было THEY SAW YOU COMING)
   tagline: "How companies take your money — and how not to fall for it",
 };
 

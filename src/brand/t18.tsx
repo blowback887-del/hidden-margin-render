@@ -23,7 +23,7 @@ type LClip = { f: string; at?: number; from?: number; len?: number };
 
 /** Живые куски подряд (файлы public/broll/t18live/<f>.mp4, уже обрезаны и 1920×1080). at — секунда смены от начала сцены
  *  (по умолчанию — равные доли dur). Звук выключен; лёгкий наезд; подпись источника справа вверху. */
-export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcAt?: number; dir?: string }> = ({ clips, dur, src, srcAt = 0.3, dir = "t18live" }) => {
+export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcAt?: number; dir?: string; srcSize?: number }> = ({ clips, dur, src, srcAt = 0.3, dir = "t18live", srcSize = 19 }) => {
   const { t, p } = useT();
   const n = clips.length;
   const starts = clips.map((c, i) => (c.at !== undefined ? c.at : (dur * i) / n));
@@ -50,7 +50,7 @@ export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcA
         );
       })}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 70%, rgba(0,0,0,.45) 100%)" }} />
-      {src && <div style={{ position: "absolute", right: 80, top: 50, opacity: 0.85 * k, fontFamily: SANS, fontWeight: 600, fontSize: 19, letterSpacing: "0.18em", color: "rgba(247,244,236,.75)", textTransform: "uppercase", textShadow: "0 2px 8px rgba(0,0,0,.8)" }}>{src}</div>}
+      {src && <div style={{ position: "absolute", right: 80, top: 50, opacity: (srcSize > 19 ? 1 : 0.85) * k, fontFamily: SANS, fontWeight: 600, fontSize: srcSize, letterSpacing: "0.18em", color: srcSize > 19 ? "rgba(247,244,236,.9)" : "rgba(247,244,236,.75)", textTransform: "uppercase", textShadow: "0 2px 8px rgba(0,0,0,.8)" }}>{src}</div>}
     </AbsoluteFill>
   );
 };
