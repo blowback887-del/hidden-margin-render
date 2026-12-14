@@ -35,7 +35,7 @@ cb-crowd ca-bills-soar 57.5 1.9 0.82
 cb-hand ca-bills-soar 60.9 1.5 0.82
 cb-sign ca-bills-soar 78.8 2.3 0.82
 cb-pos ca-bills-soar 81.1 2.9 0.82
-cb-server ca-bills-soar 104.7 3.2 0.82
+cb-server ca-bills-soar 105.0 2.9 0.82
 cb-menus ca-bills-soar 120.8 1.5 0.82
 cb-patio2 ca-bills-soar 125.8 2.2 0.82
 cb-laugh ca-bills-soar 123.9 1.4 0.82

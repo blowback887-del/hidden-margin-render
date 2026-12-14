@@ -16,7 +16,7 @@ const MONO = "'Courier New', 'DejaVu Sans Mono', monospace";
 type CRow = { label: string; value: string; at: number; color?: string; blank?: boolean; fill?: { value: string; at: number } };
 
 /** Чек-пример: подпись «EXAMPLE · BEFORE TAX», строки проявляются в свои at, пустая строка TIP — подчёркивание. */
-export const CheckMath: React.FC<{ at?: number; rows: CRow[]; total?: { value: string; at: number; color?: string }; head?: string; w?: number }> = ({ at = 0.05, rows, total, head = "EXAMPLE · BEFORE TAX", w = 640 }) => {
+export const CheckMath: React.FC<{ at?: number; rows: CRow[]; total?: { value: string; at: number; color?: string }; head?: string; w?: number }> = ({ at = 0.05, rows, total, head = "EXAMPLE · BEFORE TAX", w = 860 }) => {
   const { p } = useT();
   const k = p(at, at + 0.45, easeBack);
   return (
@@ -25,7 +25,7 @@ export const CheckMath: React.FC<{ at?: number; rows: CRow[]; total?: { value: s
       {rows.map((r, i) => {
         const q = p(r.at, r.at + 0.35);
         return (
-          <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontSize: 44, fontWeight: 700, lineHeight: 1.5, opacity: q, translate: `${(1 - q) * -16}px 0` }}>
+          <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontSize: 44, fontWeight: 700, lineHeight: 1.5, gap: 40, whiteSpace: "nowrap", opacity: q, translate: `${(1 - q) * -16}px 0` }}>
             <span>{r.label}</span>
             {r.blank ? (
               <span style={{ position: "relative", width: 200, borderBottom: `5px solid ${C6.bgDeep}`, height: 44 }}>
