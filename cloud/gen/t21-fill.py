@@ -18,7 +18,7 @@ s = open(f"{R}/src/videos/T21Fee.tsx").read()
 beats = re.findall(r"\{ from: ([\d.]+), to: ([\d.]+), (.*?)</>\) \},", s, re.S)
 assert len(beats) == len(starts), (len(beats), len(starts))
 # чеки с конкретным сбором (Health Insurance 3% и т. п.) не ставим заполнителем: рядом с чужой историей они читаются как её чек
-NOFILL = set("hs-receipt hs-receipt2 dd-receipt".split())
+NOFILL = set("hs-receipt hs-receipt2 dd-receipt tf-tap at-insert tb-total".split())  # чеки с чужими цифрами и логотип VENTURI
 FACELESS = set("at-insert at-cash at-prep cb-hand cb-sign cb-pos dd-espresso dd-glass dd-pitcher dd-receipt dd-street hs-burger hs-griddle hs-receipt hs-receipt2 hs-spike hs-taco jb-pad jb-pan jb-spike rb-cash rb-jar rb-table sl-tap sl-food tb-tip tb-total tb-wine tb-reader tf-phone tf-reader tf-tap ww-printer tb-glasses".split())
 NO_NAMES = ("Angelet", "no notification", "She told Fox News")
 parsed = []
