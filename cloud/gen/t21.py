@@ -16,7 +16,7 @@ EP = dict(
     broll="cloud/broll/t21.json",
     audio="audio/t21-voiceover.mp3",
     voice_vol=0.9,
-    brand=["t14", "t18", "t19", "t21"],
+    brand=["t03", "t14", "t18", "t19", "t21"],
     music=[],
     lens={},
 )
