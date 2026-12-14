@@ -16,7 +16,7 @@
   "edit": "Weak 0:40 trailer line replaced by a concrete question (why would a restaurant admit it keeps every dollar), answered at the Washington-law scene; three-state recap and receipt-rule list cut to one line each",
   "check_after": "Studio retention 0:25-0:45 (answer + new question) should hold; watch 5:30-6:40 (Florida law) for a dip"
  },
- "reviewed_sha256": "0d4a4c27dbb44d215633833eb5642074885ec1681f5cd947b280f2fbe80a6d27",
+ "reviewed_sha256": "9981bc44e0128c2d9f832fa52599106aba6097024e7a80bfef5df9884ffa6986",
  "files": [
   "voice.txt",
   "facts.json",
