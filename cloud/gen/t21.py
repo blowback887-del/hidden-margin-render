@@ -49,7 +49,16 @@ def doc(name, marks=(), source=None, fb="", **kw):
     if not has(name) or any(not has(name, d) for d, _ in marks):
         MISSING.append(name); return fb
     kw.setdefault("zoom", 0.85)
-    fr = kw.pop("frame", "shot" if name.endswith("-foot") else "screen")
+    if name.endswith("-foot") and kw["zoom"] >= 1:
+        # строка меню/закона: крупно, чтобы читалась на ТВ (текст ~60 px), фокус — на отмеченных фразах
+        f = meta(name)["finds"]
+        if "focus" not in kw and marks:
+            bs = [f[d] for d, _ in marks]
+            x0 = min(b[0] for b in bs); y0 = min(b[1] for b in bs); x1 = max(b[0] + b[2] for b in bs); y1 = max(b[1] + b[3] for b in bs)
+            kw["focus"] = (x0, y0, x1 - x0, y1 - y0)
+        fw = f[kw["focus"]][2] if isinstance(kw.get("focus"), str) else (kw["focus"][2] if kw.get("focus") else 1000)
+        kw["zoom"] = round(min(1.6, 1650 / fw), 2)
+    fr = kw.pop("frame", "strip" if name.endswith("-foot") else "screen")
     return ev("t21", name, marks=list(marks), source=source, frame=fr, **kw)
 
 
@@ -114,13 +123,17 @@ def check(rows, total=None, x=1360, y=540, head="EXAMPLE · BEFORE TAX", at="0.0
     return f'<Center x={{{x}}} y={{{y}}}><CheckMath at={{{at}}} head={jd(head)} rows={{[{", ".join(rs)}]}}{t} /></Center>'
 
 
+MW, MH = 860, 200  # окно сноски: строка меню в натуральную величину, читается на ТВ
+
+
 def menu_side(name, crop_from, mark, mark_at, label, tag, tag_at, tag_color="C6.accent", pad=(60, 120)):
     """Сноска меню: кадр вокруг фразы crop_from, маркер на фразе mark (в момент mark_at)."""
+    name = name + "-foot" if meta(name + "-foot") else name
     m = meta(name)
     if not m or crop_from not in m["finds"] or (mark and mark not in m["finds"]): MISSING.append(name + ":" + str(mark)); return None
     W_, H_ = m["size"]
     cx, cy, cw, ch = m["finds"][crop_from]
-    w = max(900, cw + 2 * pad[0]); h = round(w * 520 / 820)
+    w = max(MW, cw + 2 * pad[0]); h = round(w * MH / MW)
     x = max(0, min(W_ - w, cx + cw / 2 - w / 2)); y = max(0, min(H_ - h, cy + ch / 2 - h / 2))
     s = f'{{ src: "evidence/t21/{name}.png", size: [{W_}, {H_}], crop: {{ x: {round(x)}, y: {round(y)}, w: {round(w)}, h: {round(h)} }}'
     if mark:
@@ -131,7 +144,7 @@ def menu_side(name, crop_from, mark, mark_at, label, tag, tag_at, tag_color="C6.
 
 def two_menus(a, b, b_at, fb=""):
     if a is None or b is None: return fb
-    return f'<Center y={{560}}><TwoMenus at={{0.05}} a={{{a}}} b={{{{ ...{b}, at: {b_at} }}}} /></Center>'
+    return f'<Center y={{560}}><TwoMenus at={{0.05}} pw={{{MW}}} ph={{{MH}}} a={{{a}}} b={{{{ ...{b}, at: {b_at} }}}} /></Center>'
 
 
 DIM = '<AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} />'
@@ -173,7 +186,7 @@ S_("cooked and served the food", el=L("jb-kitchen"), over=plate("THE COOKS · TH
 S_("And both say the same thing", el=L("tb-reader", ("jb-pad", "@{They don't expect}")), over=plate("A TIP ON TOP?", "0.2", size=50, out="@{They don't expect}") + plate("BOTH: “NOT EXPECTED”", "@{They don't expect}", size=50)),
 S_("That's the short answer", el=L("cb-hand", ("dd-receipt", "@{The strange part}")), over=plate("THE SHORT ANSWER", "0.1", size=46, out="@{The strange part}")),
 S_("that one of them prints", sfx=[('ep06-stamp:0.3', '@{keeps every dollar}')],
-   el=doc("daniels", [("100% of this service charge", "keeps every dollar")], source=DAN, zoom=0.8,
+   el=doc("daniels-foot", [("100% of this service charge", "keeps every dollar")], source=DAN, zoom=1.1,
           fb=L("dd-espresso") + plate("“100% … RETAINED”", "@{keeps every dollar}", size=52))),
 S_("Why would a restaurant admit that", el=L("tb-white2"), over=plate("WHY ADMIT IT?", "0.1", size=56)),
 
@@ -194,7 +207,7 @@ S_("So let's meet that price earlier", el=L("cb-laugh", ("jb-pad", "@{Let's read
 S_("First stop: Daniel's Broiler", tag=C2, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
    el=doc("daniels", [], source=DAN, zoom=0.75, fb=L("dd-street") + plate("DANIEL'S BROILER · SEATTLE", "0.2", size=46))),
 S_("a steakhouse on the second floor", el=L("dd-street", ("dd-room", 2.0)), over=plate("A STEAKHOUSE · 2ND FLOOR · HYATT REGENCY", "0.1", size=38)),
-S_("On its menu page, in capital letters", el=doc("daniels", [], source=DAN, zoom=0.85, focus=(100, 560, 2400, 140))),
+S_("On its menu page, in capital letters", el=doc("daniels-foot", [], source=DAN, zoom=0.75)),
 S_("it says a twenty percent service charge",
    el=doc("daniels-foot", [("20% service charge is included", "twenty percent service charge is included")], source=DAN, zoom=1.1, focus="20% service charge is included",
           fb=plate("“20% SERVICE CHARGE IS INCLUDED”", "0.2", size=46))),
@@ -225,12 +238,12 @@ S_("But the next sentence goes the other way", sfx=[('ep06-stamp:0.3', '@{is dis
    el=doc("firn-foot", [("distributed to our associates", "is distributed")], source=FIRN, zoom=1.1, focus="distributed to our associates",
           fb=plate("“100% … DISTRIBUTED TO OUR ASSOCIATES”", "0.2", size=40))),
 S_("on the service and culinary teams",
-   el=doc("firn-foot", [("culinary teams", "culinary teams")], source=FIRN, zoom=1.1, focus="culinary teams", fb=plate("“…SERVICE AND CULINARY TEAMS”", "0.2", size=40))),
+   el=L("jb-plating", ("at-prep", 2.0)), over=plate("ON THE MENU: “…SERVICE AND CULINARY TEAMS”", "0.2", size=40)),
 S_("Culinary. That's the kitchen", el=L("pe-kitchen", ("jb-pan", "@{The cooks who never}")), over=plate("CULINARY = THE KITCHEN", "0.1", size=50)),
 S_("And the line about tipping on top",
    el=doc("firn-foot", [("not expected", "not expected")], source=FIRN, zoom=1.1, focus="not expected", fb=plate("TIP: “NOT EXPECTED”", "0.2", size=42))),
 S_("but are also one hundred percent distributed",
-   el=doc("firn-foot", [("hourly team", "hourly team")], source=FIRN, zoom=1.1, focus="hourly team", fb=plate("TIPS: 100% TO THE HOURLY TEAM", "0.2", size=42))),
+   el=L("jb-bartender", ("hs-eat", 2.2)), over=plate("ON THE MENU: TIPS 100% TO THE HOURLY TEAM", "0.2", size=40)),
 S_("Same twenty percent, same city", sfx=[('ep06-pop:0.25', "@{At Daniel's, it stays}")],
    el=two_menus(FIRN_GIVE("0.3", "@{At Firn}"), DAN_KEEP("@{At Daniel's, it stays}", "@{At Daniel's, it stays}"), "@{At Daniel's, it stays}",
                 fb=L("ww-kitchen", ("tb-white", "@{At Daniel's}")) + plate("FIRN → THE STAFF", "@{At Firn}", out="@{At Daniel's}") + plate("DANIEL'S → THE COMPANY", "@{At Daniel's}"))),
@@ -303,7 +316,7 @@ S_("None of these three states banned the fees", el=L("cb-patio2", ("ww-patio", 
 # ======================= 7 · КТО ПЛАТИТ (6:37–7:24) =======================
 S_("Vicki Parmelee owns Jumby Bay Island Grill", tag=C7, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')], stock=K("waitress-wipe"), dim=0.66,
    el=words("Vicki Parmelee", at="0.1", size=104, y=400) + later("Jumby Bay Island Grill · Jupiter, Fla.", "0.9", size=58, y=540) + src("FOX NEWS · 2026")),
-S_("She told Fox News", el=L("hs-taco", ("dd-pitcher", "@{than add a fee}")),
+S_("She told Fox News", el=L("hs-taco", ("hs-burger", 1.75), ("dd-pitcher", "@{than add a fee}")),
    over=plate("RAISE MENU PRICES", "@{she'd rather raise}", size=50, out="@{than add a fee}") + plate("RATHER THAN A FEE AT THE END", "@{than add a fee}", size=46)),
 S_("Here's why. People see that as a gotcha", stock=K("s-couple-bill"), dim=0.7,
    el=quote("People see that as a gotcha, and that last impression is what they remember and share online.", "VICKI PARMELEE · JUMBY BAY ISLAND GRILL", "FOX NEWS · 2026", size=62)),

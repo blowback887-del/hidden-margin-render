@@ -29,7 +29,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t21live" dur={2.64} src="ILLUSTRATIVE FOOTAGE · WASHINGTON EXAMINER" clips={[{ f: "rb-table", len: 4.0 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={48} color={C6.accent}>SAME 20% SERVICE CHARGE</Label6></Plate6></In></Center>
 </>) },
   { from: 23.92, to: 30.88, back: null, el: (<>
-<Drift><Center y={560}><TwoMenus at={0.05} a={{ src: "evidence/t21/daniels.png", size: [2880, 1800], crop: { x: 475, y: 332, w: 900, h: 571 }, mark: { x: 1207, y: 597, w: 534, h: 42, at: 2.24 }, name: "DANIEL'S BROILER · SEATTLE", tag: "→ KEPT BY THE COMPANY", tagAt: 2.24, tagColor: C6.loss }} b={{ ...{ src: "evidence/t21/firn.png", size: [2880, 1800], crop: { x: 1299, y: 308, w: 900, h: 571 }, mark: { x: 1526, y: 574, w: 446, h: 38, at: 5.68 }, name: "FIRN · SEATTLE", tag: "→ PAID TO THE STAFF", tagAt: 5.68, tagColor: C6.money }, at: 3.42 }} /></Center><Center y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={-0.4} size={42} color={C6.accent}>SAME 20% SERVICE CHARGE</Label6></Plate6></In></Center></Drift>
+<Drift><Center y={560}><TwoMenus at={0.05} pw={860} ph={200} a={{ src: "evidence/t21/daniels-foot.png", size: [2760, 195], crop: { x: 435, y: 0, w: 860, h: 200 }, mark: { x: 1147, y: 47, w: 534, h: 42, at: 2.24 }, name: "DANIEL'S BROILER · SEATTLE", tag: "→ KEPT BY THE COMPANY", tagAt: 2.24, tagColor: C6.loss }} b={{ ...{ src: "evidence/t21/firn-foot.png", size: [2620, 130], crop: { x: 1209, y: 0, w: 860, h: 200 }, mark: { x: 1416, y: 34, w: 446, h: 38, at: 5.68 }, name: "FIRN · SEATTLE", tag: "→ PAID TO THE STAFF", tagAt: 5.68, tagColor: C6.money }, at: 3.42 }} /></Center><Center y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={-0.4} size={42} color={C6.accent}>SAME 20% SERVICE CHARGE</Label6></Plate6></In></Center></Drift>
 </>) },
   { from: 30.88, to: 33.04, back: null, el: (<>
 <LiveSeq dir="t21live" dur={2.16} src="ILLUSTRATIVE FOOTAGE · NBC BAY AREA" clips={[{ f: "jb-kitchen", len: 3.9 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={46} color={C6.accent}>THE COOKS · THE SERVERS</Label6></Plate6></In></Center>
@@ -41,7 +41,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t21live" dur={2.98} src="ILLUSTRATIVE FOOTAGE · TODAY · GULF COAST NEWS" clips={[{ f: "cb-hand", len: 1.5 }, { f: "dd-receipt", len: 1.9, at: 1.35 }]} /><Center x={960} y={150}><In at={0.1} out={1.7} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={46} color={C6.accent}>THE SHORT ANSWER</Label6></Plate6></In></Center>
 </>) },
   { from: 41.46, to: 46.9, back: null, el: (<>
-<Evidence src="evidence/t21/daniels.png" size={[2880, 1800]} dur={5.44} frame="screen" marks={[{ x: 690, y: 597, w: 470, h: 42, at: 3.32 }]} zoom={0.8} source="DANIEL'S BROILER · MENU PAGE · 2026" url="danielsbroiler.com" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={5.44} frame="strip" marks={[{ x: 630, y: 47, w: 470, h: 42, at: 3.32 }]} focus={{ x: 630, y: 47, w: 470, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 46.9, to: 50.14, back: null, el: (<>
 <LiveSeq dir="t21live" dur={3.24} src="ILLUSTRATIVE FOOTAGE · FOX 13 TAMPA BAY" clips={[{ f: "tb-white2", len: 4.5 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={56} color={C6.accent}>WHY ADMIT IT?</Label6></Plate6></In></Center>
@@ -50,7 +50,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t21live" dur={2.5} src="ILLUSTRATIVE FOOTAGE · CBS12 WPEC · CBS MORNINGS" clips={[{ f: "at-insert", len: 2.3 }, { f: "tf-tap", len: 3.3, at: 1.2 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={44} color={C6.accent}>HOW IT FEELS AT THE TABLE</Label6></Plate6></In></Center>
 </>) },
   { from: 52.64, to: 59.72, back: null, el: (<>
-<LiveSeq dir="t21live" dur={7.08} src="ILLUSTRATIVE FOOTAGE · CBS12 WPEC · FOX 13 TAMPA BAY" clips={[{ f: "at-patio", len: 2.3 }, { f: "at-prep", len: 2.1, at: 2.15 }, { f: "tb-older", len: 2.2, at: 3.7 }, { f: "tb-white", len: 4.5, at: 5.75 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={38} color={C6.accent}>SUMMER 2026 · ORLANDO · SPECTRUM NEWS 13</Label6></Plate6></In></Center>
+<LiveSeq dir="t21live" dur={7.08} src="ILLUSTRATIVE FOOTAGE · CBS12 WPEC · FOX 13 TAMPA BAY" clips={[{ f: "at-patio", len: 2.3 }, { f: "at-patio2", len: 4.5, at: 2.15 }, { f: "tb-older", len: 2.2, at: 3.7 }, { f: "tb-white", len: 4.5, at: 5.75 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={38} color={C6.accent}>SUMMER 2026 · ORLANDO · SPECTRUM NEWS 13</Label6></Plate6></In></Center>
 </>) },
   { from: 59.72, to: 64.66, back: null, el: (<>
 <Evidence src="evidence/t21/angelet.png" size={[2880, 1800]} dur={4.94} frame="screen" marks={[{ x: 867, y: 669, w: 138, h: 48, at: 0.98 }]} focus={{ x: 460, y: 640, w: 1940, h: 330 }} zoom={0.9} source="SPECTRUM NEWS 13 · ORLANDO · 2026" url="mynews13.com" />
@@ -74,16 +74,16 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t21live" dur={4.88} src="ILLUSTRATIVE FOOTAGE · GULF COAST NEWS" clips={[{ f: "dd-street", len: 4.5 }, { f: "dd-room", len: 2.6, at: 2.43 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={38} color={C6.accent}>A STEAKHOUSE · 2ND FLOOR · HYATT REGENCY</Label6></Plate6></In></Center>
 </>) },
   { from: 97.16, to: 100.02, back: null, el: (<>
-<Evidence src="evidence/t21/daniels.png" size={[2880, 1800]} dur={2.86} frame="screen" focus={{ x: 100, y: 560, w: 2400, h: 140 }} zoom={0.85} source="DANIEL'S BROILER · MENU PAGE · 2026" url="danielsbroiler.com" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={2.86} frame="strip" zoom={0.75} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 100.02, to: 103.58, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={3.56} frame="shot" marks={[{ x: 78, y: 47, w: 535, h: 42, at: 0.92 }]} focus={{ x: 78, y: 47, w: 535, h: 42 }} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={3.56} frame="strip" marks={[{ x: 78, y: 47, w: 535, h: 42, at: 0.92 }]} focus={{ x: 78, y: 47, w: 535, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 103.58, to: 108.46, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={4.88} frame="shot" marks={[{ x: 630, y: 47, w: 470, h: 42, at: 2.58 }]} focus={{ x: 630, y: 47, w: 470, h: 42 }} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={4.88} frame="strip" marks={[{ x: 630, y: 47, w: 470, h: 42, at: 2.58 }]} focus={{ x: 630, y: 47, w: 470, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 108.46, to: 111.86, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={3.4} frame="shot" marks={[{ x: 1147, y: 47, w: 534, h: 42, at: 0.05 }]} focus={{ x: 1147, y: 47, w: 534, h: 42 }} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={3.4} frame="strip" marks={[{ x: 1147, y: 47, w: 534, h: 42, at: 0.05 }]} focus={{ x: 1147, y: 47, w: 534, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 111.86, to: 114.74, back: null, el: (<>
 <LiveSeq dir="t21live" dur={2.88} src="ILLUSTRATIVE FOOTAGE · NBC 5 CHICAGO · NBC BAY AREA" clips={[{ f: "hs-spike", len: 2.1 }, { f: "jb-spike", len: 4.0, at: 1.5 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={46} color={C6.accent}>SCHWARTZ BROTHERS = THE OWNER</Label6></Plate6></In></Center>
@@ -95,7 +95,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t21live" dur={5.7} src="ILLUSTRATIVE FOOTAGE · CBS12 WPEC · TODAY" clips={[{ f: "at-server", len: 4.0 }, { f: "cb-server", len: 2.9, at: 3.56 }]} /><Center x={960} y={150}><In at={3.56} from="fade"><Plate6 at={3.56}><Label6 at={3.56-0.5} size={46} color={C6.accent}>READ THE NEXT LINE</Label6></Plate6></In></Center>
 </>) },
   { from: 124.12, to: 128.84, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={4.72} frame="shot" marks={[{ x: 354, y: 95, w: 178, h: 42, at: 1.36 }]} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={4.72} frame="strip" marks={[{ x: 354, y: 95, w: 178, h: 42, at: 1.36 }]} focus={{ x: 354, y: 95, w: 178, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 128.84, to: 133.88, back: null, el: (<>
 <LiveSeq dir="t21live" dur={5.04} src="ILLUSTRATIVE FOOTAGE · CBS12 WPEC · WASHINGTON EXAMINER" clips={[{ f: "at-server2", len: 4.0 }, { f: "rb-waiter", len: 4.0, at: 2.98 }]} /><Center x={960} y={150}><In at={2.98} from="fade"><Plate6 at={2.98}><Label6 at={2.98-0.5} size={46} color={C6.accent}>PAID · JUST NOT FROM THE 20%</Label6></Plate6></In></Center>
@@ -104,7 +104,7 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t21live" dur={5.02} src="ILLUSTRATIVE FOOTAGE · TODAY · 7NEWS DC" clips={[{ f: "cb-pos", len: 2.9 }, { f: "ww-pos", len: 4.4, at: 1.9 }]} /><Center x={960} y={150}><In at={0.1} out={1.9} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={42} color={C6.accent}>THE COMPANY COLLECTS IT</Label6></Plate6></In></Center><Center x={960} y={150}><In at={1.9} from="fade"><Plate6 at={1.9}><Label6 at={1.9-0.5} size={46} color={C6.accent}>THE COMPANY DECIDES THE PAY</Label6></Plate6></In></Center>
 </>) },
   { from: 138.9, to: 144.76, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={5.86} frame="shot" marks={[{ x: 2064, y: 95, w: 264, h: 42, at: 3.94 }]} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={5.86} frame="strip" marks={[{ x: 2064, y: 95, w: 264, h: 42, at: 3.94 }]} focus={{ x: 2064, y: 95, w: 264, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 144.76, to: 153.48, back: (<><Stock6 n={7} dur={8.72} dim={0} graphics={true} />
 <Stock6 n={13} from={4.32} dur={8.72} dim={0} graphics={true} /></>), el: (<>
@@ -114,25 +114,25 @@ const BEATS: Beat[] = [
 <Evidence src="evidence/t21/firn.png" size={[2880, 1800]} dur={6.76} frame="screen" zoom={0.75} source="FIRN · POPULUS SEATTLE · MENU · 2026" url="populusseattle.com" />
 </>) },
   { from: 160.24, to: 165.14, back: null, el: (<>
-<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={4.9} frame="shot" marks={[{ x: 616, y: 34, w: 306, h: 38, at: 3.04 }]} zoom={1.1} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
+<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={4.9} frame="strip" marks={[{ x: 616, y: 34, w: 306, h: 38, at: 3.04 }]} focus={{ x: 616, y: 34, w: 306, h: 38 }} zoom={1.6} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
 </>) },
   { from: 165.14, to: 172.3, back: null, el: (<>
-<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={7.16} frame="shot" marks={[{ x: 1416, y: 34, w: 446, h: 38, at: 5.3 }]} focus={{ x: 1416, y: 34, w: 446, h: 38 }} zoom={1.1} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
+<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={7.16} frame="strip" marks={[{ x: 1416, y: 34, w: 446, h: 38, at: 5.3 }]} focus={{ x: 1416, y: 34, w: 446, h: 38 }} zoom={1.6} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
 </>) },
   { from: 172.3, to: 175.32, back: null, el: (<>
-<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={3.02} frame="shot" marks={[{ x: 2170, y: 34, w: 226, h: 38, at: 1.22 }]} focus={{ x: 2170, y: 34, w: 226, h: 38 }} zoom={1.1} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
+<LiveSeq dir="t21live" dur={3.02} src="ILLUSTRATIVE FOOTAGE · NBC BAY AREA · CBS12 WPEC" clips={[{ f: "jb-plating", len: 2.9 }, { f: "at-prep", len: 2.1, at: 2.0 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={40} color={C6.accent}>ON THE MENU: “…SERVICE AND CULINARY TEAMS”</Label6></Plate6></In></Center>
 </>) },
   { from: 175.32, to: 179.92, back: null, el: (<>
 <LiveSeq dir="t21live" dur={4.6} src="ILLUSTRATIVE FOOTAGE · 10 TAMPA BAY · NBC BAY AREA" clips={[{ f: "pe-kitchen", len: 4.3 }, { f: "jb-pan", len: 4.2, at: 2.22 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={50} color={C6.accent}>CULINARY = THE KITCHEN</Label6></Plate6></In></Center>
 </>) },
   { from: 179.92, to: 185.32, back: null, el: (<>
-<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={5.4} frame="shot" marks={[{ x: 264, y: 72, w: 208, h: 38, at: 4.2 }]} focus={{ x: 264, y: 72, w: 208, h: 38 }} zoom={1.1} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
+<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={5.4} frame="strip" marks={[{ x: 264, y: 72, w: 208, h: 38, at: 4.2 }]} focus={{ x: 264, y: 72, w: 208, h: 38 }} zoom={1.6} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
 </>) },
   { from: 185.32, to: 189.74, back: null, el: (<>
-<Evidence src="evidence/t21/firn-foot.png" size={[2620, 130]} dur={4.42} frame="shot" marks={[{ x: 1062, y: 72, w: 186, h: 38, at: 3.08 }]} focus={{ x: 1062, y: 72, w: 186, h: 38 }} zoom={1.1} source="FIRN · POPULUS SEATTLE · MENU · 2026" />
+<LiveSeq dir="t21live" dur={4.42} src="ILLUSTRATIVE FOOTAGE · NBC BAY AREA · NBC 5 CHICAGO" clips={[{ f: "jb-bartender", len: 3.3 }, { f: "hs-eat", len: 2.4, at: 2.2 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={40} color={C6.accent}>ON THE MENU: TIPS 100% TO THE HOURLY TEAM</Label6></Plate6></In></Center>
 </>) },
   { from: 189.74, to: 198.4, back: null, el: (<>
-<Drift><Center y={560}><TwoMenus at={0.05} a={{ src: "evidence/t21/firn.png", size: [2880, 1800], crop: { x: 1299, y: 308, w: 900, h: 571 }, mark: { x: 1526, y: 574, w: 446, h: 38, at: 0.3 }, name: "FIRN · SEATTLE", tag: "→ PAID TO THE STAFF", tagAt: 2.62, tagColor: C6.money }} b={{ ...{ src: "evidence/t21/daniels.png", size: [2880, 1800], crop: { x: 475, y: 332, w: 900, h: 571 }, mark: { x: 1207, y: 597, w: 534, h: 42, at: 4.9 }, name: "DANIEL'S BROILER · SEATTLE", tag: "→ KEPT BY THE COMPANY", tagAt: 4.9, tagColor: C6.loss }, at: 4.9 }} /></Center></Drift>
+<Drift><Center y={560}><TwoMenus at={0.05} pw={860} ph={200} a={{ src: "evidence/t21/firn-foot.png", size: [2620, 130], crop: { x: 1209, y: 0, w: 860, h: 200 }, mark: { x: 1416, y: 34, w: 446, h: 38, at: 0.3 }, name: "FIRN · SEATTLE", tag: "→ PAID TO THE STAFF", tagAt: 2.62, tagColor: C6.money }} b={{ ...{ src: "evidence/t21/daniels-foot.png", size: [2760, 195], crop: { x: 435, y: 0, w: 860, h: 200 }, mark: { x: 1147, y: 47, w: 534, h: 42, at: 4.9 }, name: "DANIEL'S BROILER · SEATTLE", tag: "→ KEPT BY THE COMPANY", tagAt: 4.9, tagColor: C6.loss }, at: 4.9 }} /></Center></Drift>
 </>) },
   { from: 198.4, to: 204.32, tag: [4, "The Case for the Fee", true], hard: true, back: (<><Stock6 n={12} dur={5.92} dim={0} graphics={true} />
 <Stock6 n={9} from={4.6} dur={5.92} dim={0} graphics={true} /></>), el: (<>
@@ -161,22 +161,22 @@ const BEATS: Beat[] = [
 <Center y={480}><Words text="Does anybody tell you how?" at={1.54} size={96} maxW={1500} hl={["tell"]} /></Center>
 </>) },
   { from: 251.12, to: 254.88, tag: [5, "Washington", true], hard: true, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={3.76} frame="shot" marks={[{ x: 1147, y: 47, w: 534, h: 42, at: 1.34 }]} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={3.76} frame="strip" marks={[{ x: 1147, y: 47, w: 534, h: 42, at: 1.34 }]} focus={{ x: 1147, y: 47, w: 534, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 254.88, to: 265.36, back: null, el: (<>
 <LiveSeq dir="t21live" dur={10.48} src="ILLUSTRATIVE FOOTAGE · FOX 13 SEATTLE · NBC BAY AREA" clips={[{ f: "sl-tap", len: 2.1 }, { f: "jb-bar", len: 4.5, at: 1.95 }, { f: "sl-patio", len: 2.2, at: 5.3 }, { f: "sl-food", len: 2.2, at: 7.35 }, { f: "ww-counter", len: 4.1, at: 9.4 }]} /><Center x={960} y={150}><In at={0.2} out={7.98} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={40} color={C6.accent}>WASHINGTON: SOMEBODY HAS TO TELL YOU</Label6></Plate6></In></Center><Center x={960} y={150}><In at={7.98} from="fade"><Plate6 at={7.98}><Label6 at={7.98-0.5} size={46} color={C6.accent}>NOT JUST GOOD MANNERS</Label6></Plate6></In></Center>
 </>) },
   { from: 265.36, to: 274.24, back: null, el: (<>
-<Evidence src="evidence/t21/rcw-foot.png" size={[2780, 170]} dur={8.88} frame="shot" marks={[{ x: 2120, y: 96, w: 205, h: 34, at: 7.48 }]} focus={{ x: 2120, y: 96, w: 205, h: 34 }} zoom={1.1} source="RCW 49.46.160 · WASHINGTON STATE LAW" />
+<Evidence src="evidence/t21/rcw-foot.png" size={[2780, 170]} dur={8.88} frame="strip" marks={[{ x: 2120, y: 96, w: 205, h: 34, at: 7.48 }]} focus={{ x: 2120, y: 96, w: 205, h: 34 }} zoom={1.6} source="RCW 49.46.160 · WASHINGTON STATE LAW" />
 </>) },
   { from: 274.24, to: 278.32, back: null, el: (<>
-<Evidence src="evidence/t21/rcw-foot.png" size={[2780, 170]} dur={4.08} frame="shot" marks={[{ x: 188, y: 132, w: 546, h: 34, at: 0.05 }, { x: 1062, y: 132, w: 310, h: 34, at: 1.1 }]} zoom={1.1} source="RCW 49.46.160 · WASHINGTON STATE LAW" />
+<Evidence src="evidence/t21/rcw-foot.png" size={[2780, 170]} dur={4.08} frame="strip" marks={[{ x: 188, y: 132, w: 546, h: 34, at: 0.05 }, { x: 1062, y: 132, w: 310, h: 34, at: 1.1 }]} focus={{ x: 188, y: 132, w: 1184, h: 34 }} zoom={1.39} source="RCW 49.46.160 · WASHINGTON STATE LAW" />
 </>) },
   { from: 278.32, to: 287.32, back: null, el: (<>
 <Evidence src="evidence/t21/ols-p1.png" size={[1700, 2200]} dur={9.0} frame="screen" marks={[{ x: 620, y: 1298, w: 338, h: 31, at: 3.66 }]} zoom={0.9} source="SEATTLE OFFICE OF LABOR STANDARDS" url="seattle.gov" />
 </>) },
   { from: 287.32, to: 291.7, back: null, el: (<>
-<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={4.38} frame="shot" marks={[{ x: 630, y: 47, w: 470, h: 42, at: 2.84 }]} zoom={1.1} source="DANIEL'S BROILER · MENU PAGE · 2026" />
+<Evidence src="evidence/t21/daniels-foot.png" size={[2760, 195]} dur={4.38} frame="strip" marks={[{ x: 630, y: 47, w: 470, h: 42, at: 2.84 }]} focus={{ x: 630, y: 47, w: 470, h: 42 }} zoom={1.6} source="DANIEL'S BROILER · MENU PAGE · 2026" />
 </>) },
   { from: 291.7, to: 296.46, back: null, el: (<>
 <LiveSeq dir="t21live" dur={4.76} src="ILLUSTRATIVE FOOTAGE · TODAY · FOX 13 TAMPA BAY" clips={[{ f: "cb-hand", len: 1.5 }, { f: "cb-crowd", len: 1.9, at: 1.35 }, { f: "tb-reader", len: 3.2, at: 2.4 }]} /><Center x={960} y={150}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={48} color={C6.accent}>YOU READ IT BEFORE YOU PAY</Label6></Plate6></In></Center>
@@ -233,7 +233,7 @@ const BEATS: Beat[] = [
 <Center y={400}><Words text="Vicki Parmelee" at={0.1} size={104} maxW={1500} hl={[]} /></Center><Center y={540}><In at={0.9} from="fade"><Words text="Jumby Bay Island Grill · Jupiter, Fla." at={0.9} size={58} maxW={1500} hl={[]} /></In></Center><Source6 at={0.3}>FOX NEWS · 2026</Source6>
 </>) },
   { from: 402.94, to: 410.5, back: null, el: (<>
-<LiveSeq dir="t21live" dur={7.56} src="ILLUSTRATIVE FOOTAGE · NBC 5 CHICAGO · GULF COAST NEWS" clips={[{ f: "hs-taco", len: 1.9 }, { f: "hs-receipt", len: 4.5, at: 1.75 }, { f: "dd-pitcher", len: 1.6, at: 3.72 }, { f: "dd-street", len: 4.5, at: 5.17 }]} /><Center x={960} y={150}><In at={1.22} out={3.72} from="fade"><Plate6 at={1.22}><Label6 at={1.22-0.5} size={50} color={C6.accent}>RAISE MENU PRICES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.72} from="fade"><Plate6 at={3.72}><Label6 at={3.72-0.5} size={46} color={C6.accent}>RATHER THAN A FEE AT THE END</Label6></Plate6></In></Center>
+<LiveSeq dir="t21live" dur={7.56} src="ILLUSTRATIVE FOOTAGE · NBC 5 CHICAGO · GULF COAST NEWS" clips={[{ f: "hs-taco", len: 1.9 }, { f: "hs-burger", len: 4.5, at: 1.75 }, { f: "dd-pitcher", len: 1.6, at: 3.72 }, { f: "dd-street", len: 4.5, at: 5.17 }]} /><Center x={960} y={150}><In at={1.22} out={3.72} from="fade"><Plate6 at={1.22}><Label6 at={1.22-0.5} size={50} color={C6.accent}>RAISE MENU PRICES</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.72} from="fade"><Plate6 at={3.72}><Label6 at={3.72-0.5} size={46} color={C6.accent}>RATHER THAN A FEE AT THE END</Label6></Plate6></In></Center>
 </>) },
   { from: 410.5, to: 418.66, back: (<><Stock6 n={14} dur={8.16} dim={0.7} graphics={true} /></>), el: (<>
 <Center y={520}><QuoteCard at={0.05} text="People see that as a gotcha, and that last impression is what they remember and share online." who="VICKI PARMELEE · JUMBY BAY ISLAND GRILL" src="FOX NEWS · 2026" size={62} w={1500} /></Center>
@@ -270,13 +270,13 @@ const BEATS: Beat[] = [
 <Center y={470}><Words text="Service charge · Operations fee · Admin fee · Living wage surcharge" at={0.05} size={66} maxW={1500} hl={[]} /></Center><Center y={760}><In at={7.5} from="fade"><Words text="Read the sentence next to it." at={7.5} size={64} maxW={1500} hl={["Read"]} /></In></Center><Source6 at={0.3}>ILLUSTRATIVE FOOTAGE</Source6>
 </>) },
   { from: 480.16, to: 495.14, back: null, el: (<>
-<LiveSeq dir="t21live" dur={14.98} src="ILLUSTRATIVE FOOTAGE · CBS MORNINGS · CBS12 WPEC" clips={[{ f: "tf-tap", len: 3.3 }, { f: "tf-pos3", len: 2.2, at: 3.15 }, { f: "tf-phone", len: 4.0, at: 5.2 }, { f: "at-insert", len: 2.3, at: 8.48 }, { f: "at-patio2", len: 4.5, at: 10.63 }, { f: "cb-red", len: 1.6, at: 13.53 }]} /><Center x={960} y={150}><In at={0.1} out={8.48} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={56} color={C6.accent}>2 · WHO KEEPS IT?</Label6></Plate6></In></Center><Center x={960} y={150}><In at={8.48} out={12.8} from="fade"><Plate6 at={8.48}><Label6 at={8.48-0.5} size={42} color={C6.accent}>ELSEWHERE: A FOOTNOTE · OR ASK</Label6></Plate6></In></Center><Center x={960} y={150}><In at={12.8} from="fade"><Plate6 at={12.8}><Label6 at={12.8-0.5} size={56} color={C6.accent}>ASKING IS ALLOWED</Label6></Plate6></In></Center>
+<LiveSeq dir="t21live" dur={14.98} src="ILLUSTRATIVE FOOTAGE · CBS MORNINGS · CBS12 WPEC" clips={[{ f: "tf-tap", len: 3.3 }, { f: "tf-pos3", len: 2.2, at: 3.15 }, { f: "tf-phone", len: 4.0, at: 5.2 }, { f: "at-insert", len: 2.3, at: 8.48 }, { f: "at-server2", len: 4.0, at: 10.63 }, { f: "cb-red", len: 1.6, at: 13.53 }]} /><Center x={960} y={150}><In at={0.1} out={8.48} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={56} color={C6.accent}>2 · WHO KEEPS IT?</Label6></Plate6></In></Center><Center x={960} y={150}><In at={8.48} out={12.8} from="fade"><Plate6 at={8.48}><Label6 at={8.48-0.5} size={42} color={C6.accent}>ELSEWHERE: A FOOTNOTE · OR ASK</Label6></Plate6></In></Center><Center x={960} y={150}><In at={12.8} from="fade"><Plate6 at={12.8}><Label6 at={12.8-0.5} size={56} color={C6.accent}>ASKING IS ALLOWED</Label6></Plate6></In></Center>
 </>) },
   { from: 495.14, to: 498.7, back: null, el: (<>
 <LiveSeq dir="t21live" dur={3.56} src="ILLUSTRATIVE FOOTAGE · CBS MORNINGS · TODAY" clips={[{ f: "tf-reader", len: 3.4 }, { f: "cb-hand", len: 1.5, at: 2.2 }]} /><Center x={960} y={150}><In at={0.1} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={46} color={C6.accent}>3 · THE SENTENCE ABOUT TIPPING</Label6></Plate6></In></Center>
 </>) },
   { from: 498.7, to: 503.48, back: null, el: (<>
-<Drift><Center y={560}><TwoMenus at={0.05} a={{ src: "evidence/t21/daniels.png", size: [2880, 1800], crop: { x: 1806, y: 380, w: 900, h: 571 }, mark: { x: 2124, y: 645, w: 264, h: 42, at: 3.06 }, name: "DANIEL'S BROILER · SEATTLE", tag: "TIP: “PURELY OPTIONAL”", tagAt: 0.3, tagColor: C6.accent }} b={{ ...{ src: "evidence/t21/firn.png", size: [2880, 1800], crop: { x: 28, y: 346, w: 900, h: 571 }, mark: { x: 374, y: 612, w: 208, h: 38, at: 3.06 }, name: "FIRN · SEATTLE", tag: "TIP: “NOT EXPECTED”", tagAt: 0.6, tagColor: C6.accent }, at: 0.4 }} /></Center></Drift>
+<Drift><Center y={560}><TwoMenus at={0.05} pw={860} ph={200} a={{ src: "evidence/t21/daniels-foot.png", size: [2760, 195], crop: { x: 1766, y: 0, w: 860, h: 200 }, mark: { x: 2064, y: 95, w: 264, h: 42, at: 3.06 }, name: "DANIEL'S BROILER · SEATTLE", tag: "TIP: “PURELY OPTIONAL”", tagAt: 0.3, tagColor: C6.accent }} b={{ ...{ src: "evidence/t21/firn-foot.png", size: [2620, 130], crop: { x: 0, y: 0, w: 860, h: 200 }, mark: { x: 264, y: 72, w: 208, h: 38, at: 3.06 }, name: "FIRN · SEATTLE", tag: "TIP: “NOT EXPECTED”", tagAt: 0.6, tagColor: C6.accent }, at: 0.4 }} /></Center></Drift>
 </>) },
   { from: 503.48, to: 509.24, back: null, el: (<>
 <LiveSeq dir="t21live" dur={5.76} src="ILLUSTRATIVE FOOTAGE · 10 TAMPA BAY · TODAY" clips={[{ f: "pe-server", len: 2.3 }, { f: "pe-dining", len: 2.6, at: 2.15 }, { f: "cb-waiter", len: 1.2, at: 3.44 }, { f: "cb-patio", len: 1.6, at: 4.49 }]} /><Center x={960} y={150}><In at={0.1} out={3.44} from="fade"><Plate6 at={0.1}><Label6 at={0.1-0.5} size={46} color={C6.accent}>FEE → STAFF + GOOD SERVICE</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.44} from="fade"><Plate6 at={3.44}><Label6 at={3.44-0.5} size={48} color={C6.accent}>A BLANK TIP LINE IS FINE</Label6></Plate6></In></Center>

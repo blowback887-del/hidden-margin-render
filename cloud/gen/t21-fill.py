@@ -17,6 +17,8 @@ LL = json.load(open(f"{R}/cloud/gen/t21-live-lens.json"))
 s = open(f"{R}/src/videos/T21Fee.tsx").read()
 beats = re.findall(r"\{ from: ([\d.]+), to: ([\d.]+), (.*?)</>\) \},", s, re.S)
 assert len(beats) == len(starts), (len(beats), len(starts))
+# чеки с конкретным сбором (Health Insurance 3% и т. п.) не ставим заполнителем: рядом с чужой историей они читаются как её чек
+NOFILL = set("hs-receipt hs-receipt2 dd-receipt".split())
 FACELESS = set("at-insert at-cash at-prep cb-hand cb-sign cb-pos dd-espresso dd-glass dd-pitcher dd-receipt dd-street hs-burger hs-griddle hs-receipt hs-receipt2 hs-spike hs-taco jb-pad jb-pan jb-spike rb-cash rb-jar rb-table sl-tap sl-food tb-tip tb-total tb-wine tb-reader tf-phone tf-reader tf-tap ww-printer tb-glasses".split())
 NO_NAMES = ("Angelet", "no notification", "She told Fox News")
 parsed = []
@@ -50,7 +52,7 @@ for p in parsed:
             else:
                 here = {x[0] for x in items}
                 ch = f.split("-")[0]
-                cands = [k for k in LL if k not in here and k != prev_last and uses.get(k, 0) < 3 and (not faceless or k in FACELESS)]
+                cands = [k for k in LL if k not in here and k != prev_last and uses.get(k, 0) < 3 and k not in NOFILL and (not faceless or k in FACELESS)]
                 cands.sort(key=lambda k: (k.split("-")[0] != ch, uses.get(k, 0), -LL[k]))
                 if not cands: print("no filler for", st, f); i += 1; continue
                 g = cands[0]; uses[g] = uses.get(g, 0) + 1
