@@ -1,0 +1,106 @@
+[
+ {
+  "id": "F01",
+  "claim": "Example: $100 dinner + 20% service charge = $120; another 20% tip on $100 = $140, before tax",
+  "url": "https://www.danielsbroiler.com/pages/locations-daniels-downtown",
+  "where": "own arithmetic on the 20% rate shown in both menus (F02, F04)",
+  "scope": "illustrative order, before tax; not a real receipt",
+  "verified": true
+ },
+ {
+  "id": "F02",
+  "claim": "Daniel's Broiler: 20% service charge included; 100% retained by Schwartz Brothers Restaurants",
+  "url": "https://www.danielsbroiler.com/pages/locations-daniels-downtown",
+  "where": "Downtown location page, menu note in capitals; 808 Howell St, 2nd floor Hyatt Regency Seattle",
+  "scope": "Seattle, checked 14.12.2026; restaurant statement",
+  "verified": true
+ },
+ {
+  "id": "F03",
+  "claim": "Daniel's servers paid base wage + separate commission on sales; additional gratuity not expected and purely optional",
+  "url": "https://www.danielsbroiler.com/pages/locations-daniels-downtown",
+  "where": "same menu note, following lines",
+  "scope": "Seattle, 14.12.2026; do not say servers get nothing",
+  "verified": true
+ },
+ {
+  "id": "F04",
+  "claim": "Firn: 20% service charge added to all checks; 100% distributed to service and culinary teams; additional gratuities not expected, also 100% to hourly team",
+  "url": "https://populusseattle.com/firn-menu/",
+  "where": "Firn menu page, service charge note; 100 S. King St (Populus hotel); PDF menu 04.2026",
+  "scope": "Seattle, 14.12.2026; restaurant statement",
+  "verified": true
+ },
+ {
+  "id": "F05",
+  "claim": "Jayson Angelet quote 'If there's no notification...' and 'if they're upfront about it... it's your choice to eat there'",
+  "url": "https://mynews13.com/fl/orlando/news/2026/07/03/florida-law-now-requires-restaurants-to-disclose-service-charges-before-customer-s-order",
+  "where": "Spectrum News 13, Randy Rauch, 03.07.2026, paragraphs on Angelet",
+  "scope": "Orlando, customer at Latin Square Cuisine; age not given",
+  "verified": true
+ },
+ {
+  "id": "F06",
+  "claim": "Geoff Davis (Burdell, Oakland) quote 'People want tips so they can not tip...'; 20% charge; flood of nasty reviews",
+  "url": "https://www.yahoo.com/news/articles/california-restaurants-fee-sparks-anger-021559299.html",
+  "where": "LA Times, Suhauna Hussain, 19.02.2026 (Yahoo reprint)",
+  "scope": "Oakland CA, 2026; owner's view",
+  "verified": true
+ },
+ {
+  "id": "F07",
+  "claim": "Washington law: menu and itemized receipt must disclose % of automatic service charge paid directly to serving employees",
+  "url": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20.%2046%20%20CHAPTER/RCW%20%2049%20.%2046%20.160.htm",
+  "where": "RCW 49.46.160(1)",
+  "scope": "Washington state; law, not advice",
+  "verified": true
+ },
+ {
+  "id": "F08",
+  "claim": "Seattle OLS: 'The disclosure must appear on itemized receipts and on any menus'",
+  "url": "https://www.seattle.gov/documents/Departments/LaborStandards/22_0316_WTO_ServiceCharges.pdf",
+  "where": "OLS service charges guidance, rev. 16.03.2022",
+  "scope": "Seattle",
+  "verified": true
+ },
+ {
+  "id": "F09",
+  "claim": "Duffy's Sports Grill: 3% operations fee; October inspection at a West Palm Beach location: on menu, not properly on receipt; Duffy's announced it ended the fee; Fox asked for comment, reason not given",
+  "url": "https://www.foxnews.com/food-drink/restaurant-admin-fees-spark-backlash-diners-question-what-theyre-paying",
+  "where": "Fox News, Peter Burke, 09.11.2026, Duffy's paragraphs",
+  "scope": "Florida chain; cause of ending not stated",
+  "verified": true
+ },
+ {
+  "id": "F10",
+  "claim": "Florida from 01.07.2026 (s.509.214, SB 606): amount/percentage and purpose before ordering on menu, website, app; receipt lines for tip, mandatory gratuity, other charges, tax; fees not banned",
+  "url": "https://www.foxrothschild.com/publications/floridas-expansion-of-fee-reporting-takes-effect-on-july-1-2026",
+  "where": "Fox Rothschild 06.05.2026; also Bay News 9 03.07.2026",
+  "scope": "Florida; disclosure law, not ban",
+  "verified": true
+ },
+ {
+  "id": "F11",
+  "claim": "Colorado from 01.01.2026 (HB25-1090): mandatory service charge clearly disclosed with how it is distributed",
+  "url": "https://leg.colorado.gov/bills/HB25-1090",
+  "where": "bill summary as signed 21.04.2025; Denver Gazette 31.12.2025 quotes text",
+  "scope": "Colorado",
+  "verified": true
+ },
+ {
+  "id": "F12",
+  "claim": "Vicki Parmelee (Jumby Bay Island Grill, Jupiter FL): prefers raising menu prices over surprise fee; 'People see that as a gotcha...'; people feel nickel-and-dimed and tip less",
+  "url": "https://www.foxnews.com/food-drink/restaurant-admin-fees-spark-backlash-diners-question-what-theyre-paying",
+  "where": "Fox News 09.11.2026, Parmelee paragraphs",
+  "scope": "owner's experience; age not given",
+  "verified": true
+ },
+ {
+  "id": "F13",
+  "claim": "'living wage surcharge' used as a fee name",
+  "url": "https://king5.com/article/money/business/seattle-restaurant-responds-ire-living-wage-surcharge/281-f36d9381-78d4-400f-a3c9-3a4307ac450c",
+  "where": "KING 5 article title (Toulouse Petit, Seattle)",
+  "scope": "example of a name only; article undated",
+  "verified": true
+ }
+]

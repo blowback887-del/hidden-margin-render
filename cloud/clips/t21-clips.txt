@@ -1,0 +1,30 @@
+# T21 «сбор 20% и чаевые» — куски для СКАЧАТЬ.bat (строка: имя ссылка от до). Окна широкие: точные секунды Claude выберет после скачивания.
+# Найдены поиском 14.12.2026 по заголовкам. YouTube с сервера Duet не открывается: канал, дату, первые секунды (чужие ролики с лицами) и лицензию проверить после скачивания.
+# Со звуком — только новостные люди по теме. Частных людей — только голосом, без плашки на чужом лице. Ролики блогеров (не новости) в список не брал.
+# --- Флорида: закон с 01.07.2026, сборы, автоматические чаевые ---
+t21-fl-dining-deception https://www.youtube.com/watch?v=AEh2BearOdM 0:00 2:00
+t21-fl-oper-charges https://www.youtube.com/watch?v=MaTf5dS6BZM 0:00 2:00
+t21-fl-20pct-each https://www.youtube.com/watch?v=KE9l87k9rww 0:00 2:00
+t21-fl-force-law https://www.youtube.com/watch?v=ZngQ_yx4n0Y 0:00 2:00
+t21-fl-auto-tips https://www.youtube.com/watch?v=cJAeoOiC8YU 0:00 2:00
+t21-fl-tip-bill https://www.youtube.com/watch?v=N0eVeQ6aPO8 0:00 2:00
+# --- Сиэтл / Вашингтон ---
+t21-sea-livingwage https://www.king5.com/video/money/business/281-3c68b9de-7bf1-4355-b1a3-d41416194dd4 0:00 2:00
+t21-sea-lowtips https://www.youtube.com/watch?v=JCTfAvYQgdA 0:00 2:00
+t21-tipflation https://www.youtube.com/watch?v=Z8BRfdr-JvI 0:00 2:00
+# --- Калифорния: SB 478 / SB 1524, кому идёт сбор ---
+t21-ca-junkfee-ban https://www.youtube.com/watch?v=tmefY9tnhoA 0:00 2:00
+t21-ca-health-surch https://www.youtube.com/watch?v=ZcDW2mr4nJU 0:00 2:00
+t21-ca-sc-ban https://www.youtube.com/watch?v=KiTC_8LuOOs 0:00 2:00
+t21-ca-bills-soar https://www.youtube.com/watch?v=vXctuc3_xe8 0:00 2:00
+t21-la-keep-fee https://www.youtube.com/watch?v=AhTGyZC0QO0 0:00 2:00
+t21-ca-sb478 https://www.youtube.com/watch?v=ZHyGqO-1COg 0:00 2:00
+# --- Колорадо: закон с 01.01.2026 ---
+t21-co-junkfee https://www.youtube.com/watch?v=MlTTdpslwQM 0:00 2:00
+t21-co-newlaw https://www.youtube.com/watch?v=qF7qwvCyZqc 0:00 2:00
+# --- Вашингтон, округ Колумбия: сервисные сборы после Initiative 82 ---
+t21-dc-service-charges https://www.youtube.com/watch?v=3GzPk7dMSm4 0:00 2:00
+t21-dc-wage-war https://www.youtube.com/watch?v=D1BUGgbNDVk 0:00 2:00
+t21-dc-debate https://www.youtube.com/watch?v=YaMF5c3d9kw 0:00 2:00
+t21-dc-rollback https://www.youtube.com/watch?v=ilaJQtroe-Q 0:00 2:00
+t21-dc-extra https://www.youtube.com/watch?v=-ussfKr36vs 0:00 2:00

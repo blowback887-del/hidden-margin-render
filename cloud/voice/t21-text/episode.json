@@ -1,0 +1,27 @@
+{
+ "episode": "T21",
+ "stage": "проверено",
+ "title": "Same 20% Fee. Two Restaurants. Who Gets the Money?",
+ "thumbnail": "WHO GETS IT? + large 20%; American man ~55-60 in a restaurant booth, pen over the bill; no fake receipts or logos (Pavel draws)",
+ "promise": "Same 20% fee at two Seattle restaurants: who gets the money, and do you tip on top",
+ "new_finding": "Daniel's keeps 100% (servers on base + commission), Firn passes 100% to service and kitchen; Washington law makes both print the staff share on menu and receipt; Florida and Colorado now require disclosure too",
+ "next_step": "Claude: accept text and facts, then decide on voice (ElevenLabs needs Pavel's permission)",
+ "first_evidence": "F02",
+ "extra_seconds": 10,
+ "story_review": {
+  "choice": "Viewer sees $120 on the check and a blank tip line: fill it in or not?",
+  "turn": "Daniel's openly prints that it keeps every dollar because Washington law makes it; then pushback: a Florida inspection flags Duffy's 3% fee on the receipt, Duffy's drops it, Florida and Colorado force disclosure",
+  "turn_evidence": "F07",
+  "payoff": "Viewer knows three places to look (menu footnote, who keeps it, the line about tipping on top) and that the blank line is their own decision",
+  "edit": "Weak 0:40 trailer line replaced by a concrete question (why would a restaurant admit it keeps every dollar), answered at the Washington-law scene; three-state recap and receipt-rule list cut to one line each",
+  "check_after": "Studio retention 0:25-0:45 (answer + new question) should hold; watch 5:30-6:40 (Florida law) for a dip"
+ },
+ "reviewed_sha256": "0d4a4c27dbb44d215633833eb5642074885ec1681f5cd947b280f2fbe80a6d27",
+ "files": [
+  "voice.txt",
+  "facts.json",
+  "script.md",
+  "research.md"
+ ],
+ "orders": []
+}
