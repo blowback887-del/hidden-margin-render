@@ -1,0 +1,135 @@
+{
+ "out": "public/broll/t21ev",
+ "sheet": "public/research/t21ev-sheet.jpg",
+ "evidence_out": "public/evidence/t21",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "daniels",
+   "url": "https://www.danielsbroiler.com/pages/locations-daniels-downtown",
+   "find": [
+    "retained by Schwartz Brothers",
+    "20% service charge is included",
+    "base wage",
+    "purely optional",
+    "100% of this service charge"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]"
+   ]
+  },
+  {
+   "name": "firn",
+   "url": "https://populusseattle.com/firn-menu/",
+   "find": [
+    "distributed to our associates",
+    "culinary teams",
+    "added to all checks",
+    "not expected",
+    "hourly team"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]"
+   ]
+  },
+  {
+   "name": "rcw",
+   "url": "https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2049%20%20TITLE/RCW%20%2049%20.%2046%20%20CHAPTER/RCW%20%2049%20.%2046%20.160.htm",
+   "find": [
+    "percentage of the automatic service charge",
+    "itemized receipt",
+    "directly to the employee"
+   ]
+  },
+  {
+   "name": "ols-p1",
+   "url": "https://www.seattle.gov/documents/Departments/LaborStandards/22_0316_WTO_ServiceCharges.pdf",
+   "page": 1,
+   "find": [
+    "The disclosure must appear",
+    "itemized receipts and on any menus",
+    "service charge"
+   ]
+  },
+  {
+   "name": "ols-p2",
+   "url": "https://www.seattle.gov/documents/Departments/LaborStandards/22_0316_WTO_ServiceCharges.pdf",
+   "page": 2,
+   "find": [
+    "The disclosure must appear",
+    "itemized receipts and on any menus",
+    "service charge"
+   ]
+  },
+  {
+   "name": "fox-duffys",
+   "url": "https://www.foxnews.com/food-drink/restaurant-admin-fees-spark-backlash-diners-question-what-theyre-paying",
+   "find": [
+    "West Palm Beach",
+    "operations fee",
+    "Duffy's"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "fox-parmelee",
+   "url": "https://www.foxnews.com/food-drink/restaurant-admin-fees-spark-backlash-diners-question-what-theyre-paying",
+   "find": [
+    "gotcha",
+    "Parmelee",
+    "nickel"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ],
+   "declutter": false
+  },
+  {
+   "name": "angelet",
+   "url": "https://mynews13.com/fl/orlando/news/2026/07/03/florida-law-now-requires-restaurants-to-disclose-service-charges-before-customer-s-order",
+   "find": [
+    "notification",
+    "Angelet",
+    "upfront"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ]
+  },
+  {
+   "name": "davis",
+   "url": "https://www.yahoo.com/news/articles/california-restaurants-fee-sparks-anger-021559299.html",
+   "find": [
+    "can not tip",
+    "pay for the labor somewhere",
+    "Davis"
+   ],
+   "hide": [
+    "[class*=cookie]"
+   ]
+  },
+  {
+   "name": "fl-law",
+   "url": "https://www.foxrothschild.com/publications/floridas-expansion-of-fee-reporting-takes-effect-on-july-1-2026",
+   "find": [
+    "July 1, 2026",
+    "before",
+    "receipt"
+   ]
+  },
+  {
+   "name": "co-bill",
+   "url": "https://leg.colorado.gov/bills/HB25-1090",
+   "find": [
+    "service charge",
+    "distributed",
+    "Protections Against Deceptive Pricing"
+   ]
+  }
+ ]
+}
