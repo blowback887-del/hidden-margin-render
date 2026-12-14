@@ -1,0 +1,41 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.danielsbroiler.com/pages/locations-daniels-downtown",
+ "host": "danielsbroiler.com",
+ "frame": "screen",
+ "finds": {
+  "retained by Schwartz Brothers": [
+   1207,
+   597,
+   534,
+   42
+  ],
+  "20% service charge is included": [
+   138,
+   597,
+   535,
+   42
+  ],
+  "base wage": [
+   414,
+   645,
+   178,
+   42
+  ],
+  "purely optional": [
+   2124,
+   645,
+   264,
+   42
+  ],
+  "100% of this service charge": [
+   690,
+   597,
+   470,
+   42
+  ]
+ }
+}

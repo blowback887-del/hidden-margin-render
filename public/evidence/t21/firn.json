@@ -1,0 +1,41 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://populusseattle.com/firn-menu/",
+ "host": "populusseattle.com",
+ "frame": "screen",
+ "finds": {
+  "distributed to our associates": [
+   1526,
+   574,
+   446,
+   38
+  ],
+  "culinary teams": [
+   2280,
+   574,
+   226,
+   38
+  ],
+  "added to all checks": [
+   726,
+   574,
+   306,
+   38
+  ],
+  "not expected": [
+   374,
+   612,
+   208,
+   38
+  ],
+  "hourly team": [
+   1172,
+   612,
+   186,
+   38
+  ]
+ }
+}

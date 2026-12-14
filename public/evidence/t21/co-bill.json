@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://leg.colorado.gov/bills/HB25-1090",
+ "host": "leg.colorado.gov",
+ "frame": "screen",
+ "finds": {
+  "service charge": [
+   562,
+   647,
+   194,
+   40
+  ],
+  "distributed": [
+   1328,
+   647,
+   148,
+   40
+  ]
+ }
+}
