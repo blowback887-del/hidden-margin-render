@@ -1,0 +1,99 @@
+# name src from dur crop   (src = raw/t21/t21-<src>.mp4, branch raw-t21; crop 0.8 = top 80% kept (cuts lower thirds); 0.9c = centered). No sound anywhere.
+# Rules (pult №36): no anchors/reporters/interviews, no station logos, no restaurant signs; ABC7 list never; DC/Seattle/FL shots are generic halls and checks only,
+#   never presented as Daniel's, Firn or Duffy's. A piece is used no more than 3 times.
+# FOX13 Tampa — tipping bill, 2025
+tb-order fl-tip-bill 37.3 2.3 0.8
+tb-dining fl-tip-bill 45.7 2.3 0.8
+tb-wine fl-tip-bill 48.1 2.9 0.8
+tb-patio fl-tip-bill 51.2 2.4 0.8
+tb-man fl-tip-bill 53.7 2.0 0.8
+tb-tip fl-tip-bill 55.8 1.7 0.8
+tb-older fl-tip-bill 59.5 2.2 0.8
+tb-couple fl-tip-bill 66.6 2.6 0.8
+tb-glasses fl-tip-bill 69.4 2.3 0.8
+tb-reader fl-tip-bill 81.7 3.2 0.8
+tb-total fl-tip-bill 110.4 3.5 0.8
+tb-check fl-tip-bill 114.0 4.5 0.8
+tb-white fl-tip-bill 118.7 4.5 0.8
+tb-white2 fl-tip-bill 123.8 4.5 0.8
+tb-tip1050 fl-tip-bill 128.8 2.0 0.8
+# Gulf Coast News — dining deception
+dd-pitcher fl-dining-deception 33.8 1.6 0.8
+dd-glass fl-dining-deception 35.6 1.5 0.8
+dd-street fl-dining-deception 52.4 4.5 0.8
+dd-room fl-dining-deception 60.5 2.6 0.8
+dd-espresso fl-dining-deception 79.4 3.5 0.8
+dd-receipt fl-dining-deception 83.1 1.9 0.8
+# WUSA9 — service charges (generic halls and receipts only, no DC captions)
+ds-men dc-service-charges 52.1 4 0.8
+# TODAY — restaurant bills soar
+cb-patio ca-bills-soar 4.9 1.6 0.82
+cb-outdoor ca-bills-soar 18.6 1.2 0.82
+cb-waiter ca-bills-soar 20.2 1.2 0.82
+cb-red ca-bills-soar 42.8 1.6 0.82
+cb-crowd ca-bills-soar 57.5 1.9 0.82
+cb-hand ca-bills-soar 60.9 1.5 0.82
+cb-sign ca-bills-soar 78.8 2.3 0.82
+cb-pos ca-bills-soar 81.1 2.9 0.82
+cb-server ca-bills-soar 104.7 3.2 0.82
+cb-menus ca-bills-soar 120.8 1.5 0.82
+cb-patio2 ca-bills-soar 125.8 2.2 0.82
+cb-laugh ca-bills-soar 123.9 1.4 0.82
+# CBS Mornings — tipflation (an ice cream shop in Seattle: payment screens only, never as Daniel's or Firn)
+tf-tap tipflation 45.3 3.3 0.82
+tf-pos3 tipflation 54.0 2.2 0.82
+tf-phone tipflation 102.2 4 0.82
+tf-reader tipflation 109.6 3.4 0.82
+# FOX13 Seattle — streets and bars only, no soccer
+sl-tap sea-lowtips 28.2 2.1 0.74
+sl-patio sea-lowtips 40.0 2.2 0.74
+sl-food sea-lowtips 82.5 2.2 0.74
+# CBS12 WPEC — automatic tips
+at-insert fl-auto-tips 45.2 2.3 0.76
+at-patio fl-auto-tips 52.5 2.3 0.76
+at-server fl-auto-tips 74.6 4 0.76
+at-server2 fl-auto-tips 79.0 4 0.76
+at-patio2 fl-auto-tips 89.9 4.5 0.76
+at-cash fl-auto-tips 94.6 4 0.76
+at-dining fl-auto-tips 100.8 2.5 0.76
+at-dining2 fl-auto-tips 103.4 3 0.76
+at-prep fl-auto-tips 106.6 2.1 0.76
+# NBC Bay Area — junk fee law (kitchen and floor only, no facade)
+jb-pad ca-junkfee-ban 21.2 3.4 0.8
+jb-pos ca-junkfee-ban 24.6 3.7 0.8
+jb-kitchen ca-junkfee-ban 28.5 3.9 0.8
+jb-bar ca-junkfee-ban 32.5 4.5 0.8
+jb-pan ca-junkfee-ban 37.4 4.2 0.8
+jb-bartender ca-junkfee-ban 51.8 3.3 0.8
+jb-plating ca-junkfee-ban 58.6 2.9 0.8
+jb-spike ca-junkfee-ban 94.4 4 0.8
+jb-drink ca-junkfee-ban 137.9 3 0.8
+# 10 Tampa Bay — old bill: halls and kitchen only (no notice, no sign)
+pe-kitchen fl-20pct-each 40.2 4.3 0.8
+pe-dining fl-20pct-each 48.5 2.6 0.8
+pe-server fl-20pct-each 56.7 2.3 0.8
+pe-patio fl-20pct-each 102.2 2.2 0.8
+# NBC Chicago — restaurant surcharges (receipt with a fee line, kitchen, floor)
+hs-receipt ca-health-surch 23.8 4.5 0.76
+hs-receipt2 ca-health-surch 28.0 4 0.76
+hs-griddle ca-health-surch 41.5 3.3 0.76
+hs-spike ca-health-surch 45.0 2.1 0.76
+hs-taco ca-health-surch 47.2 1.9 0.76
+hs-burger ca-health-surch 70.4 4.5 0.76
+hs-clear ca-health-surch 75.3 4 0.76
+hs-patio ca-health-surch 85.9 3.5 0.76
+hs-eat ca-health-surch 93.4 2.4 0.76
+# 7News DC — tipped wage (generic floor and kitchen, no DC captions)
+ww-patio dc-wage-war 42.5 4.5 0.8
+ww-printer dc-wage-war 47.7 1.6 0.8
+ww-counter dc-wage-war 52.2 4.1 0.8
+ww-kitchen dc-wage-war 61.8 3.6 0.8
+ww-pos dc-wage-war 65.7 4.4 0.8
+ww-couple dc-wage-war 70.3 4 0.8
+ww-couple2 dc-wage-war 74.5 4 0.8
+ww-kitchen2 dc-wage-war 80.6 2.3 0.8
+# Washington Examiner — generic money and service shots
+rb-cash dc-rollback 9.1 4 0.9c
+rb-waiter dc-rollback 17.1 4 0.9c
+rb-table dc-rollback 24.7 4 0.9c
+rb-jar dc-rollback 40.7 4 0.9c
