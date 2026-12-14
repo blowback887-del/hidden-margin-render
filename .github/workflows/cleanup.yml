@@ -1,14 +1,20 @@
 name: Cleanup
 
-# Удаляет старые ветки deliver/* (кроме указанной) и все артефакты — освобождает место.
+# Удаляет старые ветки deliver/*, sheets/*, tmp-chunk/*, raw-* и отработавшие рабочие ветки
+# (кроме перечисленных в keep) и все артефакты — освобождает место.
+# Запускается вручную или сам при изменении этого файла.
 on:
   workflow_dispatch:
     inputs:
       keep:
-        description: "Branch to keep (e.g. deliver/Ep10-Topic)"
+        description: "Branches to keep, space-separated (e.g. deliver/T22-Topic raw-t22)"
         required: true
+        default: "deliver/T21-Fee raw-t21"
+  push:
+    branches: [main]
+    paths: [.github/workflows/cleanup.yml]
 
-run-name: "Cleanup (keep ${{ inputs.keep }})"
+run-name: "Cleanup (keep ${{ inputs.keep || 'deliver/T21-Fee raw-t21' }})"
 
 permissions:
   contents: write
@@ -18,13 +24,13 @@ jobs:
   cleanup:
     runs-on: ubuntu-latest
     steps:
-      - name: Delete old deliver branches and artifacts
+      - name: Delete old branches and artifacts
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          KEEP: ${{ inputs.keep }}
+          KEEP: ${{ inputs.keep || 'deliver/T21-Fee raw-t21' }}
         run: |
-          for b in $(gh api "repos/${{ github.repository }}/branches" --paginate --jq '.[].name' | grep -E '^(deliver|tmp-chunk)/'); do
-            [ "$b" = "$KEEP" ] && continue
+          for b in $(gh api "repos/${{ github.repository }}/branches" --paginate --jq '.[].name' | grep -E '^((deliver|tmp-chunk|sheets)/|raw-|evidence-components$|remove-check-render$)'); do
+            case " $KEEP " in *" $b "*) echo "kept $b"; continue;; esac
             gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/$b" && echo "deleted $b"
           done
           for id in $(gh api "repos/${{ github.repository }}/actions/artifacts" --paginate --jq '.artifacts[].id'); do
