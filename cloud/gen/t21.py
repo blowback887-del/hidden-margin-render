@@ -123,7 +123,7 @@ def check(rows, total=None, x=1360, y=540, head="EXAMPLE · BEFORE TAX", at="0.0
     return f'<Center x={{{x}}} y={{{y}}}><CheckMath at={{{at}}} head={jd(head)} rows={{[{", ".join(rs)}]}}{t} /></Center>'
 
 
-MW, MH = 860, 200  # окно сноски: строка меню в натуральную величину, читается на ТВ
+MW, MH = 1060, 150  # окно сноски (пиксели скриншота); на экране 1700×240, строки меню друг над другом, ×1.6 — читается на ТВ
 
 
 def menu_side(name, crop_from, mark, mark_at, label, tag, tag_at, tag_color="C6.accent", pad=(60, 120)):
@@ -144,7 +144,7 @@ def menu_side(name, crop_from, mark, mark_at, label, tag, tag_at, tag_color="C6.
 
 def two_menus(a, b, b_at, fb=""):
     if a is None or b is None: return fb
-    return f'<Center y={{560}}><TwoMenus at={{0.05}} pw={{{MW}}} ph={{{MH}}} a={{{a}}} b={{{{ ...{b}, at: {b_at} }}}} /></Center>'
+    return f'<Center y={{590}}><TwoMenus at={{0.05}} stack pw={{1700}} ph={{240}} a={{{a}}} b={{{{ ...{b}, at: {b_at} }}}} /></Center>'
 
 
 DIM = '<AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} />'

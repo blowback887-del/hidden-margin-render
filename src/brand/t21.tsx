@@ -52,7 +52,7 @@ type Box = { x: number; y: number; w: number; h: number };
 type MenuSide = { src: string; size: [number, number]; crop: Box; mark?: Box & { at: number }; name: string; tag: string; tagAt: number; tagColor?: string };
 
 /** Две сноски меню рядом: кадр документа (crop в пикселях картинки), маркер на строке, сверху имя, снизу вывод. */
-export const TwoMenus: React.FC<{ at?: number; a: MenuSide; b: MenuSide & { at?: number }; pw?: number; ph?: number }> = ({ at = 0.05, a, b, pw = 820, ph = 520 }) => {
+export const TwoMenus: React.FC<{ at?: number; a: MenuSide; b: MenuSide & { at?: number }; pw?: number; ph?: number; stack?: boolean }> = ({ at = 0.05, a, b, pw = 820, ph = 520, stack = false }) => {
   const { t, p } = useT();
   const side = (s: MenuSide, t0: number) => {
     const k = p(t0, t0 + 0.4, easeBack);
@@ -62,19 +62,19 @@ export const TwoMenus: React.FC<{ at?: number; a: MenuSide; b: MenuSide & { at?:
     const g = p(s.tagAt, s.tagAt + 0.35, easeBack);
     return (
       <div style={{ width: pw, opacity: Math.min(1, k * 1.4), translate: `0 ${(1 - k) * 30}px` }}>
-        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 30, letterSpacing: "0.14em", color: C6.ink, marginBottom: 14, textShadow: "0 2px 10px rgba(0,0,0,.6)" }}>{s.name}</div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 30, letterSpacing: "0.14em", color: C6.ink, marginBottom: stack ? 10 : 14, textShadow: "0 2px 10px rgba(0,0,0,.6)" }}>{s.name}</div>
         <div style={{ position: "relative", width: pw, height: ph, overflow: "hidden", borderRadius: 10, background: C6.ink, boxShadow: `inset 0 0 0 2px ${C6.line}, 0 30px 60px rgba(0,0,0,.5)` }}>
           <div style={{ position: "absolute", left: 0, top: 0, width: s.size[0], height: s.size[1], transformOrigin: "0 0", transform: `translate(${pw / 2 - cx * sc}px, ${ph / 2 - cy * sc}px) scale(${sc})` }}>
             <Img src={staticFile(s.src)} style={{ position: "absolute", left: 0, top: 0, width: s.size[0], height: s.size[1] }} />
             {s.mark && <div style={{ position: "absolute", left: s.mark.x - 6, top: s.mark.y - 4, width: (s.mark.w + 12) * m, height: s.mark.h + 8, background: "rgba(255,209,102,.6)", mixBlendMode: "multiply", borderRadius: 4 }} />}
           </div>
         </div>
-        <div style={{ marginTop: 18, opacity: Math.min(1, g * 1.4), scale: String(0.9 + 0.1 * g), transformOrigin: "left center", display: "inline-block", padding: "10px 22px", borderRadius: 8, background: C6.panel, boxShadow: `inset 0 0 0 2px ${s.tagColor ?? C6.accent}`, fontFamily: SANS, fontWeight: 800, fontSize: 34, letterSpacing: "0.06em", color: s.tagColor ?? C6.accent }}>{s.tag}</div>
+        <div style={{ marginTop: stack ? 12 : 18, opacity: Math.min(1, g * 1.4), scale: String(0.9 + 0.1 * g), transformOrigin: "left center", display: "inline-block", padding: "10px 22px", borderRadius: 8, background: C6.panel, boxShadow: `inset 0 0 0 2px ${s.tagColor ?? C6.accent}`, fontFamily: SANS, fontWeight: 800, fontSize: 34, letterSpacing: "0.06em", color: s.tagColor ?? C6.accent }}>{s.tag}</div>
       </div>
     );
   };
   return (
-    <div style={{ display: "flex", gap: 70, alignItems: "flex-start" }}>
+    <div style={{ display: "flex", flexDirection: stack ? "column" : "row", gap: stack ? 34 : 70, alignItems: "flex-start" }}>
       {side(a, at)}
       {side(b, b.at ?? at + 0.4)}
     </div>
