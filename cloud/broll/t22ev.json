@@ -1,0 +1,255 @@
+{
+ "out": "public/broll/t22ev",
+ "sheet": "public/research/t22ev-sheet.jpg",
+ "evidence_out": "public/evidence/t22",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "nichole",
+   "url": "https://news.yahoo.com/restaurant-customer-says-she-charged-002322280.html",
+   "find": [
+    "employee health",
+    "$4.75"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "today",
+   "url": "https://www.today.com/food/restaurants/restaurant-employee-health-fee-outcry-tiktok-rcna67485",
+   "find": [
+    "employee health",
+    "Osteria La Buca"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "ap",
+   "url": "https://www.mprnews.org/story/2012/09/09/millions-in-sf-health-fees-dont-go-to-workers",
+   "find": [
+    "14 million",
+    "40 percent",
+    "Blue Plate",
+    "Squat and Gobble",
+    "3 to 5 percent"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "ap-jury",
+   "url": "https://www.mprnews.org/story/2012/09/08/health/sf-health-care",
+   "find": [
+    "turned our stomachs",
+    "Busse"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "laist",
+   "url": "https://laist.com/news/food/that-reddit-restaurant-surcharge-spreadsheet-this-irate-diner",
+   "find": [
+    "300 restaurants",
+    "spreadsheet"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "la-sheet",
+   "url": "https://docs.google.com/spreadsheets/d/1EEPzeytrva770H2xPFFPDUUNdpnL_VQL4vbzFph-jus/export?format=pdf",
+   "page": 1,
+   "find": [
+    "Surcharge"
+   ]
+  },
+  {
+   "name": "dc-list",
+   "url": "https://www.washingtonian.com/2024/01/11/these-helpful-tools-are-tracking-every-restaurant-fee-across-dc",
+   "find": [
+    "227 restaurants"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "rb",
+   "url": "https://www.restaurantbusinessonline.com/consumer-trends/diners-arent-pleased-service-fees-you-feel-youre-paying-cable-bill",
+   "find": [
+    "Technomic",
+    "less likely to return"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "axios-toia",
+   "url": "https://www.axios.com/local/chicago/2026/10/28/chicago-restaurant-surcharges-annoy-consumers-",
+   "find": [
+    "butts in seats",
+    "Toia"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "funke",
+   "url": "https://dailydot.com/restaurant-wellness-charge",
+   "find": [
+    "Funke",
+    "wellness charge"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "alimento",
+   "url": "https://www.lamag.com/article/chef-defends-restaurant-surcharge-los-angeles/",
+   "find": [
+    "hardly unique"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "abc7",
+   "url": "https://abc7news.com/archive/8968008",
+   "find": [
+    "50 restaurants"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "missionlocal",
+   "url": "https://missionlocal.org/2013/12/healthy-sf-surcharge-fraud-enforcement-program-results-in-2-million/",
+   "find": [
+    "2 million",
+    "4,000"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "axios-mn",
+   "url": "https://www.axios.com/local/twin-cities/2024/12/11/minnesota-junk-fees-restaurants-menu-price-hikes",
+   "find": [
+    "first state",
+    "health and wellness fee"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "kaal",
+   "url": "https://kaaltv.com/?p=739737",
+   "find": [
+    "canceled coverage",
+    "Brevig"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "strib-card",
+   "url": "https://www.startribune.com/for-minnesota-restaurants-price-transparency-law-adds-unwanted-layer-of-regulation/601436431",
+   "find": [
+    "class-action",
+    "2.5%"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "fox-fl",
+   "url": "https://www.foxnews.com/food-drink/restaurant-admin-fees-spark-backlash-diners-question-what-theyre-paying",
+   "find": [
+    "operations charge"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  }
+ ]
+}
