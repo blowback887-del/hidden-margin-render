@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://dailydot.com/restaurant-wellness-charge",
+ "host": "dailydot.com",
+ "frame": "screen",
+ "finds": {
+  "Funke": [
+   982,
+   600,
+   110,
+   50
+  ]
+ }
+}

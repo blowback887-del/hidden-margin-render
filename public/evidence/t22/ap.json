@@ -1,0 +1,29 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.mprnews.org/story/2012/09/09/millions-in-sf-health-fees-dont-go-to-workers",
+ "host": "mprnews.org",
+ "frame": "screen",
+ "finds": {
+  "14 million": [
+   1697,
+   656,
+   124,
+   38
+  ],
+  "40 percent": [
+   1471,
+   750,
+   136,
+   38
+  ],
+  "3 to 5 percent": [
+   445,
+   719,
+   596,
+   94
+  ]
+ }
+}

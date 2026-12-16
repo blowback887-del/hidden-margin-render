@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://news.yahoo.com/restaurant-customer-says-she-charged-002322280.html",
+ "host": "news.yahoo.com",
+ "frame": "screen",
+ "finds": {
+  "employee health": [
+   312,
+   656,
+   480,
+   76
+  ]
+ }
+}

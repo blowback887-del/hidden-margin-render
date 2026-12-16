@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://abc7news.com/archive/8968008",
+ "host": "abc7news.com",
+ "frame": "screen",
+ "finds": {
+  "50 restaurants": [
+   883,
+   654,
+   196,
+   40
+  ]
+ }
+}
