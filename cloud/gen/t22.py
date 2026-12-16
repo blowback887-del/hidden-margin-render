@@ -211,7 +211,7 @@ S_("So why put it at the bottom", tag=C2, hard=True, sfx=[('ep06-whoosh:0.2', '0
    over=plate("WHY NOT JUST RAISE THE PRICE?", "@{Why not just charge more}", size=46)),
 S_("This October, the head of the Illinois",
    el=doc("axios-toia", [("Toia", "the head of the Illinois")], source="AXIOS CHICAGO · OCT 28, 2026", zoom=0.9,
-          fb=L("cb-menus") + plate("SAM TOIA · ILLINOIS RESTAURANT ASSOCIATION", "0.2", size=38))),
+          fb=L("jb-pad", ("cb-pos", 2.0)) + plate("SAM TOIA · ILLINOIS RESTAURANT ASSOCIATION", "0.2", size=38))),
 S_("If you raise prices three or five percent", el=L("tb-dining", ("pe-dining", 2.4)) + DIM +
    quote("If you raise prices 3% or 5%, you could lose 3 to 5% of butts in seats.", "SAM TOIA · ILLINOIS RESTAURANT ASSOCIATION", "AXIOS CHICAGO · OCT 2026", size=62)),
 S_("But a fee you can remove", el=L("jb-pad", ("tb-total", "@{Customers might be}")),
@@ -243,7 +243,7 @@ S_("If nobody ever walked you through", stock=K("restaurant-night"), alt=(K("din
 # ======================= 2 · САН-ФРАНЦИСКО (3:00–4:20) =======================
 S_("That place is San Francisco", tag=C3, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')], stock=K("dining-room"), dim=0.6,
    el=words("San Francisco", at="0.1", size=120, y=430) + later("A law: employers must spend on workers' health care", "@{The city passed}", size=58, y=600) + src(ILL, "0.3")),
-S_("roughly a dollar to three dollars", el=updown(("PER WORKER", "$1–$3"), ("PER", "HOUR"), "0.6", note="LARGER EMPLOYERS · SAN FRANCISCO LAW", noteAt="0.8")),
+S_("roughly a dollar to three dollars", stock=K("chefs-kitchen"), dim=0.6, el=words("$1–$3 per worker, per hour", at="0.05", size=92, hl=["$1–$3"]) + src("SAN FRANCISCO LAW · LARGER EMPLOYERS · " + ILL)),
 S_("A lot of restaurants didn't raise", el=L("dd-receipt", ("hs-receipt", "@{They added a line}"), ("tb-check", "@{Three to five percent}")),
    over=check([("DINNER", "·", "0.2"), ("HEALTH SURCHARGE", "3–5%", "@{They added a line}", {"color": "C6.loss"})], head="EXAMPLE · A SAN FRANCISCO CHECK", x=1300)
         + plate("OFTEN IN FINE PRINT", "@{often in fine print}", x=560, size=44)),
@@ -290,13 +290,13 @@ S_("So that's the story, right", el=L("cb-patio", ("tb-order", "@{Customers get 
 # ======================= 5 · МИННЕСОТА (5:45–7:20) =======================
 S_("Minnesota tried exactly that", tag=C6_, hard=True, sfx=[('ep06-whoosh:0.2', '0.05')],
    el=doc("axios-mn", [("first state", "first state to ban")], source="AXIOS TWIN CITIES · DEC 2024", zoom=0.9,
-          fb=L("pe-patio") + plate("MINNESOTA · JAN 1, 2025 · FEES BANNED", "0.2", size=40))),
+          fb=L("dd-receipt", ("tb-check", 2.0)) + plate("MINNESOTA · JAN 1, 2025 · FEES BANNED", "0.2", size=40))),
 S_("Health and wellness fee, service fee, gone", stock=K("menu-hands"), dim=0.6,
    el=words("Health & wellness fee · Service fee", at="0.05", size=78, y=430) + later("→ in the menu price", "@{Whatever you pay}", size=80, y=600, hl=["menu"]) + src(ILL, "0.3")),
 S_("Now meet Ryan Brevig",
    el=doc("kaal", [("Brevig", "Ryan Brevig")], source="KAAL ABC 6 · ROCHESTER, MINN. · JAN 2025", zoom=0.9,
-          fb=L("pe-server") + plate("RYAN BREVIG · ROCHESTER, MINN.", "0.2", size=44))),
-S_("His wellness fee was two percent", el=L("pe-kitchen", ("pe-server", "@{He says about}")),
+          fb=L("jb-pos", ("ww-printer", 2.2)) + plate("RYAN BREVIG · RESTAURANT OWNER · ROCHESTER, MINN.", "0.2", size=38))),
+S_("His wellness fee was two percent", el=L("pe-kitchen", ("hs-receipt2", "@{He says about}")),
    over=plate("2% WELLNESS FEE → STAFF HEALTH INSURANCE", "0.2", size=38, out="@{He says about}") + plate("≈ 98% OF GUESTS: FINE WITH IT", "@{He says about}", size=44, out="@{He just took it}") + plate("THE OTHER 2%: TAKEN OFF", "@{He just took it}", size=46)),
 S_("The law ended his fee", el=L("jb-kitchen", ("ww-kitchen", "@{But the way}")),
    over=plate("FEE: ENDED", "0.1", out="@{He kept offering}") + plate("INSURANCE: STILL OFFERED", "@{He kept offering}", out="@{But the way}") + plate("PAID FOR DIFFERENTLY", "@{But the way}", size=46)),
