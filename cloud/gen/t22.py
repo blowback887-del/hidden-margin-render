@@ -329,7 +329,7 @@ S_("Look at the bottom of the menu", stock=K("couple-menu"), alt=(K("menu-hands"
    el=plate("1 · READ THE BOTTOM OF THE MENU · BEFORE YOU ORDER", "0.1", size=36, out="@{If you see a fee}") + plate("ASK: CAN YOU TAKE IT OFF? WHO GETS IT?", "@{If you see a fee}", size=40) + src(ILL, "0.3")),
 S_("In a lot of places you can simply say", el=L("cb-waiter", ("at-server", 2.2)), over=plate("“PLEASE REMOVE THAT.”", "0.3", size=58)),
 S_("Second, a fee is not a tip", stock=K("waitress-order"), alt=(K("cash-tip-bar"), "@{If that fee goes}"),
-   el=plate("2 · A FEE IS NOT A TIP", "0.1", size=50, out="@{More than a quarter}") + plate(">1 IN 4 WOULD SKIP THE TIP · TECHNOMIC", "@{More than a quarter}", size=40, out="@{If that fee goes}") + plate("YOUR SERVER MAY STILL BE COUNTING ON YOU", "@{If that fee goes}", size=38) + src(ILL, "0.3")),
+   el=plate("2 · A FEE IS NOT A TIP", "0.1", size=50, out="@{More than a quarter}") + plate("MORE THAN 1 IN 4 WOULD SKIP THE TIP", "@{More than a quarter}", size=40, out="@{If that fee goes}") + plate("YOUR SERVER MAY STILL BE COUNTING ON YOU", "@{If that fee goes}", size=38) + src(ILL, "0.3")),
 S_("And depending on where you live", sfx=[('ep06-pop:0.25', '@{Florida makes them}')], el=L("hs-clear", ("jb-drink", "@{Florida makes them}"), ("sl-food", "@{California passed}")),
    over=plate("COLORADO: AMOUNT + WHO GETS IT, UP FRONT", "@{Colorado now makes}", size=38, out="@{Florida makes them}") + plate("FLORIDA: DISCLOSED BEFORE YOU ORDER", "@{Florida makes them}", size=40, out="@{California passed}") + plate("CALIFORNIA: RESTAURANTS CARVED OUT", "@{California passed}", size=40)),
 S_("Back to that four dollars", hard=True, el=L("tb-check", ("tb-glasses", "@{Maybe it didn't}")),
