@@ -1,0 +1,1187 @@
+1
+00:00:00,000 --> 00:00:02,200
+A reporter walks into a McDonald's in New
+
+2
+00:00:02,200 --> 00:00:04,360
+York City and orders one Big Mac.
+
+3
+00:00:04,880 --> 00:00:05,800
+Seven seventeen.
+
+4
+00:00:06,380 --> 00:00:08,780
+He walks two miles up the road, to another
+
+5
+00:00:08,780 --> 00:00:10,960
+McDonald's owned by the same operator,
+
+6
+00:00:10,960 --> 00:00:12,960
+and orders the same Big Mac.
+
+7
+00:00:13,240 --> 00:00:13,980
+Eight oh five.
+
+8
+00:00:14,520 --> 00:00:15,160
+Same burger.
+
+9
+00:00:15,500 --> 00:00:16,180
+Same owner.
+
+10
+00:00:16,540 --> 00:00:18,020
+Eleven percent more.
+
+11
+00:00:18,600 --> 00:00:21,300
+In Fresno, California, the gap was bigger.
+
+12
+00:00:21,640 --> 00:00:23,900
+A Big Mac for five sixty-nine at one
+
+13
+00:00:23,900 --> 00:00:26,220
+company-run McDonald's, six eighty-nine
+
+14
+00:00:26,220 --> 00:00:28,480
+at another one about two miles away.
+
+15
+00:00:28,480 --> 00:00:30,760
+That's a twenty-one percent markup
+
+16
+00:00:30,760 --> 00:00:32,520
+for driving the wrong direction.
+
+17
+00:00:33,060 --> 00:00:34,380
+And both of those stores are
+
+18
+00:00:34,380 --> 00:00:35,920
+run by McDonald's itself.
+
+19
+00:00:36,260 --> 00:00:37,920
+There's no franchise owner to blame.
+
+20
+00:00:38,400 --> 00:00:40,520
+And a man in DeKalb, Illinois, who says he
+
+21
+00:00:40,520 --> 00:00:42,220
+usually orders a Quarter Pounder with
+
+22
+00:00:42,220 --> 00:00:44,940
+cheese, fries and a Coke, decided he'd had
+
+23
+00:00:44,940 --> 00:00:47,040
+enough of watching that order creep up.
+
+24
+00:00:47,380 --> 00:00:48,500
+He didn't post a rant.
+
+25
+00:00:48,780 --> 00:00:50,640
+He filed a federal lawsuit.
+
+26
+00:00:51,180 --> 00:00:53,080
+His claim is that McDonald's built a
+
+27
+00:00:53,080 --> 00:00:55,080
+machine to figure out how much you'll put
+
+28
+00:00:55,080 --> 00:00:57,840
+up with, and then charged you exactly that.
+
+29
+00:00:58,280 --> 00:01:00,360
+McDonald's says that's flat wrong.
+
+30
+00:01:00,900 --> 00:01:01,820
+So who's right?
+
+31
+00:01:02,360 --> 00:01:03,840
+Let's look at the machine first.
+
+32
+00:01:04,280 --> 00:01:05,920
+And the strangest part comes later:
+
+33
+00:01:06,460 --> 00:01:08,140
+lately this machine has been doing
+
+34
+00:01:08,140 --> 00:01:10,180
+something the lawsuit never mentions.
+
+35
+00:01:10,760 --> 00:01:11,460
+We'll get there.
+
+36
+00:01:11,920 --> 00:01:13,920
+Inside McDonald's there's a system the
+
+37
+00:01:13,920 --> 00:01:15,820
+company calls the pricing engine.
+
+38
+00:01:16,260 --> 00:01:17,620
+Reuters got a look at screenshots
+
+39
+00:01:17,620 --> 00:01:18,880
+of it from this August.
+
+40
+00:01:19,340 --> 00:01:21,360
+It chews through millions of transactions
+
+41
+00:01:21,360 --> 00:01:23,660
+a day from nearly fourteen thousand
+
+42
+00:01:23,660 --> 00:01:25,960
+American restaurants, and for every item
+
+43
+00:01:25,960 --> 00:01:28,260
+at every location, it spits out what
+
+44
+00:01:28,260 --> 00:01:30,600
+McDonald's calls "the optimal price."
+
+45
+00:01:31,340 --> 00:01:33,180
+Optimal for whom is the question.
+
+46
+00:01:33,760 --> 00:01:35,400
+One of those screens tells a restaurant
+
+47
+00:01:35,400 --> 00:01:37,620
+owner that his store is showing "medium
+
+48
+00:01:37,620 --> 00:01:39,020
+sensitivity to price."
+
+49
+00:01:39,540 --> 00:01:41,540
+That rating is based in part on something
+
+50
+00:01:41,540 --> 00:01:43,500
+the system calls customer willingness
+
+51
+00:01:43,500 --> 00:01:44,900
+to pay in the area.
+
+52
+00:01:45,400 --> 00:01:47,120
+Not your income, not your name.
+
+53
+00:01:47,540 --> 00:01:48,240
+Your area.
+
+54
+00:01:48,820 --> 00:01:50,900
+The engine also pulls in the menu prices
+
+55
+00:01:50,900 --> 00:01:52,720
+at the Wendy's and the Burger King down
+
+56
+00:01:52,720 --> 00:01:55,340
+the street, so it knows exactly how far a
+
+57
+00:01:55,340 --> 00:01:57,640
+store can go before you drive somewhere else.
+
+58
+00:01:58,140 --> 00:02:00,160
+Two former employees of the outside firm
+
+59
+00:02:00,160 --> 00:02:02,060
+that runs the platform described some
+
+60
+00:02:02,060 --> 00:02:03,720
+of the rules McDonald's gave it.
+
+61
+00:02:04,040 --> 00:02:06,220
+Raise the price only on items that haven't
+
+62
+00:02:06,220 --> 00:02:08,040
+gone up in at least two years.
+
+63
+00:02:08,480 --> 00:02:10,070
+Raise it only where at least thirty
+
+64
+00:02:10,070 --> 00:02:11,820
+percent of stores have already
+
+65
+00:02:11,820 --> 00:02:12,820
+raised it recently.
+
+66
+00:02:13,300 --> 00:02:14,980
+And leave ice cream and drinks
+
+67
+00:02:14,980 --> 00:02:15,940
+alone in the summer.
+
+68
+00:02:16,540 --> 00:02:17,760
+Think about that last one.
+
+69
+00:02:18,160 --> 00:02:20,320
+Somebody sat in a meeting and decided that
+
+70
+00:02:20,320 --> 00:02:23,080
+a price hike on a milkshake in July is the
+
+71
+00:02:23,080 --> 00:02:24,520
+one people would actually notice.
+
+72
+00:02:25,140 --> 00:02:27,080
+Every business guesses what you'll pay.
+
+73
+00:02:27,480 --> 00:02:29,040
+This one does it with millions
+
+74
+00:02:29,040 --> 00:02:30,420
+of receipts a day.
+
+75
+00:02:30,760 --> 00:02:33,300
+And by McDonald's own account, its average
+
+76
+00:02:33,300 --> 00:02:35,500
+menu prices went up roughly forty percent
+
+77
+00:02:36,080 --> 00:02:38,380
+between 2019 and 2024.
+
+78
+00:02:38,380 --> 00:02:40,140
+The engine has been running
+
+79
+00:02:40,140 --> 00:02:41,720
+since at least 2019.
+
+80
+00:02:42,420 --> 00:02:43,580
+That doesn't prove the engine
+
+81
+00:02:43,580 --> 00:02:45,100
+caused the forty percent.
+
+82
+00:02:45,100 --> 00:02:46,180
+Beef went up.
+
+83
+00:02:46,460 --> 00:02:47,300
+Wages went up.
+
+84
+00:02:47,640 --> 00:02:49,220
+The National Restaurant Association
+
+85
+00:02:49,220 --> 00:02:51,380
+says restaurant costs are up thirty-six
+
+86
+00:02:51,380 --> 00:02:53,300
+percent since 2019.
+
+87
+00:02:53,820 --> 00:02:55,000
+But customers weren't reading
+
+88
+00:02:55,000 --> 00:02:55,860
+cost reports.
+
+89
+00:02:56,120 --> 00:02:57,720
+They were reading menu boards.
+
+90
+00:02:58,180 --> 00:03:00,380
+And then they did the one thing a
+
+91
+00:03:00,380 --> 00:03:01,940
+pricing engine can't control.
+
+92
+00:03:02,360 --> 00:03:03,420
+They stopped coming.
+
+93
+00:03:03,420 --> 00:03:06,020
+Foot traffic data from Placer.ai
+
+94
+00:03:06,020 --> 00:03:08,140
+shows visits to McDonald's in the United
+
+95
+00:03:08,140 --> 00:03:10,680
+States fell compared to the year before in
+
+96
+00:03:10,680 --> 00:03:12,680
+every full month from March through
+
+97
+00:03:12,680 --> 00:03:13,280
+August.
+
+98
+00:03:13,600 --> 00:03:15,620
+In the third quarter, McDonald's U.S.
+
+99
+00:03:15,620 --> 00:03:17,700
+sales slipped two tenths of a percent.
+
+100
+00:03:18,140 --> 00:03:20,140
+Small number, but it was the chain's
+
+101
+00:03:20,140 --> 00:03:22,380
+first decline since early 2025.
+
+102
+00:03:22,980 --> 00:03:24,900
+Over the same stretch, Burger King
+
+103
+00:03:24,900 --> 00:03:26,540
+grew more than eight percent.
+
+104
+00:03:26,840 --> 00:03:28,780
+So that's the customers' answer.
+
+105
+00:03:29,180 --> 00:03:30,720
+Now McDonald's answer.
+
+106
+00:03:30,720 --> 00:03:33,580
+On October first, McDonald's put up a page
+
+107
+00:03:33,580 --> 00:03:35,900
+titled "Separating Fact from Fiction."
+
+108
+00:03:36,420 --> 00:03:38,640
+The first line reads: AI sets
+
+109
+00:03:38,640 --> 00:03:40,620
+menu prices at McDonald's.
+
+110
+00:03:41,020 --> 00:03:41,620
+Fiction.
+
+111
+00:03:41,900 --> 00:03:43,300
+The tool, the company says,
+
+112
+00:03:43,600 --> 00:03:44,960
+only makes recommendations.
+
+113
+00:03:45,500 --> 00:03:47,420
+It doesn't price individual customers.
+
+114
+00:03:47,820 --> 00:03:49,600
+It doesn't change prices by the hour.
+
+115
+00:03:49,960 --> 00:03:51,700
+Owners are free to ignore it.
+
+116
+00:03:51,960 --> 00:03:54,160
+The next day, Michael Thomas of DeKalb
+
+117
+00:03:54,160 --> 00:03:56,180
+filed his case in federal court in
+
+118
+00:03:56,180 --> 00:03:56,780
+Chicago.
+
+119
+00:03:56,720 --> 00:03:59,300
+The complaint says McDonald's uses its
+
+120
+00:03:59,300 --> 00:04:01,700
+technology "to nickel-and-dime consumers
+
+121
+00:04:01,700 --> 00:04:03,620
+down to the last French fry."
+
+122
+00:04:03,620 --> 00:04:05,920
+McDonald's calls the complaint full of
+
+123
+00:04:05,920 --> 00:04:08,360
+inaccuracies and says it will fight it.
+
+124
+00:04:08,620 --> 00:04:09,720
+Nothing has been proven.
+
+125
+00:04:09,720 --> 00:04:10,940
+It's an accusation,
+
+126
+00:04:10,940 --> 00:04:12,800
+and the company denies it.
+
+127
+00:04:12,800 --> 00:04:15,140
+But "owners are free to ignore it"
+
+128
+00:04:15,140 --> 00:04:16,800
+is where this gets interesting.
+
+129
+00:04:16,800 --> 00:04:19,400
+Because owners told a different story.
+
+130
+00:04:19,400 --> 00:04:21,540
+If you've ever stood at a drive-thru
+
+131
+00:04:21,540 --> 00:04:23,560
+and wondered who actually picked that
+
+132
+00:04:23,560 --> 00:04:25,760
+number, that's exactly the kind of
+
+133
+00:04:25,760 --> 00:04:27,640
+question this channel exists for.
+
+134
+00:04:27,880 --> 00:04:28,480
+Subscribe.
+
+135
+00:04:28,700 --> 00:04:31,360
+Because next we find out how optional
+
+136
+00:04:31,360 --> 00:04:33,720
+that optional tool really is.
+
+137
+00:04:34,220 --> 00:04:36,000
+Five McDonald's owners told Reuters
+
+138
+00:04:36,000 --> 00:04:37,920
+the company pressured them to use
+
+139
+00:04:37,920 --> 00:04:38,880
+the pricing tools.
+
+140
+00:04:39,360 --> 00:04:41,300
+One former owner described getting calls
+
+141
+00:04:41,300 --> 00:04:43,300
+from corporate when her prices strayed.
+
+142
+00:04:43,660 --> 00:04:45,920
+A franchisee document from June records
+
+143
+00:04:45,920 --> 00:04:47,680
+each owner's departures from the
+
+144
+00:04:47,680 --> 00:04:49,760
+recommendations, and those reports go
+
+145
+00:04:49,760 --> 00:04:51,580
+out at least three times a year.
+
+146
+00:04:51,580 --> 00:04:55,180
+And since January, McDonald's business
+
+147
+00:04:55,180 --> 00:04:57,080
+standards have asked owners to be
+
+148
+00:04:57,080 --> 00:04:59,860
+"constructively engaging with McDonald's
+
+149
+00:04:59,860 --> 00:05:01,600
+approved Pricing Consultant and Tools."
+
+150
+00:05:02,160 --> 00:05:04,680
+In August, the CEO, Chris Kempczinski,
+
+151
+00:05:04,920 --> 00:05:06,640
+told investors that "pricing
+
+152
+00:05:06,640 --> 00:05:08,920
+non-compliance in certain cases is
+
+153
+00:05:08,920 --> 00:05:10,400
+part of those conversations."
+
+154
+00:05:11,120 --> 00:05:13,080
+Those conversations, according to the
+
+155
+00:05:13,080 --> 00:05:15,140
+lawsuit, include whether an owner gets
+
+156
+00:05:15,140 --> 00:05:17,200
+to renew or open more stores.
+
+157
+00:05:17,200 --> 00:05:19,780
+So the suggestion is optional.
+
+158
+00:05:20,100 --> 00:05:22,060
+But somebody is keeping score.
+
+159
+00:05:22,580 --> 00:05:23,640
+The best-known example
+
+160
+00:05:23,640 --> 00:05:24,900
+started with a photo.
+
+161
+00:05:25,360 --> 00:05:27,260
+A traveler at a rest stop on Interstate
+
+162
+00:05:27,260 --> 00:05:29,580
+95 in Darien, Connecticut, snapped
+
+163
+00:05:29,580 --> 00:05:31,940
+a menu showing a Big Mac meal for almost
+
+164
+00:05:31,940 --> 00:05:32,680
+eighteen dollars.
+
+165
+00:05:33,520 --> 00:05:34,920
+It went everywhere.
+
+166
+00:05:35,440 --> 00:05:37,300
+McDonald's called it an outlier,
+
+167
+00:05:37,300 --> 00:05:39,260
+and it's fair to say highway rest
+
+168
+00:05:39,260 --> 00:05:40,800
+stops always charge more.
+
+169
+00:05:40,800 --> 00:05:43,440
+In February 2024, a local
+
+170
+00:05:43,440 --> 00:05:44,640
+paper checked the app.
+
+171
+00:05:45,200 --> 00:05:47,060
+Seventeen fifty-nine at the rest stop.
+
+172
+00:05:47,540 --> 00:05:49,060
+Nine ninety-nine at a McDonald's
+
+173
+00:05:49,060 --> 00:05:50,740
+a few miles away in Norwalk.
+
+174
+00:05:51,160 --> 00:05:53,200
+The owner of that rest stop later claimed,
+
+175
+00:05:53,380 --> 00:05:55,420
+in his own lawsuit against McDonald's,
+
+176
+00:05:55,580 --> 00:05:57,360
+that the price came from "industry
+
+177
+00:05:57,360 --> 00:05:58,440
+standard advisors."
+
+178
+00:05:59,060 --> 00:06:01,060
+The new lawsuit says that's a polite
+
+179
+00:06:01,060 --> 00:06:02,540
+name for the same engine.
+
+180
+00:06:03,000 --> 00:06:04,540
+So far, it looks simple.
+
+181
+00:06:04,940 --> 00:06:06,180
+The machine raised the price.
+
+182
+00:06:06,580 --> 00:06:08,320
+People noticed, people left,
+
+183
+00:06:08,720 --> 00:06:09,480
+one of them sued.
+
+184
+00:06:09,480 --> 00:06:11,360
+Here's where I have to change
+
+185
+00:06:11,360 --> 00:06:12,360
+my mind a little.
+
+186
+00:06:12,760 --> 00:06:14,480
+According to the franchisees Reuters
+
+187
+00:06:14,480 --> 00:06:16,620
+talked to, lately the engine has been
+
+188
+00:06:16,620 --> 00:06:18,760
+recommending smaller price increases.
+
+189
+00:06:19,240 --> 00:06:21,080
+In some cases, price cuts.
+
+190
+00:06:21,580 --> 00:06:24,100
+Because McDonald's changed what it wants.
+
+191
+00:06:24,540 --> 00:06:26,480
+When customers walked, the company's
+
+192
+00:06:26,480 --> 00:06:28,200
+new goal became value.
+
+193
+00:06:28,740 --> 00:06:31,360
+In April it relaunched its McValue menu,
+
+194
+00:06:31,600 --> 00:06:33,520
+with items at three dollars or less,
+
+195
+00:06:33,720 --> 00:06:35,700
+like a four-piece McNuggets and a sausage
+
+196
+00:06:35,700 --> 00:06:38,080
+biscuit, and a four-dollar breakfast with
+
+197
+00:06:38,080 --> 00:06:40,040
+a McMuffin, hash brown and coffee.
+
+198
+00:06:40,540 --> 00:06:43,540
+In November the CEO said it plainly: "You
+
+199
+00:06:43,540 --> 00:06:45,860
+need to have good entry-level value,
+
+200
+00:06:46,060 --> 00:06:47,700
+particularly with the low-income
+
+201
+00:06:47,700 --> 00:06:48,300
+consumer."
+
+202
+00:06:48,880 --> 00:06:50,540
+That's not a sentence a company
+
+203
+00:06:50,540 --> 00:06:52,160
+says when business is great.
+
+204
+00:06:52,580 --> 00:06:53,200
+And the owners?
+
+205
+00:06:53,740 --> 00:06:55,860
+About a third of them didn't go along with
+
+206
+00:06:55,860 --> 00:06:57,680
+the under-three-dollar pricing guidance.
+
+207
+00:06:58,020 --> 00:06:59,940
+That's the CEO's own figure
+
+208
+00:06:59,940 --> 00:07:00,980
+from the August call.
+
+209
+00:07:01,440 --> 00:07:02,900
+Think about what that means.
+
+210
+00:07:02,900 --> 00:07:05,540
+The same system accused of squeezing
+
+211
+00:07:05,540 --> 00:07:07,660
+you is now the thing corporate uses
+
+212
+00:07:07,660 --> 00:07:09,160
+to push cheaper prices.
+
+213
+00:07:09,760 --> 00:07:11,680
+And a lot of the owners, the people the
+
+214
+00:07:11,680 --> 00:07:13,860
+lawsuit says are being forced to obey the
+
+215
+00:07:13,860 --> 00:07:16,660
+machine, are ignoring it, because they're
+
+216
+00:07:16,660 --> 00:07:17,900
+the ones paying the bills.
+
+217
+00:07:18,360 --> 00:07:20,660
+And the bills are about to get bigger.
+
+218
+00:07:21,180 --> 00:07:22,480
+McDonald's wants U.S.
+
+219
+00:07:22,520 --> 00:07:24,220
+owners to spend about eight hundred
+
+220
+00:07:24,220 --> 00:07:26,300
+thousand dollars per restaurant on
+
+221
+00:07:26,300 --> 00:07:29,120
+upgrades under a plan it calls Next.
+
+222
+00:07:29,200 --> 00:07:31,400
+New kitchens, hand-breaded chicken,
+
+223
+00:07:31,740 --> 00:07:33,940
+more drinks, open walls so you can
+
+224
+00:07:33,940 --> 00:07:35,380
+watch your burger being made.
+
+225
+00:07:35,660 --> 00:07:37,880
+That's on top of the four hundred thousand
+
+226
+00:07:37,880 --> 00:07:39,920
+or so they're already expected to spend
+
+227
+00:07:39,920 --> 00:07:42,740
+on a remodel every decade, and at least
+
+228
+00:07:42,740 --> 00:07:44,800
+thirty-five thousand many of them just
+
+229
+00:07:44,800 --> 00:07:47,640
+spent on new tech, including AI ordering
+
+230
+00:07:47,640 --> 00:07:48,620
+at the drive-thru.
+
+231
+00:07:49,080 --> 00:07:50,800
+McDonald's says it'll help with rent
+
+232
+00:07:50,800 --> 00:07:52,240
+relief and capital support.
+
+233
+00:07:52,700 --> 00:07:53,980
+Some owners have told the company
+
+234
+00:07:53,980 --> 00:07:56,180
+they won't start until it proves every
+
+235
+00:07:56,180 --> 00:07:57,620
+piece will pay for itself.
+
+236
+00:07:57,620 --> 00:07:59,900
+This month a former owner went on
+
+237
+00:07:59,900 --> 00:08:01,620
+Fox News and put it bluntly.
+
+238
+00:08:02,060 --> 00:08:04,160
+He said only about a quarter of customers
+
+239
+00:08:04,160 --> 00:08:05,680
+ever walk into the lobby.
+
+240
+00:08:06,180 --> 00:08:07,540
+Why remodel a dining room
+
+241
+00:08:07,540 --> 00:08:08,980
+most people never see?
+
+242
+00:08:09,620 --> 00:08:10,780
+Nobody in this fight says
+
+243
+00:08:10,780 --> 00:08:12,120
+the next part out loud.
+
+244
+00:08:12,580 --> 00:08:14,360
+Every dollar of that eight hundred
+
+245
+00:08:14,360 --> 00:08:16,420
+thousand has to come back from somewhere.
+
+246
+00:08:16,760 --> 00:08:17,980
+And there's only one place
+
+247
+00:08:17,980 --> 00:08:19,280
+it can come back from.
+
+248
+00:08:19,620 --> 00:08:20,560
+The menu board.
+
+249
+00:08:21,080 --> 00:08:22,760
+So the lawsuit asks whether a
+
+250
+00:08:22,760 --> 00:08:24,260
+computer fixed your price.
+
+251
+00:08:24,640 --> 00:08:25,660
+That's for a judge.
+
+252
+00:08:25,660 --> 00:08:27,980
+What your receipt asks is simpler.
+
+253
+00:08:28,500 --> 00:08:30,420
+Who's setting your price right now?
+
+254
+00:08:30,860 --> 00:08:33,000
+And the honest answer is: a franchise
+
+255
+00:08:33,000 --> 00:08:35,380
+owner with a loan, a corporate office with
+
+256
+00:08:35,380 --> 00:08:37,800
+a goal, and a machine that tells both of
+
+257
+00:08:37,800 --> 00:08:39,600
+them what your neighborhood will tolerate.
+
+258
+00:08:40,360 --> 00:08:41,760
+So what do you do with that,
+
+259
+00:08:41,940 --> 00:08:42,920
+sitting at home tonight?
+
+260
+00:08:43,440 --> 00:08:44,900
+There is no such thing as
+
+261
+00:08:44,900 --> 00:08:46,040
+the price of a Big Mac.
+
+262
+00:08:46,420 --> 00:08:48,460
+There are fourteen thousand of them.
+
+263
+00:08:48,720 --> 00:08:50,500
+The store nearest your house might not
+
+264
+00:08:50,500 --> 00:08:52,720
+be the cheapest one, and the one two miles
+
+265
+00:08:52,720 --> 00:08:54,960
+away might be about a dollar cheaper for
+
+266
+00:08:54,960 --> 00:08:56,460
+the exact same burger.
+
+267
+00:08:56,960 --> 00:08:58,240
+Reuters couldn't prove the
+
+268
+00:08:58,240 --> 00:08:59,540
+engine caused those gaps.
+
+269
+00:08:59,780 --> 00:09:01,460
+But the gaps are real, and you
+
+270
+00:09:01,460 --> 00:09:02,520
+can see them yourself.
+
+271
+00:09:03,020 --> 00:09:05,140
+The app shows each store's prices before
+
+272
+00:09:05,140 --> 00:09:07,420
+you order, so you can switch locations and
+
+273
+00:09:07,420 --> 00:09:09,180
+compare without leaving the couch.
+
+274
+00:09:09,640 --> 00:09:11,840
+Highway stops, airports and stadiums
+
+275
+00:09:11,840 --> 00:09:13,500
+are where the outliers live.
+
+276
+00:09:13,820 --> 00:09:15,560
+Eat before you get on the turnpike.
+
+277
+00:09:15,920 --> 00:09:17,160
+And the cheapest thing on that
+
+278
+00:09:17,160 --> 00:09:19,220
+menu is the list McDonald's itself
+
+279
+00:09:19,220 --> 00:09:20,500
+is pushing right now.
+
+280
+00:09:20,680 --> 00:09:23,060
+Ask for the three-dollar items by name.
+
+281
+00:09:23,060 --> 00:09:24,980
+If your store charges more than
+
+282
+00:09:24,980 --> 00:09:26,460
+three dollars for something on that
+
+283
+00:09:26,460 --> 00:09:28,020
+list, now you know why.
+
+284
+00:09:28,440 --> 00:09:29,620
+You may have found one of
+
+285
+00:09:29,620 --> 00:09:30,900
+the owners who said no.
+
+286
+00:09:31,340 --> 00:09:32,820
+Remember that reporter in New York?
+
+287
+00:09:33,500 --> 00:09:34,900
+Seven seventeen at one counter,
+
+288
+00:09:35,240 --> 00:09:37,220
+eight oh five two miles up the road.
+
+289
+00:09:37,640 --> 00:09:38,660
+Nobody lied to him.
+
+290
+00:09:39,000 --> 00:09:40,280
+Both prices were real.
+
+291
+00:09:40,660 --> 00:09:42,560
+The machine just knew which neighborhood
+
+292
+00:09:42,560 --> 00:09:43,620
+he was standing in.
+
+293
+00:09:44,000 --> 00:09:45,820
+The question is whether you do.
+
+294
+00:09:46,240 --> 00:09:48,500
+On your TV, select Subscribe with your
+
+295
+00:09:48,500 --> 00:09:50,460
+remote, and the next time a chain thinks
+
+296
+00:09:50,460 --> 00:09:52,240
+it knows what you'll pay, we'll check
+
+297
+00:09:52,240 --> 00:09:53,180
+the receipt together.
