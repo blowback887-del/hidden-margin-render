@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.thestar.com.my/tech/tech-news/2026/09/30/inside-mcdonalds-push-to-have-ai-price-your-big-mac",
+ "host": "thestar.com.my",
+ "frame": "screen",
+ "finds": {
+  "non-compliance": [
+   1172,
+   511,
+   330,
+   44
+  ]
+ }
+}

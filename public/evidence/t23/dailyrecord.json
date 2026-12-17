@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://thedailyrecord.com/2026/10/09/ai-pricing-lawsuit-against-mcdonalds-raises-new-antitrust-questions/",
+ "host": "thedailyrecord.com",
+ "frame": "screen",
+ "finds": {
+  "nickel-and-dime": [
+   1736,
+   650,
+   252,
+   42
+  ],
+  "last French fry": [
+   254,
+   594,
+   1734,
+   156
+  ]
+ }
+}

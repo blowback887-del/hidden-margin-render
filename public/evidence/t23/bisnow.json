@@ -1,0 +1,17 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.bisnow.com/news/national/retail/mcdonalds-franchisees-resistant-to-pricey-renovations",
+ "host": "bisnow.com",
+ "frame": "screen",
+ "finds": {
+  "$800K": [
+   1432,
+   600,
+   106,
+   40
+  ]
+ }
+}
