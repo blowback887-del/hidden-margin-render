@@ -1,0 +1,167 @@
+{
+ "out": "public/broll/t23ev",
+ "sheet": "public/research/t23ev-sheet.jpg",
+ "evidence_out": "public/evidence/t23",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "reuters",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/09/30/inside-mcdonalds-push-to-have-ai-price-your-big-mac",
+   "find": [
+    "MEDIUM SENSITIVITY",
+    "willingness to pay"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "reuters-fresno",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/09/30/inside-mcdonalds-push-to-have-ai-price-your-big-mac",
+   "find": [
+    "$5.69",
+    "$6.89"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "reuters-third",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/09/30/inside-mcdonalds-push-to-have-ai-price-your-big-mac",
+   "find": [
+    "non-compliance",
+    "Pricing Consultant"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "mcd-fact",
+   "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/how-mcdonalds-sets-prices.html",
+   "find": [
+    "Fact from Fiction",
+    "AI sets menu prices"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "nrn",
+   "url": "https://www.nrn.com/quick-service/mcdonald-s-now-faces-a-lawsuit-over-its-pricing-recommendations",
+   "find": [
+    "Michael Thomas",
+    "40%"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "dailyrecord",
+   "url": "https://thedailyrecord.com/2026/10/09/ai-pricing-lawsuit-against-mcdonalds-raises-new-antitrust-questions/",
+   "find": [
+    "nickel-and-dime",
+    "last French fry"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "ap-sales",
+   "url": "https://www.dakotanewsnow.com/2026/11/04/mcdonalds-us-sales-fall-more-customers-struggle-with-high-cost-living/",
+   "find": [
+    "0.2%",
+    "entry-level value"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "bisnow",
+   "url": "https://www.bisnow.com/news/national/retail/mcdonalds-franchisees-resistant-to-pricey-renovations",
+   "find": [
+    "$800K",
+    "Burger King"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "foxbiz",
+   "url": "https://foxbusiness.com/lifestyle/mcdonalds-rolls-out-mcvalue-2-0-menu-3-4-meals-after-years-post-pandemic-price-hikes",
+   "find": [
+    "$3 or less",
+    "McValue"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "scripps",
+   "url": "https://www.scrippsnews.com/life/food-and-drink/a-nearly-18-big-mac-meal-is-creating-a-stir-on-social-media",
+   "find": [
+    "$17.59",
+    "Darien"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]"
+   ]
+  },
+  {
+   "name": "complaint",
+   "url": "https://www.classaction.org/media/thomas-v-mcdonalds-usa-llc-et-al.pdf",
+   "page": 1,
+   "find": [
+    "CLASS ACTION",
+    "McDONALD"
+   ]
+  }
+ ]
+}
