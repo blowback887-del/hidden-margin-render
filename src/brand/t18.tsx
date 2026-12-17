@@ -23,7 +23,7 @@ type LClip = { f: string; at?: number; from?: number; len?: number };
 
 /** Живые куски подряд (файлы public/broll/t18live/<f>.mp4, уже обрезаны и 1920×1080). at — секунда смены от начала сцены
  *  (по умолчанию — равные доли dur). Звук выключен; лёгкий наезд; подпись источника справа вверху. */
-export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcAt?: number; dir?: string; srcSize?: number }> = ({ clips, dur, src, srcAt = 0.3, dir = "t18live", srcSize = 19 }) => {
+export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcAt?: number; dir?: string; srcSize?: number; fade?: number }> = ({ clips, dur, src, srcAt = 0.3, dir = "t18live", srcSize = 19, fade = 0 }) => {
   const { t, p } = useT();
   const n = clips.length;
   const starts = clips.map((c, i) => (c.at !== undefined ? c.at : (dur * i) / n));
@@ -34,9 +34,11 @@ export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcA
         const a = i === 0 ? 0 : starts[i];
         const b = i + 1 < n ? starts[i + 1] : dur + 1;
         const lt = t - a;
+        const fs = i === 0 ? 0 : fade / 30; // T23: растворение — следующий кусок начинается на fade кадров раньше и проявляется поверх
         const z = 1.03 + 0.05 * Math.min(1, Math.max(0, lt) / Math.max(1, b - a));
         return (
-          <Sequence key={i} from={Math.round(a * 30)} durationInFrames={Math.max(1, Math.round((b - a) * 30))}>
+          <Sequence key={i} from={Math.round((a - fs) * 30)} durationInFrames={Math.max(1, Math.round((b - a + fs) * 30))}>
+            <AbsoluteFill style={{ opacity: fs ? Math.min(1, Math.max(0, (t - (a - fs)) / fs)) : 1 }}>
             {(() => {
               const L = Math.max(0.5, (c.len ?? 6) - (c.from ?? 0) - 0.1);
               const r = Math.max(0.6, Math.min(1, L / Math.max(0.1, b - a)));
@@ -46,6 +48,7 @@ export const LiveSeq: React.FC<{ clips: LClip[]; dur: number; src?: string; srcA
                 </Loop>
               );
             })()}
+            </AbsoluteFill>
           </Sequence>
         );
       })}

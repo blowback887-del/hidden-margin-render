@@ -1,0 +1,63 @@
+# name src from dur crop   (src = t23-<src>.mp4 из D:\проекты ютуба\live-clips; crop 0.8 = верх 80% (срезает плашки и логотипы); без звука)
+# Правило: без ведущих в студии; репортёр Reuters — только в машине у окна (действие сцены). Кусок не больше 3 раз.
+# Reuters · AI might be pricing your McDonald's Big Mac (tqlXFdFPDLg)
+rt-order reuters 0.0 5.0 1
+rt-717 reuters 5.0 5.0 1
+rt-drive reuters 10.0 5.0 1
+rt-805 reuters 15.0 6.0 1
+rt-bag reuters 21.0 7.4 1
+rt-sign reuters 35.7 4.5 1
+rt-poster reuters 40.4 2.0 1
+rt-fries reuters 42.6 5.5 1
+rt-neon reuters 54.7 2.3 1
+rt-crowd reuters 57.2 3.0 1
+rt-crowd2 reuters 60.4 2.1 1
+rt-bk reuters 62.7 3.0 1
+rt-wendys reuters 65.9 2.4 1
+rt-ca reuters 68.5 5.0 1
+rt-fresno reuters 73.5 9.4 1
+rt-boxmac reuters 83.1 4.0 1
+rt-fries2 reuters 100.6 3.4 1
+rt-kiosk reuters 104.2 3.1 1
+rt-burger reuters 107.5 2.8 1
+rt-pole reuters 113.6 3.0 1
+rt-store reuters 116.6 2.8 1
+rt-welcome reuters 119.6 2.5 1
+rt-store3 reuters 122.1 2.3 1
+rt-menu reuters 129.2 2.7 1
+rt-menu2 reuters 131.9 2.5 1
+rt-flag reuters 142.1 3.0 1
+rt-bagman reuters 145.5 4.3 1
+rt-window reuters 153.8 4.0 1
+rt-brick reuters 157.9 3.0 1
+# ABC News Live (0RwWr8bkcfw, файл начинается с 0:21)
+ab-arches abc 35.9 4.9 0.8
+ab-sign abc 41.0 5.5 0.8
+ab-store abc 46.7 6.2 0.8
+ab-welcome abc 53.1 3.0 0.8
+ab-truck abc 56.3 7.7 0.8
+ab-dusk abc 74.6 2.4 0.8
+ab-dusk2 abc 77.1 4.3 0.8
+ab-menu abc 112.9 4.0 0.8
+ab-under3 abc 118.3 4.2 0.8
+ab-deals abc 123.8 2.3 0.8
+ab-counter abc 127.2 4.0 0.8
+ab-counter2 abc 131.3 5.0 0.8
+ab-dining abc 137.0 5.0 0.8
+ab-crew abc 144.0 4.5 0.8
+ab-arches2 abc 150.2 4.8 0.8
+ab-sign2 abc 155.2 5.6 0.8
+# CBS News 24/7 (eZUIxGLqYCA) — карточка заявления McDonald's
+cb-statement cbs 43.0 12.0 0.8
+# FOX & Friends First (d05zKuUDJu4) — иск
+fl-sign fox-lawsuit 2.4 4.0 0.8
+fl-drive fox-lawsuit 6.7 6.0 0.8
+fl-court fox-lawsuit 13.2 6.5 0.8
+fl-court2 fox-lawsuit 19.8 6.5 0.8
+fl-stmt fox-lawsuit 28.5 6.0 0.8
+fl-stmt2 fox-lawsuit 35.0 7.0 0.8
+# FOX & Friends First 16.12 (IjbJRKDbOLM) — апгрейды
+fu-fight fox-upgrades 3.5 5.5 0.8
+fu-wsj fox-upgrades 125.0 8.0 0.8
+fu-85b fox-upgrades 24.5 10.0 0.8
+fu-pezold fox-upgrades 150.0 8.0 0.8

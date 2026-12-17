@@ -77,10 +77,11 @@ export const Bug6: React.FC = () => (
 );
 
 /** Обёртка сцены: мягкий вход, уход до полной прозрачности. Сама сцена не двигается. */
-export const Scene6: React.FC<{ dur: number; children: React.ReactNode; hard?: boolean; cut?: boolean }> = ({ dur, children, hard, cut }) => {
+export const Scene6: React.FC<{ dur: number; children: React.ReactNode; hard?: boolean; cut?: boolean; xf?: number }> = ({ dur, children, hard, cut, xf }) => {
   const { p } = useT();
-  const inn = hard || cut ? 1 : p(0, 0.18);
-  const out = cut ? 0 : p(dur - 0.2, dur, Easing.in(Easing.cubic)); // cut: жёсткая склейка без провала в фон (T11)
+  // xf (T23, плавный монтаж 16.12): растворение — новая сцена проявляется поверх старой xf кадров, старая не гаснет в фон
+  const inn = xf ? (cut ? 1 : p(0, xf / 30)) : hard || cut ? 1 : p(0, 0.18);
+  const out = xf || cut ? 0 : p(dur - 0.2, dur, Easing.in(Easing.cubic)); // cut: жёсткая склейка без провала в фон (T11)
   return <AbsoluteFill style={{ opacity: Math.max(0.0001, inn) * (1 - out) }}>{children}</AbsoluteFill>;
 };
 

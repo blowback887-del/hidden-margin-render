@@ -164,6 +164,9 @@ mus = "\n".join(
 body = hdr + "\n".join(beats) + f'''
 ];
 
+// растворение между сценами, кадров (0 — старое поведение с провалом в фон)
+const XF = {EP.get("xfade", 0)};
+
 // звуковые эффекты — только на смысловые события (секунды ролика)
 const SFX: [number, string, number][] = {json.dumps(sfx)};
 
@@ -179,9 +182,9 @@ export const {comp}: React.FC = () => {{
         <Sequence key={{"s" + i}} from={{Math.round(t * fps)}} durationInFrames={{120}}><Audio src={{staticFile(`sfx/${{n}}.wav`)}} volume={{v}} /></Sequence>
       ))}}
       {{BEATS.map((b, i) => (
-        <Sequence key={{i}} from={{Math.round(b.from * fps)}} durationInFrames={{Math.max(1, Math.round(b.to * fps) - Math.round(b.from * fps))}} name={{`Beat ${{i + 1}}`}}>
+        <Sequence key={{i}} from={{Math.round(b.from * fps) - (i ? XF : 0)}} durationInFrames={{Math.max(1, Math.round(b.to * fps) - Math.round(b.from * fps) + (i ? XF : 0))}} name={{`Beat ${{i + 1}}`}}>
           {{b.back}}
-          <Scene6 dur={{b.to - b.from}} hard={{b.hard}} cut={{b.cut}}>{{b.el}}</Scene6>
+          <Scene6 dur={{b.to - b.from}} hard={{b.hard}} cut={{(XF && i === 0) || b.cut}} xf={{XF || undefined}}>{{b.el}}</Scene6>
           {{b.tag && <ChapterTag n={{b.tag[0]}} title={{b.tag[1]}} anim={{b.tag[2]}} />}}
         </Sequence>
       ))}}
