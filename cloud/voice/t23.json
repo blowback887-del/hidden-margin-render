@@ -1,0 +1,18 @@
+{
+  "episode": "t23",
+  "lang": "en",
+  "words_out": "src/videos/t23-mcd-words.json",
+  "audio_out": "public/audio/t23-voiceover.mp3",
+  "pause_sec": 1.2,
+  "note": "T23 McDonald's AI pricing; Haven Sands eleven_v4; 2 parts; raw 164-169 wpm already at target ~170, so tempo 1.0 (no slowdown; Pavel 16.12 cap = max 5%); ElevenLabs flow TAMSPZsIYTT5F9nGXl1t",
+  "parts": [
+    {
+      "part": 1,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/VpFH7bFSH9yobilpokaI/zoC0yJBuCnE0OB5URmag/content.mp3?Expires=1797512400&KeyName=assets-cdn-key-1&Signature=l_8mIwwVN6DC6DtEHwLDfO2i1TI="
+    },
+    {
+      "part": 2,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/oyMm4GX5bPb8PIumVbmJ/HKa83pyEu0VYhG7k8Jag/content.mp3?Expires=1797512400&KeyName=assets-cdn-key-1&Signature=9kSkUW4Lsuq7tkX9qeYW9VTb-0E="
+    }
+  ]
+}

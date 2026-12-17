@@ -1,0 +1,39 @@
+A reporter walks into a McDonald's in New York City and orders one Big Mac. Seven seventeen. He walks two miles up the road, to another McDonald's owned by the same operator, and orders the same Big Mac. Eight oh five.
+
+Same burger. Same owner. Eleven percent more.
+
+In Fresno, California, the gap was bigger. A Big Mac for five sixty-nine at one company-run McDonald's, six eighty-nine at another one about two miles away. That's a twenty-one percent markup for driving the wrong direction. And both of those stores are run by McDonald's itself. There's no franchise owner to blame.
+
+And a man in DeKalb, Illinois, who says he usually orders a Quarter Pounder with cheese, fries and a Coke, decided he'd had enough of watching that order creep up. He didn't post a rant. He filed a federal lawsuit. His claim is that McDonald's built a machine to figure out how much you'll put up with, and then charged you exactly that.
+
+McDonald's says that's flat wrong. So who's right? Let's look at the machine first. And the strangest part comes later: lately this machine has been doing something the lawsuit never mentions. We'll get there.
+
+Inside McDonald's there's a system the company calls the pricing engine. Reuters got a look at screenshots of it from this August. It chews through millions of transactions a day from nearly fourteen thousand American restaurants, and for every item at every location, it spits out what McDonald's calls "the optimal price."
+
+Optimal for whom is the question.
+
+One of those screens tells a restaurant owner that his store is showing "medium sensitivity to price." That rating is based in part on something the system calls customer willingness to pay in the area. Not your income, not your name. Your area. The engine also pulls in the menu prices at the Wendy's and the Burger King down the street, so it knows exactly how far a store can go before you drive somewhere else.
+
+Two former employees of the outside firm that runs the platform described some of the rules McDonald's gave it. Raise the price only on items that haven't gone up in at least two years. Raise it only where at least thirty percent of stores have already raised it recently. And leave ice cream and drinks alone in the summer.
+
+Think about that last one. Somebody sat in a meeting and decided that a price hike on a milkshake in July is the one people would actually notice.
+
+Every business guesses what you'll pay. This one does it with millions of receipts a day. And by McDonald's own account, its average menu prices went up roughly forty percent between 2019 and 2024. The engine has been running since at least 2019.
+
+That doesn't prove the engine caused the forty percent. Beef went up. Wages went up. The National Restaurant Association says restaurant costs are up thirty-six percent since 2019. But customers weren't reading cost reports. They were reading menu boards.
+
+And then they did the one thing a pricing engine can't control. They stopped coming.
+
+Foot traffic data from Placer dot A I shows visits to McDonald's in the United States fell compared to the year before in every full month from March through August. In the third quarter, McDonald's U.S. sales slipped two tenths of a percent. Small number, but it was the chain's first decline since early 2025. Over the same stretch, Burger King grew more than eight percent.
+
+So that's the customers' answer. Now McDonald's answer.
+
+On October first, McDonald's put up a page titled "Separating Fact from Fiction." The first line reads: AI sets menu prices at McDonald's. Fiction. The tool, the company says, only makes recommendations. It doesn't price individual customers. It doesn't change prices by the hour. Owners are free to ignore it.
+
+The next day, Michael Thomas of DeKalb filed his case in federal court in Chicago. The complaint says McDonald's uses its technology "to nickel-and-dime consumers down to the last French fry." McDonald's calls the complaint full of inaccuracies and says it will fight it. Nothing has been proven. It's an accusation, and the company denies it.
+
+But "owners are free to ignore it" is where this gets interesting. Because owners told a different story.
+
+If you've ever stood at a drive-thru and wondered who actually picked that number, that's exactly the kind of question this channel exists for. Subscribe. Because next we find out how optional that optional tool really is.
+
+Five McDonald's owners told Reuters the company pressured them to use the pricing tools. One former owner described getting calls from corporate when her prices strayed. A franchisee document from June records each owner's departures from the recommendations, and those reports go out at least three times a year.
