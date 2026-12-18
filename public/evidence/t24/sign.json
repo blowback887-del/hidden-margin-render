@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://notthebee.com/article/this-pub-is-charging-habitual-bad-tippers-a-20-gratuity-fee-and-the-internet-has-thoughts",
+ "host": "notthebee.com",
+ "frame": "screen",
+ "finds": {
+  "two separate instances": [
+   788,
+   601,
+   395,
+   40
+  ],
+  "20% or above": [
+   807,
+   922,
+   236,
+   40
+  ]
+ }
+}

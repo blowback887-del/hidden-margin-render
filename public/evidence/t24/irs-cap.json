@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-individuals-who-received-tips-or-overtime-during-tax-year-2025",
+ "host": "irs.gov",
+ "frame": "screen",
+ "finds": {
+  "$25,000": [
+   1935,
+   625,
+   102,
+   42
+  ],
+  "2025 through 2028": [
+   2129,
+   577,
+   254,
+   42
+  ]
+ }
+}

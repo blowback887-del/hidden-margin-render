@@ -1,0 +1,23 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "url": "https://tax.thomsonreuters.com/news/final-rule-on-tips-deduction-released/",
+ "host": "tax.thomsonreuters.com",
+ "frame": "screen",
+ "finds": {
+  "automatic gratuities": [
+   1058,
+   599,
+   304,
+   44
+  ],
+  "are not qualified tips": [
+   420,
+   653,
+   1338,
+   98
+  ]
+ }
+}
