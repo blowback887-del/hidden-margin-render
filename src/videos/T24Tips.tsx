@@ -6,6 +6,7 @@ import { TwoNums } from "../brand/t19";
 import { LiveSeq } from "../brand/t18";
 import { LiveClip } from "../brand/t14";
 import { Drift } from "../brand/t03";
+import { Evidence } from "../brand/evidence";
 
 // ===================================================================
 // T24Tips — сгенерировано cloud/gen/build.py из плана cloud/gen/t24.py и пословной расшифровки.
@@ -122,10 +123,10 @@ const BEATS: Beat[] = [
 <LiveSeq dir="t24live" fade={8} srcSize={27} dur={9.04} src="FOOTAGE · WFMY NEWS 2" clips={[{ f: "w-sign2", len: 2.9 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={520}><QuoteCard at={0.05} text="On average, the tip percentage in the US is 20% or above any time you are provided service." who="THE SIGN · FREEMAN'S" src="VIA REDDIT" size={62} w={1500} /></Center>
 </>) },
   { from: 275.63, to: 278.25, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={2.62} src="ILLUSTRATIVE · ATLANTA RESTAURANTS · FOX 5 ATLANTA" clips={[{ f: "f-tray", len: 2.8 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={50} color={C6.accent}>LET'S CHECK THE SIGN</Label6></Plate6></In></Center>
+<LiveSeq dir="t24live" fade={8} srcSize={27} dur={2.62} src="FOOTAGE · WFMY NEWS 2" clips={[{ f: "w-cup", len: 2.4 }]} /><Center x={960} y={150}><In at={0.2} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={50} color={C6.accent}>LET'S CHECK THE SIGN</Label6></Plate6></In></Center>
 </>) },
   { from: 278.25, to: 285.39, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={7.14} src="FOOTAGE · WFMY NEWS 2 · FOX 5 ATLANTA" clips={[{ f: "w-pos", len: 3.7 }, { f: "f-pos", len: 2.8 }]} /><Center x={960} y={150}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={44} color={C6.accent}>TOAST: WHAT PEOPLE ACTUALLY TIP</Label6></Plate6></In></Center>
+<Drift><Center y={480}><Words text="Toast: what people actually tip." at={0.05} size={86} maxW={1500} hl={["actually"]} /></Center></Drift>
 </>) },
   { from: 285.39, to: 295.45, back: null, el: (<>
 <Drift><Center y={520}><TwoNums at={0.05} tone="neutral" a={{ label: "AVERAGE TIP · FULL-SERVICE", value: "19.1%" }} b={{ label: "COUNTER-SERVICE", value: "15.8%", at: 6.8 }} /></Center><Source6 at={0.3}>TOAST · Q2 2026</Source6></Drift>
@@ -152,25 +153,25 @@ const BEATS: Beat[] = [
 <Drift><Center y={480}><Words text="What the sign didn't mention." at={0.05} size={90} maxW={1500} hl={[]} /></Center></Drift>
 </>) },
   { from: 349.79, to: 365.01, back: null, el: (<>
-<Drift><Center y={400}><Words text="“No Tax on Tips”" at={5.54} size={100} maxW={1500} hl={[]} /></Center><Center y={580}><In at={11.64} from="fade"><Words text="deduct up to $25,000 a year · 2025–2028" at={11.64} size={60} maxW={1500} hl={[]} /></In></Center><Source6 at={0.3}>IRS · 2025</Source6></Drift>
+<Evidence src="evidence/t24/irs-cap.png" size={[2880, 1800]} dur={15.22} frame="screen" marks={[{ x: 1935, y: 625, w: 102, h: 42, at: 11.64 }]} zoom={0.9} source="IRS · IR-2025-114" url="irs.gov" />
 </>) },
   { from: 365.01, to: 374.53, back: null, el: (<>
-<Drift><Center y={440}><Words text="IRS final rules · April 2026" at={0.05} size={80} maxW={1500} hl={[]} /></Center><Source6 at={0.3}>IRS FINAL RULES · APR 2026</Source6></Drift>
+<Drift><Center y={420}><Words text="IRS final rules · April 2026" at={0.05} size={84} maxW={1500} hl={[]} /></Center><Center y={580}><In at={3.72} from="fade"><Words text="What counts as a tip?" at={3.72} size={70} maxW={1500} hl={["tip?"]} /></In></Center></Drift>
 </>) },
   { from: 374.53, to: 387.03, back: null, el: (<>
-<Drift><Center y={380}><Words text="A qualified tip must be voluntary." at={0.05} size={80} maxW={1500} hl={["voluntary."]} /></Center><Center y={520}><In at={2.98} from="fade"><Words text="The customer decides the amount." at={2.98} size={66} maxW={1500} hl={[]} /></In></Center><Center y={660}><In at={5.32} from="fade"><Words text="Automatic gratuities: NOT qualified tips" at={5.32} size={66} maxW={1500} hl={["NOT"]} /></In></Center><Source6 at={0.3}>IRS FINAL RULES · APR 2026 · TD 10044</Source6></Drift>
+<Evidence src="evidence/t24/irs.png" size={[2880, 1800]} dur={12.5} frame="screen" marks={[{ x: 1058, y: 599, w: 304, h: 44, at: 6.38 }]} zoom={0.9} source="IRS FINAL RULES · APR 2026 · VIA THOMSON REUTERS" url="tax.thomsonreuters.com" /><Center x={960} y={950}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={40} color={C6.accent}>MUST BE VOLUNTARY · AUTO-GRATUITY = NOT A TIP</Label6></Plate6></In></Center>
 </>) },
   { from: 387.03, to: 401.45, back: null, el: (<>
 <Drift><Center y={520}><TwoNums at={0.05} tone="bad" a={{ label: "$9 YOU CHOSE TO LEAVE", value: "TIP ✓ DEDUCTIBLE" }} b={{ label: "$9 ADDED BECAUSE OF THE LIST", value: "NOT YOUR CHOICE", at: 9.02 }} /></Center></Drift>
 </>) },
   { from: 401.45, to: 410.03, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={8.58} src="FOOTAGE · WFMY NEWS 2" clips={[{ f: "w-receipt", len: 2.1 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={420}><Words text="To the IRS: not a tip." at={0.05} size={90} maxW={1500} hl={["not"]} /></Center><Center y={580}><In at={4.84} from="fade"><Words text="A service charge. Taxed like the paycheck." at={4.84} size={66} maxW={1500} hl={[]} /></In></Center>
+<LiveSeq dir="t24live" fade={8} srcSize={27} dur={8.58} src="FOOTAGE · WFMY NEWS 2" clips={[{ f: "w-table", len: 3.2 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={420}><Words text="To the IRS: not a tip." at={0.05} size={90} maxW={1500} hl={["not"]} /></Center><Center y={580}><In at={4.84} from="fade"><Words text="A service charge. Taxed like the paycheck." at={4.84} size={66} maxW={1500} hl={[]} /></In></Center>
 </>) },
   { from: 410.03, to: 417.93, back: null, el: (<>
 <Drift><Center y={400}><Words text="A rule written to protect the server's tips…" at={0.05} size={74} maxW={1500} hl={[]} /></Center><Center y={560}><In at={3.28} from="fade"><Words text="…can lose the server the tip break." at={3.28} size={74} maxW={1500} hl={["lose"]} /></In></Center></Drift>
 </>) },
   { from: 417.93, to: 429.63, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={11.7} src="FOOTAGE · WFMY NEWS 2" clips={[{ f: "w-sign2", len: 2.9 }, { f: "w-receipt", len: 2.1, at: 3.74 }]} /><Center x={960} y={150}><In at={0.2} out={3.74} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={40} color={C6.accent}>THE SIGN: “YOU ARE WELCOME TO QUESTION IT”</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.74} from="fade"><Plate6 at={3.74}><Label6 at={3.74-0.5} size={38} color={C6.accent}>IF YOU CAN CHANGE IT, THE TAX PICTURE CAN DIFFER</Label6></Plate6></In></Center>
+<LiveSeq dir="t24live" fade={8} srcSize={27} dur={11.7} src="FOOTAGE · WFMY NEWS 2" clips={[{ f: "w-sign2", len: 2.9 }, { f: "w-cup", len: 2.4, at: 3.74 }]} /><Center x={960} y={150}><In at={0.2} out={3.74} from="fade"><Plate6 at={0.2}><Label6 at={0.2-0.5} size={40} color={C6.accent}>THE SIGN: “YOU ARE WELCOME TO QUESTION IT”</Label6></Plate6></In></Center><Center x={960} y={150}><In at={3.74} from="fade"><Plate6 at={3.74}><Label6 at={3.74-0.5} size={38} color={C6.accent}>IF YOU CAN CHANGE IT, THE TAX PICTURE CAN DIFFER</Label6></Plate6></In></Center>
 </>) },
   { from: 429.63, to: 440.33, back: null, el: (<>
 <Drift><Center x={960} y={540}><CheckMath at={0.05} head="WHO ENDED UP WITH WHAT" rows={[{ label: "THE CUSTOMER", value: "LOST THE CHOICE", at: 2.2 }, { label: "THE SERVER", value: "MAY LOSE THE TAX BREAK", at: 4.28, color: C6.loss }, { label: "THE RULE", value: "KEPT THE 20%", at: 6.36 }]} /></Center></Drift>
@@ -185,10 +186,10 @@ const BEATS: Beat[] = [
 <Drift><Center y={520}><TwoNums at={0.05} tone="good" a={{ label: "N.C. TIPPED CASH WAGE", value: "$2.13/HR" }} b={{ label: "PIZZA CORNICIONE SERVERS", value: "$20/HR", at: 0.4 }} note="+ TIPS MUST REACH $7.25" noteAt={7.08} /></Center><Source6 at={0.3}>N.C. DEPT. OF LABOR · FOX NEWS</Source6></Drift>
 </>) },
   { from: 470.43, to: 476.41, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={5.98} src="FOOTAGE · FOX 5 ATLANTA" clips={[{ f: "f-dining", len: 3.8 }]} /><Center x={960} y={950}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={42} color={C6.accent}>GENEROUS · CHEAP · BAD MOOD → SAME $20</Label6></Plate6></In></Center>
+<Drift><Center y={440}><Words text="Same $20 an hour." at={0.05} size={110} maxW={1500} hl={["$20"]} /></Center></Drift><Center x={960} y={950}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={42} color={C6.accent}>GENEROUS · CHEAP · BAD MOOD → SAME $20</Label6></Plate6></In></Center>
 </>) },
   { from: 476.41, to: 489.21, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={12.8} src="FOOTAGE · FOX 5 ATLANTA" clips={[{ f: "f-tables", len: 2.6 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={520}><QuoteCard at={0.05} text="At Pizza Cornicione, we pay all our employees a living wage. Our menu includes the cost of labor. There is no fee or surcharge added to your check." who="THE MENU · PIZZA CORNICIONE" src="VIA FOX NEWS" size={54} w={1500} /></Center>
+<Drift><Center y={520}><QuoteCard at={0.05} text="At Pizza Cornicione, we pay all our employees a living wage. Our menu includes the cost of labor. There is no fee or surcharge added to your check." who="THE MENU · PIZZA CORNICIONE" src="VIA FOX NEWS" size={54} w={1500} /></Center></Drift>
 </>) },
   { from: 489.21, to: 498.39, back: null, el: (<>
 <LiveSeq dir="t24live" fade={8} srcSize={27} dur={9.18} src="FOOTAGE · FOX 5 ATLANTA" clips={[{ f: "f-counter", len: 3.2 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={520}><QuoteCard at={0.05} text="The tip… is an obligation. You're paying their salary." who="JIM WALD · CO-OWNER, PIZZA CORNICIONE" src="FOX NEWS DIGITAL · NOV 2026" size={76} w={1500} /></Center>
@@ -206,13 +207,13 @@ const BEATS: Beat[] = [
 <Drift><Center y={520}><TwoNums at={0.05} tone="neutral" a={{ label: "PIZZA CORNICIONE · PEPPERONI", value: "$16" }} b={{ label: "PRICE LOOKS", value: "HIGHER", at: 5.54 }} /></Center></Drift>
 </>) },
   { from: 551.29, to: 556.65, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={5.36} src="ILLUSTRATIVE · ATLANTA RESTAURANTS · FOX 5 ATLANTA" clips={[{ f: "f-tables", len: 2.6 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={420}><Words text="Tipping places: a smaller number on the menu…" at={0.05} size={70} maxW={1500} hl={[]} /></Center><Center y={580}><In at={3.06} from="fade"><Words text="…and the rest shows up at the end." at={3.06} size={70} maxW={1500} hl={["end."]} /></In></Center>
+<LiveSeq dir="t24live" fade={8} srcSize={27} dur={5.36} src="ILLUSTRATIVE · ATLANTA RESTAURANTS · FOX 5 ATLANTA" clips={[{ f: "f-server", len: 3.0 }]} /><AbsoluteFill style={{ background: "rgba(4,42,52,0.62)" }} /><Center y={420}><Words text="Tipping places: a smaller number on the menu…" at={0.05} size={70} maxW={1500} hl={[]} /></Center><Center y={580}><In at={3.06} from="fade"><Words text="…and the rest shows up at the end." at={3.06} size={70} maxW={1500} hl={["end."]} /></In></Center>
 </>) },
   { from: 556.65, to: 566.97, back: null, el: (<>
 <Drift><Center y={340}><Words text="Which one is cheaper?" at={0.05} size={90} maxW={1500} hl={[]} /></Center><Center y={500}><In at={6.52} from="fade"><Words text="Top of the menu…" at={6.52} size={84} maxW={1500} hl={[]} /></In></Center><Center y={640}><In at={7.74} from="fade"><Words text="…or bottom of the check." at={7.74} size={84} maxW={1500} hl={["check."]} /></In></Center></Drift>
 </>) },
   { from: 566.97, to: 577.73, tag: [6, "Your Friday Night", true], hard: true, back: null, el: (<>
-<LiveSeq dir="t24live" fade={8} srcSize={27} dur={10.76} src="ILLUSTRATIVE FOOTAGE · FOX 5 ATLANTA · WFMY NEWS 2" clips={[{ f: "f-room", len: 2.6 }, { f: "f-dining", len: 3.8, at: 7.04 }]} /><Center x={960} y={150}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={38} color={C6.accent}>2026: PEOPLE PULLED BACK · ONE BUTTON AT A TIME</Label6></Plate6></In></Center>
+<LiveSeq dir="t24live" fade={8} srcSize={27} dur={10.76} src="ILLUSTRATIVE FOOTAGE · FOX 5 ATLANTA · WFMY NEWS 2" clips={[{ f: "f-room", len: 2.6 }, { f: "f-signbar", len: 5.0, at: 7.04 }]} /><Center x={960} y={150}><In at={0.3} from="fade"><Plate6 at={0.3}><Label6 at={0.3-0.5} size={38} color={C6.accent}>2026: PEOPLE PULLED BACK · ONE BUTTON AT A TIME</Label6></Plate6></In></Center>
 </>) },
   { from: 577.73, to: 590.03, back: null, el: (<>
 <Drift><Center y={520}><TwoNums at={0.05} tone="neutral" a={{ label: "GREENSBORO", value: "WE CHOOSE · WE KEEP RECEIPTS" }} b={{ label: "HILLSBOROUGH", value: "WE STOP ASKING · REAL PRICE", at: 6.06 }} /></Center></Drift>
