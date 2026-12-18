@@ -1,0 +1,20 @@
+{
+  "episode": "t24",
+  "lang": "en",
+  "words_out": "src/videos/t24-tip-words.json",
+  "audio_out": "public/audio/t24-voiceover.mp3",
+  "pause_sec": 1.2,
+  "note": "T24 Tipping (Freeman's / Cornicione); Haven Sands x8xv0H8Ako6Iw3cKXLoC eleven_v4; 2 parts raw 294+298s (~177 wpm) -> tempo 0.95 (Pavel 16.12 cap 5%); ElevenLabs flow sftAwid2IcFWGE0r6LqC",
+  "parts": [
+    {
+      "part": 1,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/A0v8ghQbHzxuWnE3g4Ja/Qa5JrTIUvEzk5Fu1x5yZ/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_A%20sign%20on%20a%20pub_2026-12-18T15%3A28%3A28.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_A%2520sign%2520on%2520a%2520pub_2026-12-18T15%253A28%253A28.mp3&Expires=1797782400&KeyName=assets-cdn-key-1&Signature=mLUvo3l7ePcHjCUkdnEZaiIdcsE=",
+      "tempo": 0.95
+    },
+    {
+      "part": 2,
+      "url": "https://elevenlabsusercontent.com/database/workspace/aa486d41645647ffa30d2adead09dfea/content_generation/gv2xv156jkiEsXaWLGuu/a5j3QCannEePeqIkmQ9i/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_Let%27s%20run%20the%20n_2026-12-18T15%3A28%3A48.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_Let%2527s%2520run%2520the%2520n_2026-12-18T15%253A28%253A48.mp3&Expires=1797782400&KeyName=assets-cdn-key-1&Signature=uiHRV--C519w_Jk_qNNnrj05tkI=",
+      "tempo": 0.95
+    }
+  ]
+}
