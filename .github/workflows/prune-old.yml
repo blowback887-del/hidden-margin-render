@@ -1,0 +1,39 @@
+name: Prune old episodes
+
+# One-off: removes media of finished episodes (public/broll|audio|evidence/tNN*),
+# keeps code, sfx, fonts, mascot, brand. Commits only if the project still bundles.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/prune-old.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Remove old episode media
+        run: |
+          set -e
+          du -sh public
+          find public/broll public/audio public/evidence -mindepth 1 -maxdepth 1 -iname 't[0-9][0-9]*' -print0 | xargs -0 -r git rm -rq
+          du -sh public
+          git status --short | wc -l
+      - name: Check project still bundles
+        run: npx remotion bundle src/index.ts --out-dir /tmp/bundle
+      - name: Commit and delete old delivery branch
+        run: |
+          git rm -q .github/workflows/prune-old.yml
+          git config user.name "render-bot"
+          git config user.email "render-bot@users.noreply.github.com"
+          git commit -qm "Remove media of finished episodes"
+          git push origin HEAD:main
+          git push origin --delete deliver/T24-Tips || true
