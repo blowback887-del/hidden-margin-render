@@ -231,15 +231,15 @@ S_("Look at what each side ended up with.", el=check([("THE CUSTOMER", "LOST THE
 
 # ======================= 5 · ПЯТЬДЕСЯТ МИЛЬ НА ВОСТОК (6:50–9:00) =======================
 S_("Now drive about fifty miles east.", tag=C5, hard=True, sfx=[("ep06-whoosh:0.2", "0.05")],
-   el=pic("cornicione-sign", "PIZZA CORNICIONE · PHOTO: THE SPLINTER GROUP / FOX NEWS", fb=L("f-food")), over=plate("HILLSBOROUGH, N.C. · ≈50 MILES EAST", "0.2", size=42, y=150)),
+   el="<Drift>" + words("Hillsborough, N.C.", at="0.05", size=110, y=420) + later("≈ 50 miles east of Greensboro", "0.6", size=66, y=580) + "</Drift>"),
 S_("Two weeks after the Greensboro sign", el=doc("cornicione", [("$20 an hour", "twenty dollars an hour")], source="FOX NEWS · NOV 29, 2026",
-   fb="<Drift>" + words("No tip obligation.", at="0.05", size=96, y=400) + later("Servers start at $20 an hour.", "@{Dining room servers}", size=80, y=560, hl=["$20"]) + "</Drift>")),
+   fb=L("f-booth", note=ATL) + DIM + words("No tip obligation.", at="0.05", size=96, y=400) + later("Servers start at $20 an hour.", "@{Dining room servers}", size=80, y=560, hl=["$20"]) + src("FOX NEWS · NOV 29, 2026"))),
 S_("For comparison, North Carolina", sfx=[("ep06-pop:0.25", "0.3")],
    el=updown(("N.C. TIPPED CASH WAGE", "$2.13/HR"), ("PIZZA CORNICIONE SERVERS", "$20/HR"), "0.4", tone="good", note="+ TIPS MUST REACH $7.25", noteAt="@{as long as tips}") + src("N.C. DEPT. OF LABOR · FOX NEWS")),
-S_("So here, the server gets", el=pic("cornicione-guests", "PIZZA CORNICIONE · PHOTO VIA FOX NEWS", fb="<Drift>" + words("Same $20 an hour.", at="0.05", size=110, y=440, hl=["$20"]) + "</Drift>"),
+S_("So here, the server gets", el=pic("cornicione-guests", "PIZZA CORNICIONE · PHOTO VIA FOX NEWS", fb=L("f-waitress", note=ATL) + DIM + words("Same $20 an hour.", at="0.05", size=110, y=440, hl=["$20"])),
    over=plate("GENEROUS · CHEAP · BAD MOOD → SAME $20", "0.3", size=42, y=950)),
 S_("The menu explains it", el=pic("cornicione-menu", "PIZZA CORNICIONE MENU · VIA FOX NEWS",
-   fb="<Drift>" + quote("At Pizza Cornicione, we pay all our employees a living wage. Our menu includes the cost of labor. There is no fee or surcharge added to your check.", "THE MENU · PIZZA CORNICIONE", "VIA FOX NEWS", size=54) + "</Drift>")),
+   fb=L("f-host", note=ATL) + DIM + quote("At Pizza Cornicione, we pay all our employees a living wage. Our menu includes the cost of labor. There is no fee or surcharge added to your check.", "THE MENU · PIZZA CORNICIONE", "VIA FOX NEWS", size=54))),
 S_("The co-owner, Jim Wald", el=L("f-counter") + DIM + quote("The tip… is an obligation. You're paying their salary.", "JIM WALD · CO-OWNER, PIZZA CORNICIONE", "FOX NEWS DIGITAL · NOV 2026", size=76)),
 S_("And he said something almost", el=L("w-pos", "f-pos") + DIM + quote("Every place you go and tap your card, it's asking you for a tip, and the person is standing there looking at the screen.", "JIM WALD", "FOX NEWS DIGITAL · NOV 2026", at="@{Every place you go}", size=58)),
 S_("He had a second reason", el=L("w-kitchen", ("f-food", "@{So the cook}"), ("f-counter", "@{A flat wage}"), note="FOOTAGE · WFMY NEWS 2 · FOX 5 ATLANTA (ILLUSTRATIVE)"),
@@ -247,7 +247,7 @@ S_("He had a second reason", el=L("w-kitchen", ("f-food", "@{So the cook}"), ("f
 S_("Did customers love it right away?", el=L("f-tables", ("f-server", "@{People are used}"), ("w-cust", "@{He made the wording}"), note="ILLUSTRATIVE FOOTAGE · WFMY NEWS 2 · FOX 5 ATLANTA"),
    over=plate("AT FIRST: RESISTANCE", "@{ran into resistance}", size=48, out="@{He made the wording}") + plate("NOW: “COMING AROUND” · PER THE OWNER", "@{He made the wording}", size=42)),
 S_("And here's the fair argument", el=doc("pizza-menu", [("$16.00", "sixteen dollars")], source="PIZZA CORNICIONE ONLINE MENU · DEC 2026",
-   fb=updown(("PIZZA CORNICIONE · PEPPERONI", "$16"), ("PRICE LOOKS", "HIGHER"), "@{A pepperoni pizza}"))),
+   fb="<Drift>" + words("When labor is in the menu, prices look higher.", at="0.05", size=72, y=380) + later("Pepperoni pizza: $16", "@{A pepperoni pizza}", size=96, y=560, hl=["$16"]) + src("PIZZA CORNICIONE ONLINE MENU · DEC 2026", "@{A pepperoni pizza}") + "</Drift>")),
 S_("At a place with tipping", el=L("f-server", note=ATL) + DIM + words("Tipping places: a smaller number on the menu…", at="0.05", size=70, y=420) + later("…and the rest shows up at the end.", "@{and the rest would}", size=70, y=580, hl=["end."])),
 S_("So which one is cheaper?", el="<Drift>" + words("Which one is cheaper?", at="0.05", size=90, y=340) + later("Top of the menu…", "@{At the top of the menu}", size=84, y=500)
    + later("…or bottom of the check.", "@{or at the bottom}", size=84, y=640, hl=["check."]) + "</Drift>"),
@@ -263,7 +263,8 @@ S_("Read the door and the menu", el=L("w-menu", ("f-tray", "@{If there's an auto
 S_("And remember who feels it first.", el=L("f-waitress", ("f-server", "@{The person who carried}"), note="FOOTAGE · FOX 5 ATLANTA"),
    over=plate("THE SERVER FEELS IT FIRST", "@{The server}", size=48)),
 S_("Back to that pub in Greensboro.", hard=True, el=L("w-sign", ("w-receipt", "@{to decide who pays}")),
-   over=plate("GREENSBORO: SAVING YOUR RECEIPTS", "0.2", size=46, out="@{Fifty miles away}") + plate("50 MILES AWAY: THE WHOLE PRICE ON THE MENU", "@{Fifty miles away}", size=40)),
+   over=plate("GREENSBORO: SAVING YOUR RECEIPTS", "0.2", size=46)),
+S_("Fifty miles away, somebody decided", el="<Drift>" + words("50 miles away:", at="0.05", size=90, y=400) + later("the whole price on the menu. No asking.", "@{to put the whole}", size=72, y=560, hl=["whole"]) + "</Drift>"),
 S_("Both of them are betting", el=L("w-glasses", ("w-owners", "@{If you want the next}")) + DIM + words("Both are betting you're tired of guessing.", at="0.05", size=80, y=440, hl=["guessing."])
    + plate("ON A TV? SELECT “SUBSCRIBE” WITH YOUR REMOTE", "@{On your TV}", y=150, size=38)),
 ]

@@ -27,6 +27,8 @@ f-server fox5-autograt 38.8 3.0 960:540:0:40
 f-tables fox5-autograt 59.4 2.6 960:540:0:40
 f-signbar fox5-autograt 62.0 5.0 960:540:0:40
 f-tray fox5-autograt 68.0 2.8 960:540:0:40
-f-pos fox5-autograt 83.4 2.8 960:540:0:40
-f-room fox5-autograt 86.4 2.6 960:540:0:40
-f-waitress fox5-autograt 91.6 3.0 960:540:0:40
+f-pos fox5-autograt 83.6 2.6 960:540:0:40
+f-room fox5-autograt 87.0 2.0 960:540:0:40
+f-waitress fox5-autograt 91.6 2.2 960:540:0:40
+f-host fox5-autograt 41.0 2.6 960:540:0:40
+f-booth fox5-autograt 64.6 2.4 960:540:0:40
