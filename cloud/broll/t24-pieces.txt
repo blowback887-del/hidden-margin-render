@@ -1,0 +1,32 @@
+# name src from dur crop [a]   (src = t24-<src>.mp4 из D:\проекты ютуба\live-clips; crop 0.86 = верх 86% (срезает плашки FOX 5); a = со звуком для вставки)
+# Правило: без ведущих в студии и стендапов; кусок не больше 3 раз. FOX 5 — T's Brunch Bar (Атланта, 2026), НЕ The Local: подпись «ATLANTA RESTAURANTS».
+# WFMY News 2 · Local pub getting backlash over tipping rule (2gvvvoF62Bc), Freeman's Grub & Pub, Greensboro. Склейки: scene>0.25
+w-cup wfmy 2.6 2.4 1
+w-sign wfmy 22.6 4.6 1
+w-receipt wfmy 27.4 2.1 1
+w-owners wfmy 37.8 5.0 1
+w-menu wfmy 45.0 3.4 1
+w-emily wfmy 48.6 6.0 1
+w-table wfmy 64.1 3.2 1
+w-sign2 wfmy 67.5 2.9 1
+w-emily-rev wfmy 70.5 6.75 1 a
+w-emily-sugg wfmy 55.8 3.7 1 a
+w-salad wfmy 77.4 2.4 1
+w-cust wfmy 80.0 3.9 1
+w-pos wfmy 84.1 3.7 1
+w-mia wfmy 88.05 9.7 1 a
+w-sherry wfmy 98.0 9.0 1
+w-kitchen wfmy 109.9 2.8 1
+w-bar wfmy 114.9 5.9 1
+w-glasses wfmy 124.7 2.8 1
+# FOX 5 Atlanta · Atlanta restaurants add automatic tipping (fmc-3ycl92t5fwvtpbgt), T's Brunch Bar. crop 960:540:0:40 (левые 3/4 кадра) срезает лого FOX и плашки
+f-food fox5-autograt 47.6 2.2 960:540:0:40
+f-counter fox5-autograt 32.4 3.2 960:540:0:40
+f-dining fox5-autograt 55.8 3.8 960:540:0:40
+f-server fox5-autograt 38.8 3.0 960:540:0:40
+f-tables fox5-autograt 59.4 2.6 960:540:0:40
+f-signbar fox5-autograt 62.0 5.0 960:540:0:40
+f-tray fox5-autograt 68.0 2.8 960:540:0:40
+f-pos fox5-autograt 83.4 2.8 960:540:0:40
+f-room fox5-autograt 86.4 2.6 960:540:0:40
+f-waitress fox5-autograt 91.6 3.0 960:540:0:40

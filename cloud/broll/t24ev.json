@@ -1,0 +1,224 @@
+{
+ "out": "public/broll/t24ev",
+ "sheet": "public/research/t24ev-sheet.jpg",
+ "evidence_out": "public/evidence/t24",
+ "clips": [],
+ "evidence": [
+  {
+   "name": "sign",
+   "url": "https://notthebee.com/article/this-pub-is-charging-habitual-bad-tippers-a-20-gratuity-fee-and-the-internet-has-thoughts",
+   "find": [
+    "two separate instances",
+    "20% or above"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "wfmy",
+   "url": "https://www.yahoo.com/news/us/articles/dont-tip-twice-greensboro-restaurant-222100972.html",
+   "find": [
+    "third visit",
+    "20% gratuity"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "local",
+   "url": "https://foxnews.com/food-drink/mandatory-18-tip-counter-service-sparks-debate-dive-bar-owner-responds",
+   "find": [
+    "free to go elsewhere",
+    "18%"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "popmenu",
+   "url": "https://www.restaurantdive.com/news/tipping-fatigue-popmenu-consumers-pullback-on-tips/817089/",
+   "find": [
+    "62% in 2026",
+    "78% in 2022"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "bankrate",
+   "url": "https://www.newsnationnow.com/business/your-money/tipping-culture-out-of-control/",
+   "find": [
+    "always tip at sit-down restaurants",
+    "out of control"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "toast",
+   "url": "https://pos.toasttab.com/blog/data/restaurant-tipping-trends",
+   "find": [
+    "19.1%",
+    "15.8%"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "irs",
+   "url": "https://tax.thomsonreuters.com/news/final-rule-on-tips-deduction-released/",
+   "find": [
+    "automatic gratuities",
+    "are not qualified tips"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "irs-cap",
+   "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-individuals-who-received-tips-or-overtime-during-tax-year-2025",
+   "find": [
+    "$25,000",
+    "2025 through 2028"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "cornicione",
+   "url": "https://foxnews.com/food-drink/pizzeria-ditches-tip-obligation-20-living-wage-wins-over-burned-out-diners",
+   "find": [
+    "$20 an hour",
+    "is an obligation"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "cornicione-menu",
+   "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/pizza-cornicione-tip-obligation-notice.jpg",
+   "type": "image"
+  },
+  {
+   "name": "cornicione-sign",
+   "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/pizza-cornicione-sign.jpg",
+   "type": "image"
+  },
+  {
+   "name": "cornicione-guests",
+   "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/pizza-cornicione-guests.jpg",
+   "type": "image"
+  },
+  {
+   "name": "nc-wage",
+   "url": "https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/minimum-wage-nc",
+   "find": [
+    "$2.13"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "pizza-menu",
+   "url": "https://www.toasttab.com/glasshalfull-hillsborough",
+   "find": [
+    "$16.00"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  },
+  {
+   "name": "yelp",
+   "url": "https://myfox8.com/news/north-carolina/greensboro/greensboro-restaurant-among-top-100-places-to-eat-in-america/",
+   "find": [
+    "number 75"
+   ],
+   "hide": [
+    "[class*=cookie]",
+    "[id*=cookie]",
+    "[class*=consent]",
+    "[id*=consent]",
+    "[class*=modal]",
+    "[class*=newsletter]",
+    "[class*=popup]"
+   ]
+  }
+ ]
+}
